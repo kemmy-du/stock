@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29 21:44",
+ "generated_at": "2026-11-29 22:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 203,
+ "total": 204,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -1944,6 +1944,23 @@
    "score": 0,
    "summary": "18只主动ETF合计持股248.2亿元 贵州茅台、美的集团、中际旭创持仓居前 　　据最新PCF清单估算统计，截至11月26日收盘，18只主动ETF合计持有248.2亿元股票仓位，覆盖787只个股，30个申万一级行业。",
    "url": "http://finance.eastmoney.com/a/202611293942457257.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fc7ccd26e95a570c",
+   "title": "马茅新变 从消费者“选日子”开始",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年初，贵州茅台酒（丙午马年）（简称“马茅”）上市。",
+   "url": "http://finance.eastmoney.com/a/202611293942520246.html",
    "has_report": false,
    "report_id": ""
   },
