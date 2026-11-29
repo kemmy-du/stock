@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29 23:44",
+ "generated_at": "2026-11-30 00:15",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 206,
+ "total": 203,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -354,24 +354,6 @@
    "score": 85,
    "summary": "成分股方面涨跌互现，雅戈尔领涨2.28%，平安银行上涨1.80%，邮储银行上涨1.21%；中国电信领跌4.36%，中国广核下跌3.33%，贵州茅台下跌2.82%。 　　消息面上，A股上市公司分红频次从传统的年度分红，发展为年度、中期、季度分红并存的多元化格局。",
    "url": "http://stock.eastmoney.com/a/202611233937255616.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "98fef33aa5ec7d1f",
-   "title": "就在周一！首批18只“每日明牌”基金，来了",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-22",
-   "sentiment": "negative",
-   "tags": [
-    "公告",
-    "利空"
-   ],
-   "score": 85,
-   "summary": "以上市公告书披露为口径，该ETF重仓的第一大重仓股贵州茅台上涨2.19%，第二大重仓的工商银行上涨近4%，其后的立讯精密下跌5.68%，中际旭创下跌3.86%。",
-   "url": "http://stock.eastmoney.com/a/202611223936868014.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1948,23 +1930,6 @@
    "report_id": ""
   },
   {
-   "id": "1864205ee7c7a957",
-   "title": "首批18只主动ETF明日集体上市，这些行业被重仓配置 | 主动ETF周报",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-22",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "具体个股而言，贵州茅台、美的集团、宁德时代位居前十大重仓股前列。 　　11月17日晚间，首批18只主动ETF同时披露上市公告书，确定于11月23日（下周一）集中上市交易。",
-   "url": "http://finance.eastmoney.com/a/202611223936874867.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "a734342878abada1",
    "title": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报",
    "stock_code": "600519",
@@ -3525,23 +3490,6 @@
    "score": 0,
    "summary": "根据Wind数据的估算权重，第一大重仓股权重最高的是品质均衡主动ETF易方达的贵州茅台，占比达8.59%；景气均衡主动ETF永赢持仓的寒武纪，占比也达8.03%；均衡量化主动ETF天弘的第一大重仓股贵州茅台，持仓占比为7.78%；最低的质量主动ETF华夏持仓的迈瑞医疗仅2.98%；",
    "url": "http://finance.eastmoney.com/a/202611233937574639.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "88a7451655f3e4d2",
-   "title": "白酒指数周跌8.26% 金种子酒大跌近20%扭亏仍遥遥无期丨酒市周报",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-22",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "截至11月20日收盘，本周Wind白酒指数跌幅达8.26%，以40811.38点报收，板块内，贵州茅台和泸州老窖实现上涨，周涨幅分别达到3.52%和0.18%。另外，山西汾酒和五粮液周跌幅在2%以内，表现同样稳定。",
-   "url": "http://finance.eastmoney.com/a/202611223936889373.html",
    "has_report": false,
    "report_id": ""
   }
