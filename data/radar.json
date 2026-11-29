@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29 18:43",
+ "generated_at": "2026-11-29 19:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 199,
+ "total": 200,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -664,6 +664,24 @@
    "score": 55,
    "summary": "贵州茅台：2026年中期利润分配拟每股派现25.6元 合计派现320亿元 　　贵州茅台(600519.SH)公告称，公司董事会审议通过2026年中期利润分配方案，向全体股东每股派发现金红利25.60元(含税)，截至2026年10月31日公司总股本为12.5亿股，合计派发现金红利320.02",
    "url": "http://forex.eastmoney.com/a/202611293942484891.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "82f91b283ce01900",
+   "title": "白酒指数周涨1.67%，贵州茅台、泸州老窖双双强调全面向C丨酒市周报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-29",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "值得关注的是，本周贵州茅台重磅发布2026年中期分红预案，拟合计分红约320亿元。",
+   "url": "http://finance.eastmoney.com/a/202611293942492636.html",
    "has_report": false,
    "report_id": ""
   },
