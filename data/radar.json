@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 01:15",
+ "generated_at": "2026-11-30 01:45",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 203,
+ "total": 204,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -645,6 +645,23 @@
    "score": 60,
    "summary": "上周五领涨的一批上证50指数权重股全天表现承压，中国石油大跌超5%，中国电信、贵州茅台、中国太保、中国平安均跌超3%。虽然高股息红利股的批量补跌，反映市场短线情绪已经展开实质性修复，但当前市场投机情绪仍取决于2只连板高标能否继续实现晋级。",
    "url": "http://stock.eastmoney.com/a/202611233937706676.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "329e4dba98621958",
+   "title": "分红回购掀热潮  A股市场正从“重融资”转向“重回报”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "回溯2001年上市以来，贵州茅台累计现金分红已达到4011.45亿元。 　　贵州茅台本次大手笔分红，是年内A股龙头公司积极回报股东的缩影。以除息日为统计口径，截至目前，A股上市公司年内现金分红总额高达2.36万亿元。",
+   "url": "http://finance.eastmoney.com/a/202611303942549061.html",
    "has_report": false,
    "report_id": ""
   },
