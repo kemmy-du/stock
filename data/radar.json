@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-29 20:44",
+ "generated_at": "2026-11-29 21:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 202,
+ "total": 203,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -372,6 +372,23 @@
    "score": 85,
    "summary": "以上市公告书披露为口径，该ETF重仓的第一大重仓股贵州茅台上涨2.19%，第二大重仓的工商银行上涨近4%，其后的立讯精密下跌5.68%，中际旭创下跌3.86%。",
    "url": "http://stock.eastmoney.com/a/202611223936868014.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1985774144bf9752",
+   "title": "湾财周报 | 大事 保时捷们回归广州车展；懂车帝最新回应；摩根大通上调茅台目标价",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-29",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "南都湾财社-酒水新消费指数课题组记者留意到，摩根大通分析师曾于今年5月将评级下调至中性，这次调整也意味着，该行在半年之内调整了其对贵州茅台的投资态度和方向。 　　最新股价动态来看。11月27日午盘收盘，贵州茅台报1454.69元/股跌0.97%。",
+   "url": "http://finance.eastmoney.com/a/202611293942507683.html",
    "has_report": false,
    "report_id": ""
   },
