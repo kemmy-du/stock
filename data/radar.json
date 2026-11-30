@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 06:51",
+ "generated_at": "2026-12-01 07:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 237,
+ "total": 241,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -21,6 +21,24 @@
    "score": 265,
    "summary": "先进封装塑封材料尚处于研发、送样及客户验证等阶段 　　华胜天成提示股票交易风险：前三季度向华为供货金额不足100万元 　　金螳螂：公司不从事半导体芯片设计、制造、封装测试等核心产业 　　丽尚国潮：元明控股拟部分要约收购公司10%股份 　　天目药业：控股股东终止公开征集转让公司部分股份 　　沃格光电",
    "url": "http://finance.eastmoney.com/a/202611303943174742.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "75facf99c29ace6b",
+   "title": "多只连板牛股 紧急澄清",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发",
+    "公告"
+   ],
+   "score": 215,
+   "summary": "5. 2连板沃格光电：11月30日晚公告称，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款。",
+   "url": "http://finance.eastmoney.com/a/202612013943394217.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -721,6 +739,24 @@
    "score": 55,
    "summary": "获得补贴（资助）",
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220626.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "5b179b4b9a18c08e",
+   "title": "【早报】深夜，美股存储芯片、光通信板块大涨；MSCI中国指数调整生效，新纳入华电新能、云南锗业、中际旭创3只个股",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "9、沃格光电公告，拟定增募资不超15亿元，投建玻璃基Mini LED背光模组等项目。 　　10、珂玛科技公告，拟通过股权收购及现金增资取得艾成科技23.5%股权，后者主营陶瓷基板解决方案。 　　11、恒瑞医药公告，1类创新药HRS-9231注射液上市申请获受理。",
+   "url": "http://finance.eastmoney.com/a/202612013943403173.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -1502,6 +1538,40 @@
    "score": 30,
    "summary": "2 茅台回复“张雪在线求助买酒”：已联系张雪对接购酒，将全力满足需求并服务好 　　张雪机车、贵州茅台（SH600519，股价1465.50元，市值1.83万亿元）：11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台是否设有大客户通道。",
    "url": "http://finance.eastmoney.com/a/202612013943376812.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b9454de1d61e5226",
+   "title": "以军开火；伊朗传出爆炸声；特朗普：以色列组建新政府前不应打伊朗；美股收涨，Anthropic涨近16%丨每经早参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "2 茅台回复“张雪在线求助买酒”：已联系张雪对接购酒，将全力满足需求并服务好 　　张雪机车、贵州茅台（SH600519，股价1465.50元，市值1.83万亿元）：11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台是否设有大客户通道。",
+   "url": "http://finance.eastmoney.com/a/202612013943405297.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "bd0aa067247be7b4",
+   "title": "中国11月官方制造业PMI小幅回升；英伟达11月跌超25%｜21早新闻",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "2、11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台是否设有大客户通道。张雪在视频中称，今年公司经营盈利，决定为张雪机车全体员工每人发放一瓶茅台作为福利。",
+   "url": "http://finance.eastmoney.com/a/202612013943402079.html",
    "has_report": false,
    "report_id": ""
   },
