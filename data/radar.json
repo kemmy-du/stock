@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 16:18",
+ "generated_at": "2026-11-30 16:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 224,
+ "total": 227,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -2307,6 +2307,57 @@
    "score": 0,
    "summary": "不过，茅台重庆经销商反馈表示，一次最多只能采购6箱，需要连续25天下单，张雪在线寻求贵州茅台大客户通道。",
    "url": "http://finance.eastmoney.com/a/202611303942838442.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "53fbdecb73fc3422",
+   "title": "张雪在线求茅台大客户通道，贵州茅台回应",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "随后，贵州茅台在评论区留言称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
+   "url": "http://finance.eastmoney.com/a/202611303942891723.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6d06d70c5f898cdb",
+   "title": "张雪在线求购，茅台隔空回应",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "刚刚，记者注意到，贵州茅台方面进行留言回应称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。” 　　作者：刘逸鹏",
+   "url": "http://finance.eastmoney.com/a/202611303942878634.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f4dd6cf872d4ca83",
+   "title": "张雪：今年公司挣钱了 年底全员同事发一瓶茅台",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "不过，茅台重庆经销商反馈表示，一次最多只能采购6箱，需要连续25天下单，张雪在线寻求贵州茅台大客户通道。 　　每日经济新闻",
+   "url": "http://finance.eastmoney.com/a/202611303942866492.html",
    "has_report": false,
    "report_id": ""
   },
