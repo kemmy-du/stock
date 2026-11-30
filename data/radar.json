@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 20:19",
+ "generated_at": "2026-11-30 20:49",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 260,
+ "total": 264,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -461,6 +461,24 @@
    "score": 60,
    "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1465.50元，下跌0.47%，其次是寒武纪、联讯仪器等，最新收盘价分别为1144.99元、834.58元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨8.22%，跑赢沪指6.33个百分点。",
    "url": "http://finance.eastmoney.com/a/202611303942936017.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8fe874b90130fdab",
+   "title": "2026年实现盈利，张雪年底拟为每名员工发茅台",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "negative",
+   "tags": [
+    "利好",
+    "利空"
+   ],
+   "score": 60,
+   "summary": "不过，由于经销商存在单次采购数量限制，张雪公开向贵州茅台询问是否设有大客户采购通道。张雪同时表示，除茅台酒外，公司还将向员工发放现金福利。 　　从去年亏损到今年实现盈利，成立仅两年多的张雪机车，经营状况发生了怎样的变化？",
+   "url": "http://finance.eastmoney.com/a/202611303943098747.html",
    "has_report": false,
    "report_id": ""
   },
@@ -930,6 +948,23 @@
    "score": 55,
    "summary": "董事长沈家雯拟1000万元—2000万元增持公司股份 　　【签大单】 　　福龙马：11月公司预中标2个环卫服务项目 　　围海股份：中标2.47亿元住宅施工项目 　　金冠电气：中标2741.98万元国家电网采购项目 　　理工导航：控股子公司签订2536.56万元销售合同 　　【再融资】 　　沃格光电",
    "url": "http://finance.eastmoney.com/a/202611303943058736.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "6702a8b5b884fe46",
+   "title": "耗资5009万元！6260亿光模块龙头今日本轮首次回购近10万股|盘后公告集锦",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "融资&定增 　　【2连板沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等】 　　沃格光电(603773.SH)公告称，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款",
+   "url": "http://finance.eastmoney.com/a/202611303943087765.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -2062,6 +2097,23 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "06fc069a84f53124",
+   "title": "11月30日晚间沪深上市公司重大事项公告最新快递",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "沃格光电：拟定增募资不超15亿元 用于玻璃基MiniLED显示背光模组等项目 　　沃格光电(603773)11月30日披露2026年度向特定对象发行A股股票预案，拟募资不超15亿元，用于玻璃基MiniLED显示背光模组项目、补充流动资金及偿还银行贷款。",
+   "url": "http://finance.eastmoney.com/a/202611303943016031.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "f2583fc29dac6b96",
    "title": "AI交易回暖 美股集体收涨；国常会：加力发挥“国家队”稳市作用｜21早新闻",
    "stock_code": "600519",
@@ -2927,6 +2979,23 @@
    "url": "http://finance.eastmoney.com/a/202611303943052746.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "241da50af6bcfce4",
+   "title": "11月30日晚间上市公司利好消息一览(附名单)",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "沃格光电：拟定增募资不超15亿元 用于玻璃基MiniLED显示背光模组等项目 　　沃格光电(603773)11月30日披露2026年度向特定对象发行A股股票预案，拟募资不超15亿元，用于玻璃基MiniLED显示背光模组项目、补充流动资金及偿还银行贷款。",
+   "url": "http://finance.eastmoney.com/a/202611303943103257.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "a734342878abada1",
