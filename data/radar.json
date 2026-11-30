@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 07:46",
+ "generated_at": "2026-11-30 08:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 206,
+ "total": 207,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -680,6 +680,24 @@
    "score": 55,
    "summary": "回溯2001年上市以来，贵州茅台累计现金分红已达到4011.45亿元。 　　贵州茅台本次大手笔分红，是年内A股龙头公司积极回报股东的缩影。以除息日为统计口径，截至目前，A股上市公司年内现金分红总额高达2.36万亿元。",
    "url": "http://finance.eastmoney.com/a/202611303942549061.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "391bd7fd1898ea54",
+   "title": "贵州茅台：拟中期分红派现约320亿元；会稽山与亳州鹏翔商贸交流丨酒业早参?",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "丨2026年11月30日 星期一丨 　　NO.1 贵州茅台：拟中期分红派现约320亿元 　　贵州茅台11月27日收盘后发布公告，拟中期分红每股派发现金红利25.6元（含税）、合计派发现金股利约320亿元，这也是公司中期分红机制落地以来最高水平。",
+   "url": "http://finance.eastmoney.com/a/202611303942584753.html",
    "has_report": false,
    "report_id": ""
   },
