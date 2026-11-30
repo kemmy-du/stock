@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 08:46",
+ "generated_at": "2026-11-30 09:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 209,
+ "total": 210,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -718,6 +718,24 @@
    "score": 55,
    "summary": "丨2026年11月30日 星期一丨 　　NO.1 贵州茅台：拟中期分红派现约320亿元 　　贵州茅台11月27日收盘后发布公告，拟中期分红每股派发现金红利25.6元（含税）、合计派发现金股利约320亿元，这也是公司中期分红机制落地以来最高水平。",
    "url": "http://finance.eastmoney.com/a/202611303942584753.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5332682fe57b4af5",
+   "title": "财闻早知道丨融资保证金比例下限今起降至80% 三星大幅上调存储芯片合约价",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "六、重要公告 　　贵州茅台（600519.SH）：董事会审议通过2026年中期利润分配方案，向全体股东每股派发现金红利25.60元（含税）；以截至10月31日总股本12.5亿股计算，合计派发现金红利320.02亿元（含税）。本次分配无需提交股东会审议。",
+   "url": "http://finance.eastmoney.com/a/202611303942601822.html",
    "has_report": false,
    "report_id": ""
   },
