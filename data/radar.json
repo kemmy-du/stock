@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 13:47",
+ "generated_at": "2026-11-30 14:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 219,
+ "total": 221,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -1359,6 +1359,23 @@
    "report_id": ""
   },
   {
+   "id": "4a0bd536bd79913d",
+   "title": "张雪：给全体员工每人发一瓶茅台",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台有没有大客户通道。 张雪称今年公司挣钱了，决定给张雪机车全体员工每人发一瓶茅台，但去经销商处购买时，经销商称一次只能采购6箱，需要连续41天下单。",
+   "url": "http://finance.eastmoney.com/a/202611303942770084.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "da5c51502772ccb0",
    "title": "财经周报：11月23日至11月29日",
    "stock_code": "600519",
@@ -2222,6 +2239,23 @@
    "score": 0,
    "summary": "上证50ETF华夏（510050.SH）：跟踪的上证50指数，精选沪市市值最大的50只龙头股，经过近几年指数调仓，金融、消费等传统行业权重大幅降低，目前高弹性的信息技术板块和防御的金融、消费板块均有布局，截至2026年10月30日，指数前十大权重股分别为贵州茅台、中国平安、招商银行",
    "url": "http://stock.eastmoney.com/a/202611303942741277.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3ffab2d372550366",
+   "title": "沪深300ETF华夏（510330）份额创近半年新高，机构称“迎接跨年行情”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "权重股方面，中微公司、中国平安、中际旭创震荡上涨；招商银行、紫金矿业、贵州茅台小幅调整。",
+   "url": "http://stock.eastmoney.com/a/202611303942769351.html",
    "has_report": false,
    "report_id": ""
   },
