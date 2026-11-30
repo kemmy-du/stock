@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 09:16",
+ "generated_at": "2026-11-30 09:46",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 210,
+ "total": 211,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -2068,6 +2068,23 @@
    "score": 25,
    "summary": "1、嘉实新消费股票A：白酒、家电与纺服食品占比较高 　　序号股票代码股票名称占净值比例1600519贵州茅台9.02%2000333美的集团8.38%3000651格力电器7.66%4600060海信视像6.45%5002003伟星股份6.36%6603345安井食品6.07%7002832",
    "url": "http://fund.eastmoney.com/a/202611233937692147.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b20593bbce5e9485",
+   "title": "基金忠言｜“政策底”已明确，消费主题基金怎么选？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "不过，贵州茅台、美的集团、伊利股份等消费股经过漫长的筑底后，持续逆市上涨，重仓这些股票的消费主题基金净值表现良好。",
+   "url": "http://finance.eastmoney.com/a/202611303942618355.html",
    "has_report": false,
    "report_id": ""
   },
