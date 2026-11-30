@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 20:49",
+ "generated_at": "2026-11-30 21:19",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 264,
+ "total": 266,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -965,6 +965,41 @@
    "score": 55,
    "summary": "融资&定增 　　【2连板沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等】 　　沃格光电(603773.SH)公告称，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款",
    "url": "http://finance.eastmoney.com/a/202611303943087765.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "6f71950bb6ec29de",
+   "title": "中际旭创今日回购股份；源杰科技子公司拟投建半导体项目丨公告精选",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等 　　沃格光电公告称，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款。",
+   "url": "http://finance.eastmoney.com/a/202611303943131262.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "b27e3d02832eb746",
+   "title": "沃格光电：关于变更注册资本及修订《公司章程》的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "证券日报网讯11月30日，沃格光电发布公告称，公司于2026年11月30日召开第五届董事会第十一次会议，审议通过《关于变更注册资本及修订〈公司章程〉的议案》，同意变更注册资本并办理工商变更登记。",
+   "url": "http://finance.eastmoney.com/a/202611303943140458.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -1957,23 +1992,6 @@
    "score": 25,
    "summary": "其他",
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220617.html",
-   "has_report": true,
-   "report_id": "CN-603773-2026-11-07"
-  },
-  {
-   "id": "16d3d392ff43e68f",
-   "title": "沃格光电:江西沃格光电集团股份有限公司关于变更注册资本及修订《公司章程》的公告",
-   "stock_code": "603773",
-   "stock_name": "沃格光电",
-   "market": "CN",
-   "date": "2026-12-01",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "公司注册资本变更公司章程修订",
-   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220624.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -2996,6 +3014,23 @@
    "url": "http://finance.eastmoney.com/a/202611303943103257.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "5c4a4452eda8665d",
+   "title": "贵州茅台，回复张雪",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "不过，茅台重庆经销商反馈表示，一次最多只能采购6箱，张雪在线寻求贵州茅台大客户通道。 　　对于张雪在线求助大客户通道，贵州茅台方面进行留言回应称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
+   "url": "http://finance.eastmoney.com/a/202611303943130144.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "a734342878abada1",
