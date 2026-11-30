@@ -1,10 +1,29 @@
 {
- "generated_at": "2026-11-30 21:49",
+ "generated_at": "2026-11-30 22:19",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 269,
+ "total": 273,
  "items": [
+  {
+   "id": "b1efe2acd0a62dfa",
+   "title": "公告精选：多家公司接力增持回购！*ST瑞茂、全筑股份将停牌核查股票交易情况",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "公告",
+    "利好"
+   ],
+   "score": 265,
+   "summary": "先进封装塑封材料尚处于研发、送样及客户验证等阶段 　　华胜天成提示股票交易风险：前三季度向华为供货金额不足100万元 　　金螳螂：公司不从事半导体芯片设计、制造、封装测试等核心产业 　　丽尚国潮：元明控股拟部分要约收购公司10%股份 　　天目药业：控股股东终止公开征集转让公司部分股份 　　沃格光电",
+   "url": "http://finance.eastmoney.com/a/202611303943174742.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
   {
    "id": "ce9d8dcead1f7943",
    "title": "不到1分钟，直线涨停！",
@@ -162,6 +181,23 @@
    "score": 115,
    "summary": "贵州茅台2026年中期利润分配方案：拟10派256元。 　　龙洲股份：控股孙公司中汽宏远继续临时停工停产。 　　*ST卓然：公司股票将于12月4日终止上市暨摘牌。 　　智飞生物：司美格鲁肽注射液体重管理适应症申请生产注册获得受理。",
    "url": "http://finance.eastmoney.com/a/202611273941900359.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f732f7422bc249c4",
+   "title": "晚间重大事件汇总",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "97.73%，12月1日起停牌核查； 　　②华锐精密：筹划购买明和通达100%股权，12月1日起停牌； 　　③*ST瑞茂：12月1日起停牌核查股票交易情况； 　　④青岛啤酒：拟使用不超152亿元闲置自有资金进行委托理财及证券投资； 　　⑤新亚强：涉嫌信息披露违法违规，被证监会立案； 　　⑥贵州茅台回应张雪机车",
+   "url": "http://finance.eastmoney.com/a/202611303943176858.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2132,6 +2168,23 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "7d85e04a1bf1ff6c",
+   "title": "11月30日晚间重要公告集锦",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "沃格光电：拟定增募资不超15亿元 投资玻璃基Mini LED显示背光模组项目 　　上证报中国证券网讯（记者 潘建樑）沃格光电晚间公告，公司拟向不超过35名特定投资者发行不超过67,403,589股公司股份，预计募集资金总额不超过150,000.00万元，扣除发行费用后的净额拟投资于玻璃基",
+   "url": "http://finance.eastmoney.com/a/202611303943183583.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "f2583fc29dac6b96",
    "title": "AI交易回暖 美股集体收涨；国常会：加力发挥“国家队”稳市作用｜21早新闻",
    "stock_code": "600519",
@@ -3080,6 +3133,23 @@
    "score": 0,
    "summary": "为此，张雪在线喊话贵州茅台（600519.SH），询问是否有大客户采购通道。",
    "url": "http://finance.eastmoney.com/a/202611303943160445.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f23d0e2d5d8f8b53",
+   "title": "张雪在线求大客户通道，贵州茅台：自营店单日每款产品可购买10箱",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "红星资本局从贵州茅台处获悉，茅台酒销售公司已经与张雪机车取得联系，对于消费者日常购酒需求，企业和个人均可到贵州茅台全国各地自营店购买，每一客户单日每款产品可购买10箱。",
+   "url": "http://finance.eastmoney.com/a/202611303943174893.html",
    "has_report": false,
    "report_id": ""
   },
