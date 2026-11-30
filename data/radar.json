@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 08:16",
+ "generated_at": "2026-11-30 08:46",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 207,
+ "total": 209,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -20,6 +20,26 @@
    "score": 190,
    "summary": "龙头股宇树科技午后涨停，股价突破700元，市值超2800亿元，成为A股目前第三高价股，股价仅次于贵州茅台和寒武纪。 　　消息面上，特斯拉CEO埃隆·马斯克近日在采访中表示，Optimus人形机器人有望在12个月至18个月内完成多步骤复杂操作，先用于重工业，再进入家庭。",
    "url": "http://finance.eastmoney.com/a/202611233937297112.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d1e930b84bb393c9",
+   "title": "盘前必读丨央行发布2026年金融稳定报告；A股重要调整今起实施",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "negative",
+   "tags": [
+    "突发",
+    "公告",
+    "利好",
+    "利空"
+   ],
+   "score": 185,
+   "summary": "控股股东及一致行动人部分股份将被司法拍卖 　　镇洋发展：A股股票自12月4日起连续停牌直至终止上市，12月3日为最后交易日 　　万丰股份：拟以2500万元-5000万元回购公司股份 　　奥拓电子：首次回购股份23万股，成交金额107.43万元 　　信宇人：累计回购股份比例达1.39%，回购金额1778.21万元 　　贵",
+   "url": "http://forex.eastmoney.com/a/202611303942590374.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1571,6 +1591,23 @@
    "score": 30,
    "summary": "不过，18只主动ETF在核心重仓股选择上，出现了一定交集： 　　根据Wind据基金公司发布的PCF清单估算的持仓情况来看，贵州茅台是被主动ETF持有市值最多的股票，共6只产品持有。 　　宁德时代是受到最多主动ETF青睐的股票，被12只产品持有。",
    "url": "http://finance.eastmoney.com/a/202611233937580085.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4eebe0b020df2fc0",
+   "title": "牛市早报｜国常会：加力发挥“国家队”稳市作用，融资保证金比例降至80%今起施行",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "根据公告，截至2026年9月30日，贵州茅台母公司报表中未分配利润约为1610.69亿元。这是贵州茅台自2024年启动中期分红以来金额最高的一次，2024年、2025年中期分红金额均为300亿元。 　　11、据澎湃新闻，OpenAI正式对苹果提起反诉。",
+   "url": "http://forex.eastmoney.com/a/202611303942589522.html",
    "has_report": false,
    "report_id": ""
   },
