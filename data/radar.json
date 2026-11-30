@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 14:47",
+ "generated_at": "2026-11-30 15:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 221,
+ "total": 222,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -1372,6 +1372,23 @@
    "score": 30,
    "summary": "11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台有没有大客户通道。 张雪称今年公司挣钱了，决定给张雪机车全体员工每人发一瓶茅台，但去经销商处购买时，经销商称一次只能采购6箱，需要连续41天下单。",
    "url": "http://finance.eastmoney.com/a/202611303942770084.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1c6fb58c775c214f",
+   "title": "挣了“1个小目标”后，张雪在线“求购”茅台：全体员工每人发一瓶，“不用说了，钱也会发”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台有没有大客户通道。 张雪称今年公司挣钱了，决定给张雪机车全体员工每人发一瓶茅台，但去经销商处购买时，经销商称一次只能采购6箱，需要连续41天下单。",
+   "url": "http://finance.eastmoney.com/a/202611303942806156.html",
    "has_report": false,
    "report_id": ""
   },
