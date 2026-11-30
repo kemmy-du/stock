@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 05:51",
+ "generated_at": "2026-12-01 06:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 236,
+ "total": 237,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1485,6 +1485,23 @@
    "score": 55,
    "summary": "此前在半年度业绩说明会上，贵州茅台高管表示，目前公司进一步优化国内市场渠道统筹，所有茅台集团子公司、本公司子公司、惠群公司原销售的贵州茅台酒，计划将于年内有序回到贵州茅台酒销售公司。",
    "url": "http://finance.eastmoney.com/a/202611243938354031.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ea332791dc354b1e",
+   "title": "加拿大、乌克兰等九国启动防务银行；英伟达11月跌超25%；事关腿式机器人 出口管制；李开复曝黄仁勋曾登门请教DeepSeek丨每经早参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "2 茅台回复“张雪在线求助买酒”：已联系张雪对接购酒，将全力满足需求并服务好 　　张雪机车、贵州茅台（SH600519，股价1465.50元，市值1.83万亿元）：11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台是否设有大客户通道。",
+   "url": "http://finance.eastmoney.com/a/202612013943376812.html",
    "has_report": false,
    "report_id": ""
   },
