@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 15:48",
+ "generated_at": "2026-11-30 16:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 222,
+ "total": 224,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -392,6 +392,23 @@
    "score": 60,
    "summary": "【公司事件】 　　贵州茅台（600519.SH）：发布2026年中期利润分配方案，拟向全体股东每股派发现金红利25.6元（含税），合计派发现金红利320.02亿元（含税）。",
    "url": "http://forex.eastmoney.com/a/202611303942571840.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f651e7fcf05a1f08",
+   "title": "科技进攻、银行板块退潮！食品饮料ETF华夏（515170）连续两日迎增量资金入场",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "权重股方面，山西汾酒上涨1.27%，水井坊上涨0.92%，东鹏饮料上涨0.52%，泸州老窖上涨0.47%，今世缘上涨0.28%；新乳业下跌0.68%，伊利股份下跌0.58%，五粮液下跌0.48%，贵州茅台下跌0.47%，安琪酵母下跌0.40%。",
+   "url": "http://stock.eastmoney.com/a/202611303942855498.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2273,6 +2290,23 @@
    "score": 0,
    "summary": "权重股方面，中微公司、中国平安、中际旭创震荡上涨；招商银行、紫金矿业、贵州茅台小幅调整。",
    "url": "http://stock.eastmoney.com/a/202611303942769351.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9a7a164f45f7c789",
+   "title": "张雪：决定年底全员发茅台 在线寻大客户通道",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "不过，茅台重庆经销商反馈表示，一次最多只能采购6箱，需要连续25天下单，张雪在线寻求贵州茅台大客户通道。",
+   "url": "http://finance.eastmoney.com/a/202611303942838442.html",
    "has_report": false,
    "report_id": ""
   },
