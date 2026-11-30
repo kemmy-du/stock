@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 12:17",
+ "generated_at": "2026-11-30 12:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 216,
+ "total": 217,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -2170,6 +2170,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年10月30日，中证A500指数(000510)前十大权重股分别为贵州茅台、中际旭创、宁德时代、中国平安、招商银行、紫金矿业、美的集团、长江电力、药明康德、兴业银行，前十大权重股合计占比20.42%。",
    "url": "http://stock.eastmoney.com/a/202611303942666134.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "498f3c40b7d95b07",
+   "title": "五星茅台上架背后：茅台的“开源节流”｜观酒周报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "11月28日，五星53%vol 500ml贵州茅台酒开始在“i茅台”销售，每天上午9点和晚上8点定时投放，定价1629元——比飞天茅台便宜10元。消费者可按整箱购买，也可按瓶购买。",
+   "url": "http://finance.eastmoney.com/a/202611303942719949.html",
    "has_report": false,
    "report_id": ""
   },
