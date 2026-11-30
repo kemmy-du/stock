@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 22:19",
+ "generated_at": "2026-11-30 22:49",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 273,
+ "total": 276,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -200,6 +200,23 @@
    "url": "http://finance.eastmoney.com/a/202611303943176858.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "c653a4a5e9823b2e",
+   "title": "PCB全产业链紧缺警报发酵 生益科技2连板丨牛股复盘",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "电子元件及设备涨停33家 　　其中，骏亚科技3连板，华丰科技、精智达、腾景科技、卡莱特、胜蓝股份、精测电子、力鼎光电、利通电子、科森科技、可川科技、旭光电子、福晶科技、航天电器、维通利、永新光学、华正新材、江南新材、中瓷电子、恒铭达、深南电路、江海股份、兴森科技、东山精密、大族激光、华工科技、沃格光电",
+   "url": "http://stock.eastmoney.com/a/202611303943230579.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "55d471f511ec4d5e",
@@ -515,6 +532,24 @@
    "score": 60,
    "summary": "不过，由于经销商存在单次采购数量限制，张雪公开向贵州茅台询问是否设有大客户采购通道。张雪同时表示，除茅台酒外，公司还将向员工发放现金福利。 　　从去年亏损到今年实现盈利，成立仅两年多的张雪机车，经营状况发生了怎样的变化？",
    "url": "http://finance.eastmoney.com/a/202611303943098747.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dbf3a5faa6893179",
+   "title": "美股三大指数高开 存储板块走强；我国对部分腿式机器人相关物项实施出口管制；李开复曝黄仁勋曾登门请教DeepSeek；新亚强被证监会立案丨每经晚参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "negative",
+   "tags": [
+    "利好",
+    "利空"
+   ],
+   "score": 60,
+   "summary": "（新华社） 　　【公司要闻】 　　1. 11月30日，张雪发布视频作品，在线求助贵州茅台有没有大客户通道。张雪称决定给张雪机车全体员工每人发一瓶茅台。贵州茅台方面留言回应称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。”",
+   "url": "http://finance.eastmoney.com/a/202611303943227313.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1036,6 +1071,24 @@
    "score": 55,
    "summary": "证券日报网讯11月30日，沃格光电发布公告称，公司于2026年11月30日召开第五届董事会第十一次会议，审议通过《关于变更注册资本及修订〈公司章程〉的议案》，同意变更注册资本并办理工商变更登记。",
    "url": "http://finance.eastmoney.com/a/202611303943140458.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "42a1a3b3b3a7524f",
+   "title": "沃格光电：拟定增募资不超15.00亿元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "上证智讯 11月30日，沃格光电发布公告称，公司2026年度向特定对象发行A股股票预案已在上海证券交易所网站及指定媒体上披露，敬请广大投资者注意查阅。",
+   "url": "http://finance.eastmoney.com/a/202611303943222595.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -1692,6 +1745,23 @@
    "report_id": ""
   },
   {
+   "id": "d5a453c6a64320e2",
+   "title": "张雪想给员工每人发一瓶茅台，却被告知限购？贵州茅台回应：尽全力服务好",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "张雪“求购”茅台酒的视频发出没多久，就引起贵州茅台方面的关注。 　　11月30日，南都湾财社-酒水新消费指数课题组记者注意到，张雪机车创始人张雪，在个人社交平台发布视频作品，在线求助“贵州茅台有没有大客户通道”。",
+   "url": "http://finance.eastmoney.com/a/202611303943209485.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "da5c51502772ccb0",
    "title": "财经周报：11月23日至11月29日",
    "stock_code": "600519",
@@ -2113,23 +2183,6 @@
    "score": 25,
    "summary": "为此，张雪在线喊话贵州茅台（600519.SH），询问是否有大客户采购通道。 　　贵州茅台方面对此做出回应，在该视频下方留言称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。” 　　这也由此引发了业内对于i茅台是否将上线团购业务的猜测。",
    "url": "http://finance.eastmoney.com/a/202611303942943479.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "4397a7916accd5ef",
-   "title": "张雪给员工发茅台被告知“一次只能买6箱”，贵州茅台回应：尽全力服务好",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-30",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "在2026年半年度业绩说明会上，贵州茅台已明确，所有茅台集团子公司、本公司子公司、惠群公司原销售的贵州茅台酒计划将于年内有序回到贵州茅台酒销售公司。",
-   "url": "http://finance.eastmoney.com/a/202611303943003934.html",
    "has_report": false,
    "report_id": ""
   },
