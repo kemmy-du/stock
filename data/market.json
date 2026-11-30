@@ -5,43 +5,43 @@
       "name": "上证指数",
       "code": "000001.SH",
       "market": "CN",
-      "close": 3655.31,
-      "change_pct": 1.35
+      "close": 3674.49,
+      "change_pct": 1.89
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
       "market": "CN",
-      "close": 11067.0,
-      "change_pct": 2.34
+      "close": 11153.74,
+      "change_pct": 3.14
     },
     {
       "name": "沪深300",
       "code": "000300.SH",
       "market": "CN",
-      "close": 4098.18,
-      "change_pct": 0.86
+      "close": 4114.32,
+      "change_pct": 1.26
     },
     {
       "name": "纳斯达克综指",
       "code": "IXIC.GI",
       "market": "US",
-      "close": 24129.5,
-      "change_pct": 2.31
+      "close": 24479.21,
+      "change_pct": 1.45
     },
     {
       "name": "标普500",
       "code": "SPX.GI",
       "market": "US",
-      "close": 7297.49,
-      "change_pct": 1.6
+      "close": 7344.73,
+      "change_pct": 0.65
     },
     {
       "name": "道琼斯工业",
       "code": "DJI.GI",
       "market": "US",
-      "close": 50774.94,
-      "change_pct": 1.18
+      "close": 50823.73,
+      "change_pct": 0.1
     }
   ]
 }
