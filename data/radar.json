@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 18:48",
+ "generated_at": "2026-11-30 19:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 237,
+ "total": 255,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -283,6 +283,24 @@
    "url": "http://finance.eastmoney.com/a/202611253939888329.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "460cabc88ebbd832",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于最近五年被证券监管部门和交易所处罚或采取监管措施情况的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "处罚",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220628.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "7f1785890ed58245",
@@ -736,6 +754,24 @@
    "url": "http://stock.eastmoney.com/a/202611233937706676.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "8230dda5f85d781e",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "获得补贴（资助）",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220626.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "329e4dba98621958",
@@ -1461,6 +1497,23 @@
    "report_id": ""
   },
   {
+   "id": "6d35d29c2919c9c2",
+   "title": "茅台官方回应张雪“大客户通道”求助：尽全力服务好",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "11月30日，就张雪求购茅台一事，贵州茅台方面留言回应：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。” 　　同日早些时间，张雪机车创始人张雪在个人社交平台发布视频作品，在线求助贵州茅台有没有大客户通道。",
+   "url": "http://finance.eastmoney.com/a/202611303943002891.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "da5c51502772ccb0",
    "title": "财经周报：11月23日至11月29日",
    "stock_code": "600519",
@@ -1750,6 +1803,125 @@
    "report_id": ""
   },
   {
+   "id": "eed426f01aa53a15",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于2025年员工持股计划首次授予部分第一个锁定期届满暨解锁条件成就的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "员工持股计划",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220618.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "78980b71252c9db8",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于变更公司证券事务代表的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "高管人员任职变动",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220627.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "1c91dfbc09012911",
+   "title": "沃格光电:江西沃格光电集团股份有限公司第五届董事会第十一次会议决议公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "增发预案高管人员任职变动董事会决议公告",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220625.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "4cc91539a8777671",
+   "title": "沃格光电:江西沃格光电集团股份有限公司未来三年(2026年-2028年)股东分红回报规划",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "其他",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220617.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "b7eefe680e5e783e",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于召开2026年第一次临时股东会的通知",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "召开股东大会通知",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220629.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "16d3d392ff43e68f",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于变更注册资本及修订《公司章程》的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "公司注册资本变更公司章程修订",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220624.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "425bd072ee8fb448",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于向特定对象发行A股股票摊薄即期回报的风险提示、填补措施及相关主体承诺的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "其他",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220615.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "4eebe0b020df2fc0",
    "title": "牛市早报｜国常会：加力发挥“国家队”稳市作用，融资保证金比例降至80%今起施行",
    "stock_code": "600519",
@@ -1799,6 +1971,40 @@
    "url": "http://finance.eastmoney.com/a/202611303942943479.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "4397a7916accd5ef",
+   "title": "张雪给员工发茅台被告知“一次只能买6箱”，贵州茅台回应：尽全力服务好",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "在2026年半年度业绩说明会上，贵州茅台已明确，所有茅台集团子公司、本公司子公司、惠群公司原销售的贵州茅台酒计划将于年内有序回到贵州茅台酒销售公司。",
+   "url": "http://finance.eastmoney.com/a/202611303943003934.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "00c35bc8a08aab06",
+   "title": "2连板沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "沃格光电(603773.SH)公告称，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款。",
+   "url": "http://finance.eastmoney.com/a/202611303943007286.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "f2583fc29dac6b96",
@@ -2243,6 +2449,74 @@
    "report_id": ""
   },
   {
+   "id": "07c9c20ebf08a8da",
+   "title": "沃格光电:江西沃格光电集团股份有限公司章程(2026年12月)",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "公司章程",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220632.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "99eafe270bc55060",
+   "title": "沃格光电:江西沃格光电集团股份有限公司2026年度向特定对象发行A股股票预案",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "增发预案",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220621.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "9872346bdce951f3",
+   "title": "沃格光电:江西沃格光电集团股份有限公司前次募集资金使用情况鉴证报告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "保荐/核查意见",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220616.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "43514e0405dc2c9b",
+   "title": "沃格光电:江西沃格光电集团股份有限公司董事会审计委员会关于公司向特定对象发行A股股票相关事项的书面审核意见",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "专项说明/独立意见保荐/核查意见",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220630.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "b20593bbce5e9485",
    "title": "基金忠言｜“政策底”已明确，消费主题基金怎么选？",
    "stock_code": "600519",
@@ -2530,6 +2804,40 @@
    "url": "http://finance.eastmoney.com/a/202611303942935818.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "a82f376209ccf000",
+   "title": "张雪喊话茅台“大客户通道”，知情人士：团购可接但只开普票",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "为此，张雪在线喊话贵州茅台（600519.SH），询问是否有大客户采购通道。 　　贵州茅台方面对此做出回应，在该视频下方留言称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。” 　　这也由此引发了业内对于i茅台是否将上线团购业务的猜测。",
+   "url": "http://finance.eastmoney.com/a/202611303942996823.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "01416fc6fbd88bde",
+   "title": "深度调整期，白酒的增量市场到底藏在哪儿？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "在白酒深度调整背景下，南都湾财社记者注意到，贵州茅台、泸州老窖等头部酒企纷纷走向C端，也有仰韶酒业等区域酒企在“下沉市场”里找增量。 　　白酒传统的营销逻辑彻底失效？",
+   "url": "http://finance.eastmoney.com/a/202611303942990765.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "a734342878abada1",
