@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-30 10:16",
+ "generated_at": "2026-11-30 10:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 211,
+ "total": 213,
  "items": [
   {
    "id": "ce9d8dcead1f7943",
@@ -2085,6 +2085,40 @@
    "score": 0,
    "summary": "不过，贵州茅台、美的集团、伊利股份等消费股经过漫长的筑底后，持续逆市上涨，重仓这些股票的消费主题基金净值表现良好。",
    "url": "http://finance.eastmoney.com/a/202611303942618355.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "615a4e0fbf2a8c3f",
+   "title": "源杰科技大涨 股价反超宇树科技 跻身A股第三高价股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "目前，A股高价股前五位依次为贵州茅台（600519.SH）、寒武纪（688256.SH）、源杰科技（688498.SH）、宇树科技（688836.SH）、联讯仪器（688808.SH）。",
+   "url": "http://finance.eastmoney.com/a/202611303942651611.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5d51c294871ca18d",
+   "title": "主动ETF最新持仓：中际旭创稳居第3，加仓国光电器、海天味业",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-11-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据21财经雷达统计，主动ETF十大重仓股依次为贵州茅台、美的集团、中际旭创、药明康德、宁德时代、招商银行、中信证券、长江电力、中国石油、中国平安。较上期，重仓股名单未变。持股市值前三位是贵州茅台、美的集团、中际旭创，市值分别为6.03亿元、3.85亿元、3.80亿元。",
+   "url": "http://finance.eastmoney.com/a/202611303942651460.html",
    "has_report": false,
    "report_id": ""
   },
