@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 22:54",
+ "generated_at": "2026-12-01 23:25",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 275,
+ "total": 277,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -319,6 +319,23 @@
    "url": "http://finance.eastmoney.com/a/202612013943945298.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "da8e540c322578b1",
+   "title": "【12.1 ETF综述】稀土爆发，“油”飞“色”舞重现！科创暂歇，红利全线飘红！小盘休整，指增逢低吸筹！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "消费一侧，四川启动2026川酒消费券发放平台遴选，瞄准年末旺季拉动动销，皇台酒业涨停，摩根大通将贵州茅台评级上调至超配、目标价1800元。 　　科创50跌3.54%，半导体高位进入估值消化。",
+   "url": "http://stock.eastmoney.com/a/202612013944490583.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "f732f7422bc249c4",
@@ -3242,6 +3259,23 @@
    "score": 0,
    "summary": "药明康德、贵州茅台推荐热度居前 　　从机构推荐数量来看，药明康德获西部证券、开源证券、华福证券、光大证券、国信证券、东北证券、华创证券、方正证券、天风证券9家券商推荐。",
    "url": "http://finance.eastmoney.com/a/202612013944460129.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0f0f5c38d5973dfd",
+   "title": "【数据看盘】多路资金激烈博弈稀土龙头，超5亿元资金买入PCB人气股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，兆易创新位居首位；贵州茅台和生益科技分居二、三位。 　　从深股通前十大成交个股来看，宁德时代位居首位；中际旭创和东山精密分居二、三位。",
+   "url": "http://stock.eastmoney.com/a/202612013944484865.html",
    "has_report": false,
    "report_id": ""
   },
