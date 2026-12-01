@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 13:52",
+ "generated_at": "2026-12-01 14:22",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 256,
+ "total": 259,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -76,6 +76,40 @@
    "score": 160,
    "summary": "此外，摩根大通将贵州茅台评级上调至超配，目标价1800元人民币。",
    "url": "http://finance.eastmoney.com/a/202612013943959793.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1803a7d052923552",
+   "title": "【涨停直击】白酒板块午后拉升，皇台酒业涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "12月1日，白酒概念午后震荡拉升，截至13:27，板块中皇台酒业涨停，贵州茅台涨超1%，金种子酒、古井贡酒等股跟涨。",
+   "url": "http://finance.eastmoney.com/a/202612013943976471.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "35c7152e65585928",
+   "title": "午后，逆市拉升！000995，涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "另外，近日，摩根大通证券股份有限公司将贵州茅台的股票评级由“中性”上调至“超配”，目标价定为1800元人民币，较最新股价存在约23%的上涨空间。",
+   "url": "http://finance.eastmoney.com/a/202612013943969996.html",
    "has_report": false,
    "report_id": ""
   },
@@ -829,6 +863,23 @@
    "url": "http://finance.eastmoney.com/a/202612013943636156.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "0f87da008c7538d4",
+   "title": "前11个月A股回购总额超1680亿元，刷新历史最高纪录，注销式回购规模大增",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "龙头公司频推大额回购计划 　　从单家公司来看，前11个月实际回购金额超过10亿元的公司有24家，回购金额超过20亿元的公司有10家，美的集团、京东方A、宁德时代、中际旭创等公司回购金额超过50亿元， 　　此外，顺丰控股、贵州茅台、三环集团、紫金矿业、海尔智家、格力电器等公司回购金额位居前列",
+   "url": "http://finance.eastmoney.com/a/202612013943976870.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "329e4dba98621958",
