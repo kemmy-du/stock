@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 08:51",
+ "generated_at": "2026-12-01 09:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 244,
+ "total": 245,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2713,6 +2713,23 @@
    "score": 0,
    "summary": "定增&重组 　　沃格光电：公司拟向不超过35名特定投资者发行不超过67,403,589股公司股份，预计募集资金总额不超过150,000.00万元，扣除发行费用后的净额拟投资于玻璃基Mini LED显示背光模组项目及补充流动资金及偿还银行贷款。",
    "url": "http://finance.eastmoney.com/a/202612013943296928.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "0df428bc92aa87d6",
+   "title": "财闻早知道丨美科技股大涨谷歌升逾7% 黄仁勋今日接受美众议院闭门质询",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "沃格光电（603773.SH）拟定增募资不超15亿元：募集资金拟用于玻璃基 Mini LED 显示背光模组项目及补充流动资金、偿还银行贷款。",
+   "url": "http://finance.eastmoney.com/a/202612013943643052.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
