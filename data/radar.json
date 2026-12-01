@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 08:21",
+ "generated_at": "2026-12-01 08:51",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 242,
+ "total": 244,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -757,6 +757,42 @@
    "score": 55,
    "summary": "9、沃格光电公告，拟定增募资不超15亿元，投建玻璃基Mini LED背光模组等项目。 　　10、珂玛科技公告，拟通过股权收购及现金增资取得艾成科技23.5%股权，后者主营陶瓷基板解决方案。 　　11、恒瑞医药公告，1类创新药HRS-9231注射液上市申请获受理。",
    "url": "http://finance.eastmoney.com/a/202612013943403173.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "1f8cdba62adc4d8d",
+   "title": "生物制造产业发展“十五五”规划发布；三星电机拒绝苹果希望MLCC降价要求丨盘前情报",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "公告精选 　　中际旭创：拟20.00亿元至40.00亿元回购公司股份 　　2连板沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等 　　源杰科技：全资子公司拟不超过12.00亿元投建光电半导体研发和制造项目 　　新亚强：因涉嫌信息披露违法违规被证监会立案",
+   "url": "http://finance.eastmoney.com/a/202612013943637040.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "a7a4cbf5f2de5186",
+   "title": "英伟达年末重磅大会召开在即；生物制造产业发展“十五五”规划发布丨盘前情报",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "公告精选 　　中际旭创：拟20.00亿元至40.00亿元回购公司股份 　　2连板沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等 　　源杰科技：全资子公司拟不超过12.00亿元投建光电半导体研发和制造项目 　　新亚强：因涉嫌信息披露违法违规被证监会立案",
+   "url": "http://finance.eastmoney.com/a/202612013943636156.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
