@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 07:51",
+ "generated_at": "2026-12-01 08:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 241,
+ "total": 242,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2048,6 +2048,23 @@
    "score": 25,
    "summary": "增发预案董事会决议公告",
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202611301832220623.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "7c3c3608fdf3e331",
+   "title": "新华财经早报：12月1日",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "（新华财经） 　　沃格光电公告，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款。",
+   "url": "http://stock.eastmoney.com/a/202612013943540377.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
