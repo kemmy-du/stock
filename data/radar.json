@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 15:23",
+ "generated_at": "2026-12-01 15:53",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 264,
+ "total": 266,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -844,6 +844,23 @@
    "report_id": ""
   },
   {
+   "id": "0840745462e78dd1",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于召开2026年第三季度业绩说明会的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "其他",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612011832253528.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "8230dda5f85d781e",
    "title": "沃格光电:江西沃格光电集团股份有限公司关于本次向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
    "stock_code": "603773",
@@ -929,6 +946,24 @@
    "score": 55,
    "summary": "龙头公司频推大额回购计划 　　从单家公司来看，前11个月实际回购金额超过10亿元的公司有24家，回购金额超过20亿元的公司有10家，美的集团、京东方A、宁德时代、中际旭创等公司回购金额超过50亿元， 　　此外，顺丰控股、贵州茅台、三环集团、紫金矿业、海尔智家、格力电器等公司回购金额位居前列",
    "url": "http://finance.eastmoney.com/a/202612013943976870.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c2ccc57223d8796d",
+   "title": "12月第一天 高位股集体走弱！白酒、地产、稀土逆势上涨 什么信号？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "此外，摩根大通将贵州茅台评级上调至超配，目标价1800元人民币。 　　另外，11月30日晚间，中指研究院、克而瑞、亿翰智库等多家机构发布了2026年1—11月房企销售业绩。",
+   "url": "http://finance.eastmoney.com/a/202612013944013340.html",
    "has_report": false,
    "report_id": ""
   },
