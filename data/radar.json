@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 22:24",
+ "generated_at": "2026-12-01 22:54",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 273,
+ "total": 275,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1869,6 +1869,23 @@
    "report_id": ""
   },
   {
+   "id": "00bca8c1df9ba573",
+   "title": "红利增长ETF华夏（563113）打造差异化配置工具",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "成分股大多是各行业龙头企业，包含招商银行、紫金矿业、贵州茅台、海尔智家、国电南瑞等市场熟知的核心资产。龙头企业抗周期能力更强，现金流稳定，股东回报政策连贯，构成指数基本盘。 　　产品由华夏基金管理，拟任基金经理为林海涵，托管人为苏州银行。",
+   "url": "http://stock.eastmoney.com/a/202612013944438243.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "9f5f855e5ce71e00",
    "title": "东方财富财经早餐 11月30日周一",
    "stock_code": "600519",
@@ -3208,6 +3225,23 @@
    "score": 0,
    "summary": "推荐数量上，美的集团最受青睐，获5家券商推荐；平高电气、药明康德、中航沈飞、贵州茅台紧随其后，均获4家券商推荐。赤峰黄金、科伦博泰生物推荐数居前，均获3家券商推荐。行业分布上，上述个股分属家用电器、电力设备、医药生物、国防军工、食品饮料、有色金属等不同行业。",
    "url": "http://finance.eastmoney.com/a/202612013944195292.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e3a86973067bab4a",
+   "title": "券商12月金股出炉（附名单）",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "药明康德、贵州茅台推荐热度居前 　　从机构推荐数量来看，药明康德获西部证券、开源证券、华福证券、光大证券、国信证券、东北证券、华创证券、方正证券、天风证券9家券商推荐。",
+   "url": "http://finance.eastmoney.com/a/202612013944460129.html",
    "has_report": false,
    "report_id": ""
   },
