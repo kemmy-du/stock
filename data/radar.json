@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 19:54",
+ "generated_at": "2026-12-01 20:24",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
@@ -492,6 +492,24 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "77469ed2bdc6ba7c",
+   "title": "沃格光电：关于召开2026年第三季度业绩说明会的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 85,
+   "summary": "证券日报网讯12月1日，沃格光电发布公告称，公司计划于2026年12月9日13:00-14:00举行2026年第三季度业绩说明会。",
+   "url": "http://finance.eastmoney.com/a/202612013944245439.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "7f1785890ed58245",
    "title": "A股指数，重要调整",
    "stock_code": "600519",
@@ -893,23 +911,6 @@
    "url": "http://finance.eastmoney.com/a/202611243938544216.html",
    "has_report": false,
    "report_id": ""
-  },
-  {
-   "id": "0840745462e78dd1",
-   "title": "沃格光电:江西沃格光电集团股份有限公司关于召开2026年第三季度业绩说明会的公告",
-   "stock_code": "603773",
-   "stock_name": "沃格光电",
-   "market": "CN",
-   "date": "2026-12-02",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 55,
-   "summary": "其他",
-   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612011832253528.html",
-   "has_report": true,
-   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "8230dda5f85d781e",
