@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 01:25",
+ "generated_at": "2026-12-02 01:55",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 230,
+ "total": 231,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1641,6 +1641,23 @@
    "score": 55,
    "summary": "数据显示，石头科技、太阳纸业、万华化学、今世缘等个股均有6份至7份表示业绩超预期的研报，罗莱生活和贵州茅台均有5份。",
    "url": "http://finance.eastmoney.com/a/202611253939869747.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "03546b0df194e245",
+   "title": "12月券商金股鱼贯而出 药明康德打卡“人气王”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "位居药明康德之后的是贵州茅台、美的集团，分别获得7家、6家券商推荐。华源证券推荐贵州茅台的理由是，公司C端改革持续见效，三季度经营拐点初步显现，红利风格下的股息率具备一定吸引力。国联民生证券在推荐美的集团时认为，基于“稳增长+高股息”逻辑，公司的业绩与分红确定性均较高。",
+   "url": "http://finance.eastmoney.com/a/202612023944599686.html",
    "has_report": false,
    "report_id": ""
   },
