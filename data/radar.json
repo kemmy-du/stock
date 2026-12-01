@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 17:23",
+ "generated_at": "2026-12-01 17:53",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 271,
+ "total": 272,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2391,6 +2391,23 @@
    "score": 25,
    "summary": "就具体来分析这只基金，三季报显示其重仓股基本为价值蓝筹类标的股，比如贵州茅台、泸州老窖、万华化学等，这类标的在近三个月的市场调整中相对不温不火。 　　再下沉看头号重仓股贵州茅台，9月30日时的被持仓占比达到了顶格的10%，而且其多个季度在组合之中，说明了基金经理的投资风格和特征。",
    "url": "http://fund.eastmoney.com/a/202612013944016391.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a0319ae5764db069",
+   "title": "机构扎堆看好药明康德，大级别反弹下跨年行情有望逐步展开丨券商金股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "2.贵州茅台（600519.SH） 　　华源证券： 　　（1）公司C端改革持续见效，Q3经营拐点初步显现，预计2027年业绩表现持续边际向好。",
+   "url": "http://finance.eastmoney.com/a/202612013944121656.html",
    "has_report": false,
    "report_id": ""
   },
