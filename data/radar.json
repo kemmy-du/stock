@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 23:25",
+ "generated_at": "2026-12-01 23:55",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 277,
+ "total": 278,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -3276,6 +3276,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，兆易创新位居首位；贵州茅台和生益科技分居二、三位。 　　从深股通前十大成交个股来看，宁德时代位居首位；中际旭创和东山精密分居二、三位。",
    "url": "http://stock.eastmoney.com/a/202612013944484865.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c8579cbb8748c497",
+   "title": "地方促消费政策瞄准年末旺季，消费赛道有望受益",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "此外，摩根大通将贵州茅台评级上调至超配，目标价1800元人民币。 　　研究机构表示，食品饮料板块在行业下行期展现韧性，高端白酒凭借稳定现金流与类债券属性获资金青睐，随着机构筹码出清及预期触底，具备配置价值。",
+   "url": "http://stock.eastmoney.com/a/202612013944523295.html",
    "has_report": false,
    "report_id": ""
   },
