@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 16:53",
+ "generated_at": "2026-12-01 17:23",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 269,
+ "total": 271,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -580,6 +580,23 @@
    "score": 85,
    "summary": "数据显示，石头科技、太阳纸业、万华化学、今世缘等个股均有6份至7份表示业绩超预期的研报，罗莱生活和贵州茅台均有5份。中信建投表示，石头科技全球清洁电器龙头地位稳固，新品周期与全球扩张共振、收入高增，费用管控成效显著、盈利能力逆势增强，第二曲线加速兑现，中长期成长空间广阔。",
    "url": "http://finance.eastmoney.com/a/202611243938571286.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "79c7bfdcedec991b",
+   "title": "百元股数量达156只 ，较上一日减少8只",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1481.06元，上涨1.06%，其次是寒武纪、源杰科技等，最新收盘价分别为1067.20元、812.12元。 　　市场表现方面，收盘股价超百元股中，今日平均下跌2.01%，跑输沪指1.43个百分点。",
+   "url": "http://finance.eastmoney.com/a/202612013944079113.html",
    "has_report": false,
    "report_id": ""
   },
@@ -3139,6 +3156,23 @@
    "score": 0,
    "summary": "贵州茅台获7家券商推荐，美的集团获6家券商推荐；中际旭创获5家券商推荐，机构看好AI算力基础设施扩张下光模块需求的持续高增。此外，伊利股份、寒武纪、牧原股份、石头科技均获4家券商共同推荐。",
    "url": "http://finance.eastmoney.com/a/202612013943984472.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d3615d4111b7708e",
+   "title": "食品饮料行业今日净流入资金4.58亿元，莲花控股等7股净流入资金超3000万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料行业资金净流出个股中，资金净流出超3000万元的有5只，净流出资金居前的有贵州茅台、伊利股份、泸州老窖，净流出资金分别为2.05亿元、7626.24万元、5605.63万元。",
+   "url": "http://finance.eastmoney.com/a/202612013944107478.html",
    "has_report": false,
    "report_id": ""
   },
