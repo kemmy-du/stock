@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 10:22",
+ "generated_at": "2026-12-01 10:52",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 248,
+ "total": 250,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2781,6 +2781,40 @@
    "score": 0,
    "summary": "300274 阳光电源 0.66 30660.48 638793.22 5.17 电力设备 688498 源杰科技 15.84 29666.74 204618.88 2.04 电子 600176 中国巨石 9.96 27962.59 445040.95 3.59 建筑材料 600519 贵州茅台",
    "url": "http://finance.eastmoney.com/a/202612013943861241.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "07af6a72b2c8a45e",
+   "title": "沪深300ETF华安（515390）连续3日获净流入，合计吸金1.57亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "具体来看，其重仓股不仅包括贵州茅台、美的集团等消费龙头，也涵盖了中国平安、招商银行等金融巨头，同时囊括了宁德时代、长江电力等新能源与公用事业的领军者，以及中际旭创、新易盛等科技创新先锋，此外还有紫金矿业、药明康德等周期与医药领域的代表企业。",
+   "url": "http://stock.eastmoney.com/a/202612013943898336.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "853bbcfc1fc7a863",
+   "title": "重磅信号稳市后A股迎来久违反弹，沪深300ETF嘉实(159919)备受市场资金关注",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "http://stock.eastmoney.com/a/202612013943894280.html",
    "has_report": false,
    "report_id": ""
   },
