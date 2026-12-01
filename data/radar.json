@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 14:22",
+ "generated_at": "2026-12-01 14:52",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 259,
+ "total": 264,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -110,6 +110,57 @@
    "score": 160,
    "summary": "另外，近日，摩根大通证券股份有限公司将贵州茅台的股票评级由“中性”上调至“超配”，目标价定为1800元人民币，较最新股价存在约23%的上涨空间。",
    "url": "http://finance.eastmoney.com/a/202612013943969996.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "db53d5eb9fe8eab6",
+   "title": "四川拟发放川酒消费券！白酒概念逆市拉升，皇台酒业涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "一是需求坚挺的高端白酒，如贵州茅台、泸州老窖；二是主力产品位于扩容价格带的地产酒，如今世缘、金徽酒。",
+   "url": "http://finance.eastmoney.com/a/202612013943986311.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3504df9533bc6892",
+   "title": "午后，白酒股反弹！000995，封涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "此外，摩根大通将贵州茅台评级上调至“超配”，目标价为1800元人民币。",
+   "url": "http://finance.eastmoney.com/a/202612013943985097.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "79f8d4ffcaeef561",
+   "title": "午后异动！000995，急拉涨停！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "古井贡酒、贵州茅台、金种子酒、今世缘、舍得酒业跟涨。 　　消息面上，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末白酒消费旺季，意在拉动终端动销、缓解渠道库存压力。",
+   "url": "http://finance.eastmoney.com/a/202612013943983523.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2970,6 +3021,40 @@
    "url": "http://finance.eastmoney.com/a/202612013943912076.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "0e1f4acbdef3fd5c",
+   "title": "每经热评  |  茅台该接住的不是“张雪流量”，而是加速改革销售机制的机会",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "视频上了热搜后，贵州茅台官方当天在评论区留言“尽全力服务好”，茅台销售公司随即与张雪机车取得联系，表示将全力满足需求。 　　一家企业的采购需求，经销流程走不通，发一条视频就通了。谁叫他是张雪呢？贵为茅台也不得不温柔以待，甚至有网友喊话，要茅台“接住这波流量”。",
+   "url": "http://finance.eastmoney.com/a/202612013943987272.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6a7c208078874407",
+   "title": "跨年行情蓄势！券商12月“金股”名单揭晓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台获7家券商推荐，美的集团获6家券商推荐；中际旭创获5家券商推荐，机构看好AI算力基础设施扩张下光模块需求的持续高增。此外，伊利股份、寒武纪、牧原股份、石头科技均获4家券商共同推荐。",
+   "url": "http://finance.eastmoney.com/a/202612013943984472.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "b20593bbce5e9485",
