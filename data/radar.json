@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 11:52",
+ "generated_at": "2026-12-01 12:22",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 252,
+ "total": 255,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -166,6 +166,23 @@
    "url": "http://finance.eastmoney.com/a/202611273941900359.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "d4fa69836109780a",
+   "title": "沃格光电抛15亿定增预案，10.6亿元投向玻璃基Mini LED背光模组项目，公司连亏五年累超6亿元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "二级市场上，11月27日、30日，沃格光电连续两个交易日涨停。截至12月1日午盘，该股报54.42元/股。 　　来源：读创财经",
+   "url": "http://finance.eastmoney.com/a/202612013943945298.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "f732f7422bc249c4",
@@ -1629,6 +1646,23 @@
    "report_id": ""
   },
   {
+   "id": "3914fcc6fd74453d",
+   "title": "77只股短线走稳 站上五日均线",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "到目前为止，今日有77只A股价格突破了五日均线，其中乖离率较大的个股有ST中珠、北新建材、晋控煤业等，乖离率分别为3.20%、3.00%、2.75%；贵州茅台、新乳业、仙坛股份等个股乖离率较小，刚刚站上五日均线。",
+   "url": "http://finance.eastmoney.com/a/202612013943947964.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "9f5f855e5ce71e00",
    "title": "东方财富财经早餐 11月30日周一",
    "stock_code": "600519",
@@ -2188,23 +2222,6 @@
    "url": "http://finance.eastmoney.com/a/202611303942943479.html",
    "has_report": false,
    "report_id": ""
-  },
-  {
-   "id": "00c35bc8a08aab06",
-   "title": "2连板沃格光电：拟定增募资不超15亿元 投建玻璃基Mini LED背光模组项目等",
-   "stock_code": "603773",
-   "stock_name": "沃格光电",
-   "market": "CN",
-   "date": "2026-11-30",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "沃格光电(603773.SH)公告称，公司拟向特定对象发行A股股票，募集资金总额不超过15亿元，扣除发行费用后拟用于玻璃基MiniLED显示背光模组项目及补充流动资金及偿还银行贷款。",
-   "url": "http://finance.eastmoney.com/a/202611303943007286.html",
-   "has_report": true,
-   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "06fc069a84f53124",
@@ -2851,6 +2868,40 @@
    "url": "http://stock.eastmoney.com/a/202612013943892295.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "7abb81db31ce1e24",
+   "title": "海力士人均全年奖金近400万；黄仁勋将推出新芯片丨科技风向标",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台方面留言回应称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
+   "url": "http://finance.eastmoney.com/a/202612013943947559.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "680017f9447d471d",
+   "title": "沃格光电拟定增募资不超15亿元 加快玻璃基Mini LED产业化",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "沃格光电自成立起，始终围绕玻璃精加工的工艺展开技术创新升级和储备，公司的玻璃薄化、厚镀铜技术处于国内领先水平。",
+   "url": "http://finance.eastmoney.com/a/202612013943912076.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "b20593bbce5e9485",
