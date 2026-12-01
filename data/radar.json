@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 16:23",
+ "generated_at": "2026-12-01 16:53",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 268,
+ "total": 269,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -178,6 +178,23 @@
    "score": 160,
    "summary": "光迅科技获得逾23亿元主力资金净流入，超声电子、华正新材、拓维信息均获得超10亿元净流入，北方稀土、中嘉博创、莲花控股、贵州茅台等也都获得超5亿元净流入。 　　稀土概念强势拉升 　　稀土永磁概念午后放量拉升，板块指数由跌逾1%转为涨超3%。",
    "url": "http://finance.eastmoney.com/a/202612013944039687.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ad5d28fe34abb5a6",
+   "title": "尾盘异动！301141，猛拉20%涨停！这个板块突然爆发",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "个股方面，光迅科技获得逾23亿元主力资金净流入，超声电子、华正新材、拓维信息均获得超10亿元净流入，北方稀土、中嘉博创、莲花控股、贵州茅台等也都获得超1亿元净流入。 　　稀土永磁概念午后放量拉升，板块指数由跌逾1%转为涨超3%。",
+   "url": "http://finance.eastmoney.com/a/202612013944063622.html",
    "has_report": false,
    "report_id": ""
   },
