@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 09:21",
+ "generated_at": "2026-12-01 09:52",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 245,
+ "total": 246,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1608,6 +1608,23 @@
    "score": 30,
    "summary": "2、11月30日，张雪在个人社交平台发布视频作品，在线求助贵州茅台是否设有大客户通道。张雪在视频中称，今年公司经营盈利，决定为张雪机车全体员工每人发放一瓶茅台作为福利。",
    "url": "http://finance.eastmoney.com/a/202612013943402079.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c5aaec51789dfbf9",
+   "title": "主动ETF最新持仓：中国石油退出前10重仓股，中航光电获加仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "持股市值前三位是贵州茅台、美的集团、中际旭创，市值分别为4.95亿元、3.94亿元、3.41亿元。 中邮证券研报认为，贵州茅台2026年前三季度实现营业收入同比增长1.96%，净利润同比下降0.25%，毛利率与归母净利率有所回落。",
+   "url": "http://finance.eastmoney.com/a/202612013943855570.html",
    "has_report": false,
    "report_id": ""
   },
