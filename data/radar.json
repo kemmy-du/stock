@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-01 09:52",
+ "generated_at": "2026-12-01 10:22",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 246,
+ "total": 248,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2122,6 +2122,23 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "5baf754d3bd00f60",
+   "title": "连续3日净流入！食品饮料ETF华夏（515170）或迎“政策催化+估值低位”窗口",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "同时龙头股持续高分红，伊利承诺近三年分红比例不低于75%，贵州茅台最新中期分红320亿元（含税），占上半年归母净利润的71.89%。联接：华夏中证细分食品饮料ETF联接C（013126.OF）。",
+   "url": "http://stock.eastmoney.com/a/202612013943866645.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "4eebe0b020df2fc0",
    "title": "牛市早报｜国常会：加力发挥“国家队”稳市作用，融资保证金比例降至80%今起施行",
    "stock_code": "600519",
@@ -2749,6 +2766,23 @@
    "url": "http://finance.eastmoney.com/a/202612013943643052.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "638942197fd0f0e2",
+   "title": "131股获融资客大手笔净买入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "300274 阳光电源 0.66 30660.48 638793.22 5.17 电力设备 688498 源杰科技 15.84 29666.74 204618.88 2.04 电子 600176 中国巨石 9.96 27962.59 445040.95 3.59 建筑材料 600519 贵州茅台",
+   "url": "http://finance.eastmoney.com/a/202612013943861241.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "b20593bbce5e9485",
