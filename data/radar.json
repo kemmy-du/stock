@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 09:27",
+ "generated_at": "2026-12-02 09:57",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 235,
+ "total": 237,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -579,6 +579,23 @@
    "score": 60,
    "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
    "url": "http://stock.eastmoney.com/a/202612023945105662.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c8a44bfee5645d7b",
+   "title": "沪深300指数下跌0.78%，沪深300ETF平安(510390)近10个交易日净流入4106.29万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "http://stock.eastmoney.com/a/202612023945109454.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2644,6 +2661,23 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、药明康德。",
    "url": "http://stock.eastmoney.com/a/202612023944991719.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b8aa9107fb86215c",
+   "title": "主动ETF最新持仓：中际旭创降至第6，伊利股份新进前10",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、药明康德，市值分别为5.33亿元、3.65亿元、3.04亿元。 　　贵州茅台是白酒行业龙头，主营茅台酒及系列酒的生产与销售。",
+   "url": "http://finance.eastmoney.com/a/202612023945116993.html",
    "has_report": false,
    "report_id": ""
   },
