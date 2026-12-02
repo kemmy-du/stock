@@ -1,7 +1,7 @@
 import unittest
 from datetime import date
 
-from build_financials import quarter_ends, tidy
+from build_financials import quarter_ends, tidy, assert_publishable, load_prev_count
 from financials_calc import (
     quarter_no, prev_quarter_end, same_quarter_last_year,
     single_from_cum, pct, ratio, annual_sum, build_metrics, new_codes,
@@ -113,6 +113,35 @@ class TestNewCodes(unittest.TestCase):
     def test_identical_snapshot(self):
         prev = {"1": "2026-06-30", "2": "2026-03-31"}
         self.assertEqual(new_codes(prev, dict(prev)), [])
+
+
+class TestPublishGuard(unittest.TestCase):
+    """上游取数为空时不得覆盖线上快照（退出码 3，同 radar 约定）。"""
+
+    def test_normal_build_passes(self):
+        assert_publishable([0] * 5581, 5581)
+
+    def test_first_build_only_needs_absolute_floor(self):
+        assert_publishable([0] * 1200, 0)
+
+    def test_empty_build_exits(self):
+        with self.assertRaises(SystemExit) as ctx:
+            assert_publishable([], 5581)
+        self.assertEqual(ctx.exception.code, 3)
+
+    def test_below_absolute_floor_exits(self):
+        with self.assertRaises(SystemExit):
+            assert_publishable([0] * 500, 0)
+
+    def test_big_drop_exits(self):
+        with self.assertRaises(SystemExit):
+            assert_publishable([0] * 2000, 5581)
+
+    def test_mild_drop_passes(self):
+        assert_publishable([0] * 5000, 5581)
+
+    def test_load_prev_count_tolerates_bad_file(self):
+        self.assertEqual(load_prev_count("/nonexistent/financials.json"), 0)
 
 
 if __name__ == "__main__":

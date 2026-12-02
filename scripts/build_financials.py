@@ -15,6 +15,7 @@ from financials_calc import build_metrics, new_codes
 API = "https://datacenter-web.eastmoney.com/api/data/v1/get"
 HEADERS = {"User-Agent": "Mozilla/5.0", "Referer": "https://data.eastmoney.com/"}
 PAGE = 500
+MIN_ROWS = 1000       # 全 A 股正常 5,500+ 行，低于此判为上游取数异常
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "data", "financials.json")
 CST = timezone(timedelta(hours=8))
@@ -153,6 +154,28 @@ def load_periods(path):
         return {}
 
 
+def load_prev_count(path):
+    """上一版快照的行数；文件缺失或损坏按 0 处理（首版构建不设骤降限制）。"""
+    try:
+        with open(path, encoding="utf-8") as f:
+            return len(json.load(f).get("rows", []))
+    except (OSError, ValueError, TypeError, AttributeError):
+        return 0
+
+
+def assert_publishable(out_rows, prev_count):
+    """上游异常时拒绝覆盖线上快照：行数低于绝对下限或较上一版骤降 40% 以上。
+
+    GitHub Runner 侧偶发拿不到东财报数据（返回空 result），若不拦截会把空表发上线。
+    """
+    n = len(out_rows)
+    if n >= MIN_ROWS and (not prev_count or n >= prev_count * 0.6):
+        return
+    print(f"!! 财报行数异常（本次 {n} 行 / 上一版 {prev_count} 行，下限 {MIN_ROWS}），"
+          f"保留旧快照不写文件", file=sys.stderr)
+    sys.exit(3)
+
+
 def main():
     now = datetime.now(CST)
     today = now.date()
@@ -237,6 +260,7 @@ def main():
     cur_periods = {str(r[0]): r[pi] for r in out_rows if r and r[0]}
     added = new_codes(load_periods(OUT), cur_periods)
     print(f"  new disclosures: {len(added)}", file=sys.stderr)
+    assert_publishable(out_rows, load_prev_count(OUT))
     payload = {
         "generated_at": now.strftime("%Y-%m-%d %H:%M"),
         "trade_date": trade_date,

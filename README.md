@@ -92,6 +92,7 @@ GitHub Pages（main 分支根目录）→ 网页读取 reports/*.json 渲染
 - 筛选：报告期（多选，选项随快照动态生成）、盈利状态、单季营收/归母环比下限、动态 PE/PB 区间、总市值区间、毛利率/净利率/扣非占归母下限；与搜索、多列排序、分页叠加，条件以标签展示可单独移除；年度视图下报告期与环比筛选隐藏，其余阈值改用全年口径
 - 自选股：工具栏「☆ 自选」切换只看 `data/watchlist.json` 里的标的，与上述筛选、搜索、排序共存；清单只存 6 位代码（也兼容 `600519.SH` 写法），增删直接改该文件并推送即可，无需改代码；清单为空时表体提示，不影响默认「全部」视图
 - 更新：GitHub Actions 每天 07:00 与每交易日 18:30（北京时间）各运行一次，依次执行 `scripts/build_financials.py` 与 `scripts/build_market.py`（指数快照，腾讯 A 股 + 新浪美股），数据有变化才提交；也可在 Actions 页手动触发 `workflow_dispatch`
+- 防护：`build_financials.py` 写文件前校验行数，低于 1,000 行或较上一版骤降 40% 以上即退出码 3、不覆盖线上快照（2026-12-01 起 Runner 侧东财报表接口连续返回空，曾把 0 行快照发上线，导致财报页空白）
 - 本地：`python3 scripts/build_financials.py` 生成 `data/financials.json`，再打开 `financials.html`
 - 测试：`cd scripts && python3 -m unittest test_financials_calc -v`、`node scripts/test_financials_core.js`
 
