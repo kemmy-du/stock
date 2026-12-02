@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 13:58",
+ "generated_at": "2026-12-02 14:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 243,
+ "total": 244,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -875,6 +875,24 @@
    "score": 55,
    "summary": "贵州茅台日前披露中期分红方案，每股派现25.60元、合计320亿元，创历年中期分红新高。此外，摩根大通日前发布研报，将贵州茅台目标价定为1800元/股，评级由此前的“中性”上调至“超配”。",
    "url": "http://finance.eastmoney.com/a/202612023945222870.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "21877b474627c361",
+   "title": "贵州茅台中期分红创新高，白酒渠道去库存或迎催化",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "消息面上，贵州茅台披露中期分红方案，每股派现25.60元、合计派息320亿元，创历年中期分红新高。此外，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末白酒消费旺季，意在拉动终端动销、缓解渠道库存压力。",
+   "url": "http://stock.eastmoney.com/a/202612023945270360.html",
    "has_report": false,
    "report_id": ""
   },
