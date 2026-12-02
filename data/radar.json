@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 22:29",
+ "generated_at": "2026-12-02 23:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 255,
+ "total": 256,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2989,6 +2989,23 @@
    "score": 0,
    "summary": "同时，食品饮料板块个股（五粮液、双汇发展、伊利股份、贵州茅台）、公用事业板块个股（国电电力、上海电力、大唐发电、新奥股份）亦有补入。",
    "url": "http://finance.eastmoney.com/a/202612023945661715.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c520a01146995c9f",
+   "title": "【数据看盘】机构扎堆多只华为概念股 超4.6亿元资金卖出歌尔股份",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；寒武纪和药明康德分居二、三位。 　　从深股通前十大成交个股来看，宁德时代位居首位；北方华创和中际旭创分居二、三位。",
+   "url": "http://stock.eastmoney.com/a/202612023945731559.html",
    "has_report": false,
    "report_id": ""
   },
