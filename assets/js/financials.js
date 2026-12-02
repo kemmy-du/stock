@@ -500,7 +500,7 @@
   /** 自选股清单独立于财报快照：小文件、可手工维护，加载失败按空清单处理不影响主表。 */
   async function loadWatchlist() {
     try {
-      const res = await fetch("data/watchlist.json", { cache: "no-cache" });
+      const res = await fetch("data/watchlist.json?cb=" + Date.now());
       if (!res.ok) throw new Error("清单加载失败 " + res.status);
       const json = await res.json();
       state.watchCodes = C.normalizeWatchCodes(json && json.codes);
