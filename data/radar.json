@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 19:59",
+ "generated_at": "2026-12-02 20:29",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 252,
+ "total": 254,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2938,6 +2938,40 @@
    "score": 0,
    "summary": "家用电器 688256 寒武纪 1090.00 2.14 6.37 电子 002281 光迅科技 115.87 10.00 6.32 通信 002916 深南电路 265.00 6.83 6.21 电子 600498 烽火通信 32.18 9.12 5.59 通信 600519 贵州茅台",
    "url": "http://finance.eastmoney.com/a/202612023945485218.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "53d3fd988ab9958f",
+   "title": "券商12月金股出炉！药明康德重回榜首，寒武纪被推荐次数增加最多",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "在贵州茅台的推荐逻辑中，财信证券表示，公司于今年全面启动市场化改革，营销体系与价格机制实现系统性升级。",
+   "url": "http://finance.eastmoney.com/a/202612023945576295.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d1222f306dc0700a",
+   "title": "12月金股暗藏跨年主线 非银“平替”银行 电子重回C位",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股层面，药明康德以9家券商推荐登顶“人气王”，贵州茅台（8家）、美的集团（7家）紧随其后；中际旭创、平高电气、寒武纪均获5家券商青睐；伊利股份、石头科技、山金国际、牧原股份获4家推荐。",
+   "url": "http://finance.eastmoney.com/a/202612023945535715.html",
    "has_report": false,
    "report_id": ""
   },
