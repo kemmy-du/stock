@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 08:57",
+ "generated_at": "2026-12-02 09:27",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 232,
+ "total": 235,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -562,6 +562,23 @@
    "score": 85,
    "summary": "数据显示，石头科技、太阳纸业、万华化学、今世缘等个股均有6份至7份表示业绩超预期的研报，罗莱生活和贵州茅台均有5份。中信建投表示，石头科技全球清洁电器龙头地位稳固，新品周期与全球扩张共振、收入高增，费用管控成效显著、盈利能力逆势增强，第二曲线加速兑现，中长期成长空间广阔。",
    "url": "http://finance.eastmoney.com/a/202611253938861678.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6eb42b62ca5575f0",
+   "title": "上证180指数下跌0.35%，上证180ETF平安(530280)成分股方面涨跌互现，北方稀土领涨10.01%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
+   "url": "http://stock.eastmoney.com/a/202612023945105662.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2593,6 +2610,40 @@
    "score": 25,
    "summary": "其中，中国石化获得3只主动ETF增持，海康威视、中际旭创、华能国际、华夏银行、华鲁恒升、贵州茅台、国电电力、紫金矿业、方正证券、格力电器、京东方A等个股获得2只主动ETF增持。",
    "url": "http://finance.eastmoney.com/a/202611253939696147.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2edc75d3dae0db66",
+   "title": "6只个股大宗交易超5000万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "4.10 1398.80 5231.51 1 3.74 -8.78 603220 中贝通信 -1.43 16.54 292.38 4835.97 1 16.54 0.00 600177 雅戈尔 2.10 9.24 500.00 4590.00 1 9.18 -0.65 600519 贵州茅台",
+   "url": "http://finance.eastmoney.com/a/202612023944990512.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1c9b6caef120ddb7",
+   "title": "主动ETF十大重仓股 新增伊利股份 长江电力退出",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、药明康德。",
+   "url": "http://stock.eastmoney.com/a/202612023944991719.html",
    "has_report": false,
    "report_id": ""
   },
