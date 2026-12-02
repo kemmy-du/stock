@@ -71,6 +71,25 @@
       String(r.name || "").toLowerCase().includes(q));
   }
 
+  /** 自选股清单归一化：兼容 "600519" 与 "600519.SH"，忽略空值、非 6 位代码与非数组输入。 */
+  function normalizeWatchCodes(list) {
+    const out = new Set();
+    if (!Array.isArray(list)) return out;
+    for (const raw of list) {
+      const s = String(raw == null ? "" : raw).trim().toUpperCase();
+      if (!s) continue;
+      const code = s.split(".")[0];
+      if (/^\d{6}$/.test(code)) out.add(code);
+    }
+    return out;
+  }
+
+  /** 按自选股代码集合过滤财报行；集合为空时返回空数组（由页面提示清单为空）。 */
+  function filterByWatchlist(rows, codes) {
+    if (!codes || codes.size === 0) return [];
+    return rows.filter((r) => codes.has(String(r.code)));
+  }
+
   function isNum(v) { return typeof v === "number" && isFinite(v); }
 
   function inRange(v, min, max) {
@@ -251,6 +270,7 @@
   const api = {
     FIELDS, formatYi, formatNum, formatPct, periodLabel,
     fromSnapshot, filterRows, filterByConditions, sortRows, paginate, trendSeries,
+    normalizeWatchCodes, filterByWatchlist,
     CACHE_KEY, readSnapshotCache, writeSnapshotCache, isSameSnapshot,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

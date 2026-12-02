@@ -127,6 +127,27 @@ assert.deepStrictEqual(codes(core.filterByConditions(fRows, { gmMin: 36 }, "y"))
 assert.deepStrictEqual(codes(core.filterByConditions(fRows, { periods: ["2026-09-30"] }, "y")), ["A", "B", "C"]);
 assert.deepStrictEqual(codes(core.filterByConditions(fRows, { revQoqMin: 20, npQoqMin: 0 }, "y")), ["A", "B", "C"]);
 
+// 自选股清单：代码归一化与按代码匹配财报行
+const codesOf = (set) => Array.from(set).sort();
+assert.deepStrictEqual(codesOf(core.normalizeWatchCodes(["600519", " 000001 "])), ["000001", "600519"]);
+assert.deepStrictEqual(
+  codesOf(core.normalizeWatchCodes(["600519.SH", "000001.SZ", "688981"])),
+  ["000001", "600519", "688981"]
+);
+assert.deepStrictEqual(codesOf(core.normalizeWatchCodes(["600519", "600519", "", null, "茅台", "12345", "1234567", undefined])), ["600519"]);
+assert.deepStrictEqual(codesOf(core.normalizeWatchCodes([])), []);
+assert.deepStrictEqual(codesOf(core.normalizeWatchCodes(null)), []);
+assert.deepStrictEqual(codesOf(core.normalizeWatchCodes("600519")), []);
+
+assert.deepStrictEqual(
+  core.filterByWatchlist(rows, core.normalizeWatchCodes(["600519", "300750"])).map((r) => r.code).sort(),
+  ["300750", "600519"]
+);
+// 清单里的代码不在快照中则自然被忽略；空清单返回空数组
+assert.deepStrictEqual(core.filterByWatchlist(rows, core.normalizeWatchCodes(["999999"])), []);
+assert.deepStrictEqual(core.filterByWatchlist(rows, new Set()), []);
+assert.deepStrictEqual(core.filterByWatchlist(rows, null), []);
+
 // 快照缓存：命中 / 缺失 / 损坏 / 存储抛错 / 配额失败 / 同快照判定
 const payload = { generated_at: "2026-10-28 21:24", trade_date: "2026-10-28", fields: ["code"], rows: [["1"]], new_codes: ["1"] };
 const memStore = (init) => {

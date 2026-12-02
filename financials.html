@@ -31,7 +31,7 @@
       <section class="hero">
         <p class="eyebrow">全 A 股 · 财报汇总</p>
         <h1>一屏看完全 A 股的财报成色。</h1>
-        <p>营收、归母净利、扣非净利、毛利率、净利率与估值指标，按最新报告期汇总；季度视图均为单季数据（如 2026二季报即 4–6 月单季，不是半年累计），环比为本季单季对上一单季、同比为本季单季对去年同季；支持多列组合排序、搜索与个股趋势图。</p>
+        <p>营收、归母净利、扣非净利、毛利率、净利率与估值指标，按最新报告期汇总；季度视图均为单季数据（如 2026二季报即 4–6 月单季，不是半年累计），环比为本季单季对上一单季、同比为本季单季对去年同季；支持多列组合排序、搜索、「☆ 自选」只看自选股清单与个股趋势图。</p>
       </section>
 
       <div class="fin-toolbar">
@@ -47,6 +47,8 @@
         <button type="button" class="chip" id="fin-filter-btn" aria-expanded="false" aria-controls="fin-filter-panel">筛选<span class="chip-cnt" id="fin-filter-cnt" hidden>0</span></button>
         <button type="button" class="chip" id="fin-new-chip" hidden aria-pressed="false"
           title="只看上一版快照之后新披露财报的股票，点击切换">新披露 <span class="chip-cnt" id="fin-new-cnt">0</span></button>
+        <button type="button" class="chip" id="fin-watch-chip" aria-pressed="false"
+          title="自选股清单为空，可在 data/watchlist.json 中添加股票代码">☆ 自选 <span class="chip-cnt" id="fin-watch-cnt">0</span></button>
         <div class="radar-status" id="fin-status">正在加载快照…</div>
       </div>
 
@@ -136,7 +138,7 @@
 
   <script defer src="assets/js/common.js?v=20261123a"></script>
   <script defer src="assets/js/charts.js?v=20261123a"></script>
-  <script defer src="assets/js/financials-core.js?v=20261109a"></script>
-  <script defer src="assets/js/financials.js?v=20261109b"></script>
+  <script defer src="assets/js/financials-core.js?v=20261202a"></script>
+  <script defer src="assets/js/financials.js?v=20261202a"></script>
 </body>
 </html>

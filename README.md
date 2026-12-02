@@ -37,6 +37,7 @@ GitHub Pages（main 分支根目录）→ 网页读取 reports/*.json 渲染
 ├── data/market.json      # 指数快照（Actions 每日自动更新）
 ├── data/radar.json       # 雷达快照（东财公告 + 资讯，免 MCP 额度）
 ├── data/financials.json  # 财报汇总快照（脚本生成）
+├── data/watchlist.json   # 自选股清单（手工维护，只存 6 位代码）
 ├── scripts/
 │   ├── financials_calc.py       # 单季/同比/年化计算
 │   ├── build_financials.py      # 财报快照生成
@@ -89,6 +90,7 @@ GitHub Pages（main 分支根目录）→ 网页读取 reports/*.json 渲染
 - 口径：季度视图全部为**单季数据**（不是累计值）：一季报 = Q1 累计，二季报 = 中报 − Q1，三季报 = 三季报累计 − 中报，四季报 = 年报 − 三季报；环比 = 本季单季 ÷ 上一单季 − 1，同比 = 本季单季 ÷ 去年同季单季 − 1；毛利率 = 单季毛利润 ÷ 单季营收；动态 PE = 总市值 ÷ 年化归母净利；「报告期」列标注该行单季所属季度（如 2026二季报，可排序）；「股东总数」为 F10 口径的总股东户数（含 A/B/H 股）、「人均流通股数」为流通股 ÷ 股东总数（股），两者均带较上期变化（环比）列，悬停可看截至日期；连续两个季度无财报的退市整理股不纳入
 - 年度视图：取最新报告期的上一年度，四个单季齐全才汇总，报告期显示为「2025年报」
 - 筛选：报告期（多选，选项随快照动态生成）、盈利状态、单季营收/归母环比下限、动态 PE/PB 区间、总市值区间、毛利率/净利率/扣非占归母下限；与搜索、多列排序、分页叠加，条件以标签展示可单独移除；年度视图下报告期与环比筛选隐藏，其余阈值改用全年口径
+- 自选股：工具栏「☆ 自选」切换只看 `data/watchlist.json` 里的标的，与上述筛选、搜索、排序共存；清单只存 6 位代码（也兼容 `600519.SH` 写法），增删直接改该文件并推送即可，无需改代码；清单为空时表体提示，不影响默认「全部」视图
 - 更新：GitHub Actions 每天 07:00 与每交易日 18:30（北京时间）各运行一次，依次执行 `scripts/build_financials.py` 与 `scripts/build_market.py`（指数快照，腾讯 A 股 + 新浪美股），数据有变化才提交；也可在 Actions 页手动触发 `workflow_dispatch`
 - 本地：`python3 scripts/build_financials.py` 生成 `data/financials.json`，再打开 `financials.html`
 - 测试：`cd scripts && python3 -m unittest test_financials_calc -v`、`node scripts/test_financials_core.js`

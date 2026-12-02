@@ -57,6 +57,7 @@
     sortKeys: [{ key: "mcap", dir: -1 }],
     chartMode: "q", current: null, historyCache: {},
     newCodes: new Set(), onlyNew: false,
+    watchCodes: new Set(), onlyWatch: false,
     filters: emptyFilters(), periodOptions: [],
     generatedAt: "—", tradeDate: "—", pushed: false, cacheNote: null,
   };
@@ -122,6 +123,7 @@
 
   function currentRows() {
     let rows = C.filterRows(state.rows, state.query);
+    if (state.onlyWatch) rows = C.filterByWatchlist(rows, state.watchCodes);
     if (state.onlyNew) rows = rows.filter((r) => isNew(r.code));
     rows = C.filterByConditions(rows, toConditions(), state.view);
     return C.sortRows(rows, state.sortKeys);
@@ -155,10 +157,12 @@
     const pg = C.paginate(rows, state.page, state.size);
     state.page = pg.page;
     if (!pg.items.length) {
-      const narrowed = activeFilterCount() > 0 || state.query.trim() || state.onlyNew;
+      const narrowed = activeFilterCount() > 0 || state.query.trim() || state.onlyNew || state.onlyWatch;
+      const emptyMsg = state.onlyWatch && !state.watchCodes.size
+        ? "自选股清单为空，可在 <code>data/watchlist.json</code> 中添加股票代码"
+        : (narrowed ? "无匹配股票，试试放宽筛选或搜索" : "无匹配股票");
       els.body.innerHTML = '<tr><td colspan="' + cols.length +
-        '" class="empty-state" style="border:0">' +
-        (narrowed ? "无匹配股票，试试放宽筛选或搜索" : "无匹配股票") + "</td></tr>";
+        '" class="empty-state" style="border:0">' + emptyMsg + "</td></tr>";
     } else {
       els.body.innerHTML = pg.items.map((r, i) => {
         const rank = (pg.page - 1) * state.size + i + 1;
@@ -244,6 +248,18 @@
     const cnt = $("#fin-new-cnt");
     if (cnt) cnt.textContent = String(n);
     if (n === 0 && state.onlyNew) state.onlyNew = false;
+  }
+
+  function updateWatchChip() {
+    const chip = els.watchChip;
+    if (!chip) return;
+    chip.classList.toggle("active", state.onlyWatch);
+    chip.setAttribute("aria-pressed", state.onlyWatch ? "true" : "false");
+    const cnt = els.watchCnt;
+    if (cnt) cnt.textContent = String(state.watchCodes.size);
+    chip.title = state.watchCodes.size
+      ? "只看自选股清单里的 " + state.watchCodes.size + " 只股票，点击切换"
+      : "自选股清单为空，可在 data/watchlist.json 中添加股票代码";
   }
 
   /* ---------- 筛选 ---------- */
@@ -343,6 +359,9 @@
     if (!box) return;
     const f = state.filters;
     const parts = [];
+    if (state.onlyWatch) {
+      parts.push(filterChip("watch", "自选股 " + state.watchCodes.size + " 只"));
+    }
     if (state.view !== "y") {
       f.periods.forEach((p) => parts.push(filterChip("period", "报告期 " + C.periodLabel(p), p)));
     }
@@ -381,7 +400,10 @@
 
   function clearFilter(kind, value) {
     const f = state.filters;
-    if (kind === "period") {
+    if (kind === "watch") {
+      state.onlyWatch = false;
+      updateWatchChip();
+    } else if (kind === "period") {
       f.periods = f.periods.filter((p) => p !== value);
       renderPeriodChips();
     } else if (kind === "profit") {
@@ -475,6 +497,20 @@
     }
   }
 
+  /** 自选股清单独立于财报快照：小文件、可手工维护，加载失败按空清单处理不影响主表。 */
+  async function loadWatchlist() {
+    try {
+      const res = await fetch("data/watchlist.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("清单加载失败 " + res.status);
+      const json = await res.json();
+      state.watchCodes = C.normalizeWatchCodes(json && json.codes);
+    } catch (e) {
+      state.watchCodes = new Set();
+    }
+    updateWatchChip();
+    if (state.onlyWatch) applyFilters();
+  }
+
   function bindEvents() {
     els.search.addEventListener("input", () => {
       clearTimeout(timer);
@@ -513,6 +549,15 @@
         updateNewChip();
         scrollTableTop();
         renderBody();
+      });
+    }
+    if (els.watchChip) {
+      els.watchChip.addEventListener("click", () => {
+        state.onlyWatch = !state.onlyWatch;
+        state.page = 1;
+        updateWatchChip();
+        scrollTableTop();
+        applyFilters();
       });
     }
     if (els.filterBtn) {
@@ -815,6 +860,8 @@
     els.search = $("#fin-search");
     els.reset = $("#fin-reset");
     els.newChip = $("#fin-new-chip");
+    els.watchChip = $("#fin-watch-chip");
+    els.watchCnt = $("#fin-watch-cnt");
     els.filterBtn = $("#fin-filter-btn");
     els.filterCnt = $("#fin-filter-cnt");
     els.filterPanel = $("#fin-filter-panel");
@@ -830,6 +877,7 @@
     bindEvents();
     bindDrawer();
     renderHead();
+    loadWatchlist();
     load();
   }
 
