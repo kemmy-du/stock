@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 13:27",
+ "generated_at": "2026-12-02 13:58",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 242,
+ "total": 243,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2765,6 +2765,23 @@
    "score": 0,
    "summary": "据不完全统计，在各家券商的“金股”名单中，药明康德最受机构青睐，入围了8家券商的推荐名单，贵州茅台获得7家券商推荐，美的集团获得6家券商推荐。",
    "url": "http://finance.eastmoney.com/a/202612023945216996.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2c799d1b7e6379d4",
+   "title": "巴菲特的21顿午餐：4位中国客人，段永平带黄峥吃出一个拼多多，有人掌舵公司巨亏70亿",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "午餐前，他送给巴菲特贵州茅台和阿胶，又拿出十几本《滚雪球》请巴菲特签名；席间聊通货膨胀、美元汇率、公司治理、教育、慈善，长达三个多小时。 　　真正让这顿饭载入史册的，是一个小小的动作。",
+   "url": "http://finance.eastmoney.com/a/202612023945236097.html",
    "has_report": false,
    "report_id": ""
   },
