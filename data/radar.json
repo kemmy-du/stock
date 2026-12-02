@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 23:30",
+ "generated_at": "2026-12-03 00:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 256,
+ "total": 230,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -250,23 +250,6 @@
    "report_id": ""
   },
   {
-   "id": "741fa3e345ea3219",
-   "title": "600829，尾盘封板！一则消息引爆，相关概念股大面积涨停",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 160,
-   "summary": "天孚通信获得逾13亿元主力资金净流入，青山纸业获得逾9亿元净流入，贵州茅台获得近7亿元净流入，荣联科技、胜宏科技、长江电力、九阳股份等均获得超5亿元净流入。 　　流感概念全天强势，个股掀涨停潮。",
-   "url": "http://finance.eastmoney.com/a/202611253939555733.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "11dda2c3ca2df4dd",
    "title": "突发！伊朗海军突击队夺回2艘被美军劫持的油轮；美股AI交易回暖，纳指涨超2%；A股重要指数调整；恒大汽车被取消上市地位丨每经早参",
    "stock_code": "600519",
@@ -424,91 +407,6 @@
    "report_id": ""
   },
   {
-   "id": "4afae4c05276a22d",
-   "title": "巨头尾盘重演脉冲式拉升 多只红利股异动",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 100,
-   "summary": "多只红利股尾盘异动，交通银行、中国神华、贵州茅台、长江电力等冲高。 　　多只宽基ETF尾盘集中放量，沪深300ETF华夏20分钟成交超90亿元，沪深300ETF易方达20分钟成交超80亿元。",
-   "url": "http://finance.eastmoney.com/a/202611253939500022.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "d549c84cbe60e1b6",
-   "title": "最后15分钟，突然放量",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 100,
-   "summary": "多只红利股尾盘异动，交通银行、中国神华、贵州茅台、长江电力等冲高。 　　多只ETF尾盘放量 　　多只宽基ETF尾盘快速放量拉升。沪深300ETF华夏最后15分钟成交91.98亿元，全天成交126亿元。",
-   "url": "http://finance.eastmoney.com/a/202611253939536779.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "bd51f057eac72224",
-   "title": "多只宽基ETF尾盘放量！近两个月股票型ETF净流入超7600亿元",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 100,
-   "summary": "多只红利股尾盘异动，交通银行、中国神华、贵州茅台、长江电力等冲高。 　　多只ETF尾盘放量 　　多只宽基ETF尾盘快速放量拉升。沪深300ETF华夏最后15分钟成交91.98亿元，全天成交126亿元。",
-   "url": "http://finance.eastmoney.com/a/202611253939482131.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "468069fc0b6d545d",
-   "title": "四点半观市 | 多只红利股尾盘异动",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 100,
-   "summary": "尾盘，巨头重演脉冲式拉升 　　多只红利股尾盘异动，交通银行、中国神华、贵州茅台、长江电力等冲高。多只宽基ETF尾盘集中放量，沪深300ETF华夏20分钟成交超90亿元，沪深300ETF易方达20分钟成交超80亿元。",
-   "url": "http://finance.eastmoney.com/a/202611253939552870.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "e757a23e5acab1ae",
-   "title": "【中证快报】11月25日中证投资资讯",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 100,
-   "summary": "主力资金净流入前三的个股是天孚通信、青山纸业和贵州茅台，净流入额分别为10.86亿元、5.98亿元和3.55亿元。 　　○九阳股份（002242）11月25日涨停，成交额41.097亿元。盘后龙虎榜数据显示，深股通专用买入3.14亿元，卖出2.17亿元。",
-   "url": "http://finance.eastmoney.com/a/202611253939888329.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "460cabc88ebbd832",
    "title": "沃格光电:江西沃格光电集团股份有限公司关于最近五年被证券监管部门和交易所处罚或采取监管措施情况的公告",
    "stock_code": "603773",
@@ -583,24 +481,6 @@
    "report_id": ""
   },
   {
-   "id": "285ecf3cd17abf8a",
-   "title": "一百五十八家公司获券商“超预期”评价 业绩向好市场反应分化",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "positive",
-   "tags": [
-    "公告",
-    "利好"
-   ],
-   "score": 85,
-   "summary": "数据显示，石头科技、太阳纸业、万华化学、今世缘等个股均有6份至7份表示业绩超预期的研报，罗莱生活和贵州茅台均有5份。中信建投表示，石头科技全球清洁电器龙头地位稳固，新品周期与全球扩张共振、收入高增，费用管控成效显著、盈利能力逆势增强，第二曲线加速兑现，中长期成长空间广阔。",
-   "url": "http://finance.eastmoney.com/a/202611253938861678.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "6eb42b62ca5575f0",
    "title": "上证180指数下跌0.35%，上证180ETF平安(530280)成分股方面涨跌互现，北方稀土领涨10.01%",
    "stock_code": "600519",
@@ -631,6 +511,23 @@
    "score": 60,
    "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
    "url": "http://stock.eastmoney.com/a/202612023945109454.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3fd501ad52c319f2",
+   "title": "巴菲特的作业，中国门徒抄不动了",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "他长期重仓贵州茅台及白酒板块，其代表作易方达蓝筹精选近一年净值下跌约三成，近三年累计回撤明显，年内卸任多只产品基金经理职位，截至三季度末，张坤在管规模不足300亿。",
+   "url": "http://money.eastmoney.com/a/202612023945778066.html",
    "has_report": false,
    "report_id": ""
   },
@@ -808,74 +705,6 @@
    "url": "http://finance.eastmoney.com/a/202611263940697982.html",
    "has_report": false,
    "report_id": ""
-  },
-  {
-   "id": "9335f71f301fb239",
-   "title": "沪指再度探底，低费率沪深300ETF华夏（510330）连续7日获资金买入",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "A股核心标杆指数——沪深300成分股方面涨跌互现，天孚通信上涨7.04%，百利天恒上涨4.68%，复星医药上涨3.64%，青岛啤酒上涨3.38%，贵州茅台上涨0.28%；宁德时代下跌7.42%，中际旭创下跌2.02%，紫金矿业下跌0.86%，招商银行下跌0.85%，中国平安下跌0.31%",
-   "url": "http://stock.eastmoney.com/a/202611253939472987.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "0ff99d8a48b8ca5b",
-   "title": "沪指争夺3500点，低费率沪深300ETF华夏（513330）最后半小时成交激增",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "沪深300成分股方面涨跌互现，天孚通信上涨7.65%，百利天恒上涨5.00%，山西汾酒上涨3.74%，复星医药上涨3.64%，贵州茅台上涨1.02%；拓荆科技下跌9.80%，宁德时代下跌8.33%，中际旭创下跌1.92%，紫金矿业下跌1.03%，招商银行下跌0.74%。",
-   "url": "http://stock.eastmoney.com/a/202611253939498343.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "85fd858eaf6da9d0",
-   "title": "A股昔日股王总市值缩水近80%，A股千元股仅剩贵州茅台",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "据21财经雷达，截至11月25日收盘，A股千元股仅剩贵州茅台一只。寒武纪、宇树科技、联讯仪器、源杰科技，股价均跌破千元。 　　（声明：文章内容仅供参考，不构成投资建议。投资者据此操作，风险自担。）",
-   "url": "http://finance.eastmoney.com/a/202611253939881041.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "51d18c2f84468037",
-   "title": "光刻机概念下跌7.78%，9股主力资金净流出超5000万元",
-   "stock_code": "603773",
-   "stock_name": "沃格光电",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "2135.25 301209 联合化学 -16.33 9.96 -1993.49 003031 中瓷电子 -5.61 1.19 -1763.33 300293 蓝英装备 -10.05 4.72 -1708.75 301611 珂玛科技 -11.98 5.63 -1701.53 603773 沃格光电",
-   "url": "http://finance.eastmoney.com/a/202611253939574168.html",
-   "has_report": true,
-   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "4b8447a69883c5bf",
@@ -1752,40 +1581,6 @@
    "report_id": ""
   },
   {
-   "id": "b2aaa015d0484bb4",
-   "title": "A股回购逼近历史峰值 注销式回购大幅提升",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 55,
-   "summary": "联讯仪器、贵州茅台、中际旭创、新易盛、拓荆科技、江波龙等高价股纷纷参与回购，这些公司年内成交均价都超过350元/股。",
-   "url": "http://finance.eastmoney.com/a/202611253938861747.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "c8a1ce42073a8117",
-   "title": "利好来了！A股市场 回购潮持续加码！",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 55,
-   "summary": "数据显示，石头科技、太阳纸业、万华化学、今世缘等个股均有6份至7份表示业绩超预期的研报，罗莱生活和贵州茅台均有5份。",
-   "url": "http://finance.eastmoney.com/a/202611253939869747.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "03546b0df194e245",
    "title": "12月券商金股鱼贯而出 药明康德打卡“人气王”",
    "stock_code": "600519",
@@ -1816,6 +1611,23 @@
    "score": 30,
    "summary": "此前，张雪在个人社交平台发布视频作品，在线求助贵州茅台有没有大客户通道。 　　张雪称今年公司挣钱了，决定给张雪机车全体员工每人发一瓶茅台，但去经销商处购买时，经销商称一次只能采购6箱，需要连续41天下单。",
    "url": "http://finance.eastmoney.com/a/202612023944743042.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e895ae048ffc3879",
+   "title": "中证诚通企业品牌价值指数发布",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "据中证指数公司官网信息，中证诚通企业品牌价值指数的前三大成分股为美的集团、长江电力、贵州茅台，权重占比均超过5%。 　　张威表示，未来，中证诚通企业品牌价值指数将在多个维度发挥重要功能价值：一是通过数据化、可视化的指数形式，进一步提升品牌评价结果的知名度与影响力。",
+   "url": "http://stock.eastmoney.com/a/202612023945794571.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2241,23 +2053,6 @@
    "score": 30,
    "summary": "11月26日，贵州茅台官方数字营销平台“i茅台”正式入驻小红书。其在笔记中透露，i茅台APP自上线以来，累计用户数已突破1亿。",
    "url": "http://finance.eastmoney.com/a/202611263940596580.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "7258453ce194c26f",
-   "title": "电解质水分化加剧：外星人奔跑，补水啦们冷淡丨消费参考",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "positive",
-   "tags": [
-    "利好"
-   ],
-   "score": 30,
-   "summary": "《北京日报》报道称，此次解散意味着永辉超市与贵州茅台12年的渠道合作落幕。",
-   "url": "http://finance.eastmoney.com/a/202611253939394991.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2717,40 +2512,6 @@
    "score": 25,
    "summary": "6、公司新闻方面：①摩根大通将贵州茅台评级上调至超配目标价1800元人民币。②通富微电：董事长提议回购1.5亿至3亿元股份。③上交所向克来机电下发监管工作函。④8天6板全筑股份：子公司云阙智算尚处于早期试点培育阶段。",
    "url": "http://finance.eastmoney.com/a/202611263940890727.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "d867b807af127f45",
-   "title": "泸州老窖控股股东拟增持5000万至1亿元，食品饮料ETF天弘（159736）标的指数盘中逆市涨0.61%",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "食品饮料ETF天弘（159736）紧密跟踪CS食品饮指数，其行业配置主要包括白酒Ⅱ（42.92%）、饮料乳品（20.03%）、调味发酵品Ⅱ（11.72%）等，前五大成分股为伊利股份、贵州茅台、五粮液、山西汾酒、海天味业。",
-   "url": "http://stock.eastmoney.com/a/202611253939460294.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "ba8b82251ede9bc9",
-   "title": "主动ETF，加仓中际旭创等",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "其中，中国石化获得3只主动ETF增持，海康威视、中际旭创、华能国际、华夏银行、华鲁恒升、贵州茅台、国电电力、紫金矿业、方正证券、格力电器、京东方A等个股获得2只主动ETF增持。",
-   "url": "http://finance.eastmoney.com/a/202611253939696147.html",
    "has_report": false,
    "report_id": ""
   },
@@ -4213,210 +3974,6 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，紫金矿业位居首位；贵州茅台和药明康德分居二、三位。 　　从深股通前十大成交个股来看，宁德时代位居首位；中际旭创和北方华创分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，贵金属、煤炭、油气等板块涨幅居前，医药、猪肉等板块跌幅居前。",
    "url": "http://stock.eastmoney.com/a/202611263940869015.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "9f30cee31e891c50",
-   "title": "上证180指数上涨0.23%，上证180ETF平安(530280)成分股工业富联上涨6.97%",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "数据显示，截至2026年10月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、中国平安、长江电力、招商银行、恒瑞医药、寒武纪、京沪高铁、中国船舶，前十大权重股合计占比25.92%。",
-   "url": "http://stock.eastmoney.com/a/202611253939301496.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "ed2f9295b1b015de",
-   "title": "隔夜美股消费板块大涨，A股科技与消费同样呈现跷跷板效应",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "关注海外映射和资金再平衡视角下，A股科技和消费的跷跷板效应： 　　食品饮料ETF华夏（515170.SH）及其联接基金：华夏中证细分食品饮料ETF联接C（013126.OF），被动跟踪中证细分食品饮料产业主题指数，指数特征在于，51%仓位聚焦一线白酒龙头（剔除尾部风险的三四线白酒企业），如贵州茅台",
-   "url": "http://stock.eastmoney.com/a/202611253939332781.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "5ecbcbbef324c663",
-   "title": "多家外资机构看好A股长期配置价值，沪深300ETF嘉实(159919)备受市场资金关注",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "数据显示，截至2026年10月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中际旭创、宁德时代、中国平安、招商银行、紫金矿业、美的集团、长江电力、药明康德、兴业银行，前十大权重股合计占比22.66%。",
-   "url": "http://stock.eastmoney.com/a/202611253939368063.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "530bcd2efbc5ff9b",
-   "title": "主动ETF最新持仓：中际旭创升至第四，加仓贵阳银行、亿纬锂能",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "据21财经雷达统计，主动ETF十大重仓股依次为贵州茅台、美的集团、宁德时代、中际旭创、招商银行、药明康德、中信证券、中国平安、长江电力、中国石油。较上期，重仓股名单未变。",
-   "url": "http://finance.eastmoney.com/a/202611253939350438.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "d7f39e41760036a8",
-   "title": "蒙牛乳业涨超2%，11月奶价同比继续上行！大消费逆市飘红，港股通消费ETF汇添富(159268)指数涨超2%！机构：继续提升内需消费仓位",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "热门成分股多数飘红：青岛啤酒涨超3%，山西汾酒涨超2%，贵州茅台、伊利股份、五粮液、温氏股份、泸州老窖微涨（成分股仅做展示，不作为个股推介）。 　　消息面上，11月奶价同比继续上行，蒙牛乳业明年经营利润率有望恢复扩张。",
-   "url": "http://stock.eastmoney.com/a/202611253939439551.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "4024bb0728b8b475",
-   "title": "现金流ETF800鹏华(516460)交投活跃，消费、医药等防御品种获资金偏好",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "数据显示，截至2026年10月30日，中证800自由现金流指数(932368)前十大权重股分别为中国电信、中国海油、贵州茅台、上汽集团、格力电器、中国铝业、中国联通、长城汽车、正泰电器、陕西煤业，前十大权重股合计占比65.32%。",
-   "url": "http://stock.eastmoney.com/a/202611253939443762.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "ffc8de83e072213e",
-   "title": "食品饮料板块当前估值具备较强安全边际，消费ETF嘉实(512600)布局消费复苏行情",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "数据显示，截至2026年10月30日，中证主要消费指数(000932)前十大权重股分别为伊利股份、贵州茅台、牧原股份、五粮液、温氏股份、山西汾酒、海天味业、泸州老窖、海大集团、东鹏饮料，前十大权重股合计占比70.1%。",
-   "url": "http://stock.eastmoney.com/a/202611253939446852.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "d982a25cb2fd3f09",
-   "title": "主动ETF披露申购赎回清单：谁在悄悄换仓科技股？三组结构性数据值得细看",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "在11月23日上市首日披露的清单中（反映上市前建仓状态），该基金为贵州茅台、片仔癀各分配了100股的实物额度（允许现金替代）；而中际旭创、中微公司等科技股则显示为0股。",
-   "url": "http://stock.eastmoney.com/a/202611253939448295.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "aff9826bd426c298",
-   "title": "主力资金监控：电子板块净流出超144亿",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "个股方面，天孚通信资金净买入10.54亿元位居首位，青山纸业、京东方A、贵州茅台主力资金净流入居前；长鑫科技遭净卖出12.25亿元位居首位，东山精密、兆易创新、工业富联主力资金净流出额居前。",
-   "url": "http://finance.eastmoney.com/a/202611253939463311.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "01315c0ff6a20ea6",
-   "title": "多股尾盘封板！逆市大涨，资金流入这一板块",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "天孚通信获得逾13亿元主力资金净流入，青山纸业获得逾9亿元净流入，贵州茅台获得近7亿元净流入，荣联科技、胜宏科技、长江电力、九阳股份等均获得超5亿元净流入。 　　医药股整体走强，医药商业、中药、仿制药、化学制药等细分板块指数均逆市上涨。",
-   "url": "http://finance.eastmoney.com/a/202611253939544998.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "49dec9532868862b",
-   "title": "主力资金 | 家电大白马尾盘获资金加仓超1亿元",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "贵州茅台尾盘主力资金净流出2.63亿元，居首；招商银行、中国平安、兴业银行和东山精密等尾盘主力资金净流出均超1.5亿元。",
-   "url": "http://finance.eastmoney.com/a/202611253939652065.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "c6c1799f54482b48",
-   "title": "今日主力复盘，10.96亿元流入天孚通信",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-25",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "全市场主力资金净流入超1亿元的个股共计28只，天孚通信资金单日净流入10.96亿元位居首位，青山纸业、贵州茅台主力资金净流入居前。净流出超1亿元的个股共计151只，长鑫科技单日净流出17.91亿元位居首位，兆易创新、东山精密主力资金净流出居前。",
-   "url": "http://finance.eastmoney.com/a/202611253939881947.html",
    "has_report": false,
    "report_id": ""
   }
