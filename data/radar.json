@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 15:58",
+ "generated_at": "2026-12-02 16:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 247,
+ "total": 248,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2853,6 +2853,23 @@
    "score": 0,
    "summary": "热门成分股多数上涨：白酒板块再度上涨，山西汾酒涨超4%，五粮液、泸州老窖、古井贡酒涨超3%，贵州茅台、伊利股份微涨（成分股仅做展示，不作为个股推介）。",
    "url": "http://stock.eastmoney.com/a/202612023945298722.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d2b4c65373b3a0ab",
+   "title": "4天飙涨110%！算力板块，个股强势爆发",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "拓维信息获得逾22亿元主力资金净流入，兴森科技、光迅科技、方正科技、华胜天成等6股均获得超10亿元净流入，东方海洋、烽火通信、贵州茅台、中科曙光等也都获得超7亿元净流入。 算力板块爆发 　　算力概念股今日全线走强，东数西算方向最为活跃，板块指数放量大涨近4%，创3周来新高。",
+   "url": "http://finance.eastmoney.com/a/202612023945353861.html",
    "has_report": false,
    "report_id": ""
   },
