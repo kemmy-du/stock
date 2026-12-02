@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 14:58",
+ "generated_at": "2026-12-02 15:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 246,
+ "total": 247,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2836,6 +2836,23 @@
    "score": 0,
    "summary": "午餐前，他送给巴菲特贵州茅台和阿胶，又拿出十几本《滚雪球》请巴菲特签名；席间聊通货膨胀、美元汇率、公司治理、教育、慈善，长达三个多小时。 　　真正让这顿饭载入史册的，是一个小小的动作。",
    "url": "http://finance.eastmoney.com/a/202612023945236097.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "19a532c39bffe5b2",
+   "title": "“喝酒”行情再起，山西汾酒涨超4%！消费ETF汇添富(159928)指数涨近1%冲击两连阳，ETF再获资金青睐！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门成分股多数上涨：白酒板块再度上涨，山西汾酒涨超4%，五粮液、泸州老窖、古井贡酒涨超3%，贵州茅台、伊利股份微涨（成分股仅做展示，不作为个股推介）。",
+   "url": "http://stock.eastmoney.com/a/202612023945298722.html",
    "has_report": false,
    "report_id": ""
   },
