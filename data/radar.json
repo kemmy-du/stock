@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 09:57",
+ "generated_at": "2026-12-02 10:27",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 237,
+ "total": 239,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2678,6 +2678,40 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、药明康德，市值分别为5.33亿元、3.65亿元、3.04亿元。 　　贵州茅台是白酒行业龙头，主营茅台酒及系列酒的生产与销售。",
    "url": "http://finance.eastmoney.com/a/202612023945116993.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "300158d5b579162a",
+   "title": "政策导向行业具备相对收益优势，沪深300ETF嘉实(159919)低位布局A股核心资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "http://stock.eastmoney.com/a/202612023945156163.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3a4045bb6a079031",
+   "title": "上证指数ETF国泰（510760）获资金持续关注，近30日净流入超9亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从其成分股构成来看，指数权重股集中于关系国计民生的龙头企业，其前十大成分股分别为工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业，具有较强的市场代表性。",
+   "url": "http://stock.eastmoney.com/a/202612023945141958.html",
    "has_report": false,
    "report_id": ""
   },
