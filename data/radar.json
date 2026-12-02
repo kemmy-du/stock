@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 21:29",
+ "generated_at": "2026-12-02 21:59",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 254,
+ "total": 255,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2972,6 +2972,23 @@
    "score": 0,
    "summary": "个股层面，药明康德以9家券商推荐登顶“人气王”，贵州茅台（8家）、美的集团（7家）紧随其后；中际旭创、平高电气、寒武纪均获5家券商青睐；伊利股份、石头科技、山金国际、牧原股份获4家推荐。",
    "url": "http://finance.eastmoney.com/a/202612023945535715.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5a6c9d0eea207f67",
+   "title": "主动ETF调仓 新增这些股票",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "同时，食品饮料板块个股（五粮液、双汇发展、伊利股份、贵州茅台）、公用事业板块个股（国电电力、上海电力、大唐发电、新奥股份）亦有补入。",
+   "url": "http://finance.eastmoney.com/a/202612023945661715.html",
    "has_report": false,
    "report_id": ""
   },
