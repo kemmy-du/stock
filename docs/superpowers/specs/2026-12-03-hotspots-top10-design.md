@@ -10,7 +10,7 @@
 已确认的决策：
 
 1. 内容形态 = 表格 + 每方向一句话点评。
-2. 调度 = Qoder 本机定时任务（Agent 跑），点评由模型写。
+2. 调度 = **照财报页那套走 GitHub Actions workflow**（Actions 出表 + 模板点评并发布），再由本机 Qoder 定时任务补模型点评。点评环节失败不影响当天有表。
 3. 四档地位 = **脚本规则定档**，模型不参与分档。
 4. 前 10 方向 = **综合分**排序（涨停家数为主权重）。
 5. 快照留存 = 最近 **10 个交易日**，页面可切日期。
@@ -23,13 +23,14 @@
 - 不把 ETF、港股、可转债纳入（涨停池本身只覆盖 A 股）。
 - 不改动财报页、雷达、市场概览的任何行为。
 
-## 2. 数据来源（2026-12-03 本机实测）
+## 2. 数据来源（2026-12-03 本机与 Actions 双侧实测）
 
 | 用途 | 接口 | 关键字段 |
 |---|---|---|
 | 概念板块榜 | `push2.eastmoney.com/api/qt/clist/get?fs=m:90+t:3+f:!50&fid=f3` | `f12` 板块代码 BKxxxx、`f14` 板块名、`f3` 当日涨幅%、`f104` 上涨家数、`f105` 下跌家数、`f128`/`f140` 领涨股 |
 | 板块成分股 | 同域，`fs=b:BK0995+f:!50` | `f12` 代码、`f14` 名称、`f3` 涨幅%、`f10` 量比、`f20` 总市值 |
 | 涨停池 | `push2ex.eastmoney.com/getTopicZTPool?dpt=wz.ztzt&date=YYYYMMDD` | `c` 代码、`n` 名称、`zdp` 涨幅%、`lbc` 连板数、`fbt`/`lbt` 首末封板时间、`fund` 封单额（元）、`zbc` 炸板次数、`ltsz` 流通市值、`hs` 换手、`zttj.days`/`zttj.ct` = N 天 M 板、`qdate` 数据日期、`tc` 总数 |
+| 交易日判定 | `push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&klt=101&lmt=4` | 上证指数最近几根日 K 的日期，最后一根即最近交易日 |
 
 实测结论：
 
@@ -38,6 +39,19 @@
 - 涨停池的 `hybk` 是**行业**（IT服务Ⅱ、休闲食品），不是题材，**不得**用它做分组，必须走「板块成分股 ∩ 涨停池」。
 - 收盘前请求 `date=当天` 会回落到上一交易日（实测 00:24 请求 20261203 返回 `qdate=20261202`），因此脚本必须校验 `qdate`。
 - 三个接口在本机 IPv4 下均可达；`em_source.py` 已有强制 IPv4 与 UA/Referer 处理，新脚本复用同一套 `_get_json`。
+
+**GitHub Actions 侧可达性（2026-12-03 用一次性探针 workflow 实测，run `46927328864`，探针文件已删除）：**
+
+| 接口 | Actions 结果 |
+|---|---|
+| `push2` 概念板块榜 | ✅ `rc=0 total=562`，样本 `BK0995 华为昇腾 +6.84%` |
+| `push2` 板块成分股 | ✅ `rc=0 total=71` |
+| `push2ex` 涨停池 | ✅ `qdate=20261202 tc=85` |
+| `datacenter-web` F10 财报 | ❌ `rc=None rows=0`（财报页空快照事故的同一病根） |
+
+结论：本页主链路**不依赖 F10**，可以完全放在 Actions 上跑，与财报页 `.github/workflows/financials.yml` 同构，不受本机开机状态影响。
+
+**时区坑：** Actions runner 的系统时区是 UTC，`datetime.date.today()` 在 15:30（北京时间）触发时恰好与北京同日，但脚本仍必须显式用 `zoneinfo.ZoneInfo("Asia/Shanghai")` 取「今天」，不得依赖 runner 本地时间；交易日历与 `qdate` 比较一律用北京日期。
 
 ## 3. 方向选取
 
@@ -112,16 +126,25 @@ data/hotspots/comments-2026-12-03.json  # 模型点评输入，校验通过后�
 
 索引结构：`{"latest": "2026-12-03", "days": ["2026-12-03", "2026-12-02", ...]}`，`days` 按日期降序、最多 10 项；写入新快照时裁剪并删除更早的 `data/hotspots/*.json`。`market.anomaly` 为空串表示正常，否则写入触发 §9 告警的说明，页面顶部原样显示。
 
-## 7. 定时任务
+## 7. 定时任务（两段式）
 
-Qoder 本机定时任务（当前任务列表为空，新建）：
+### 7.1 主链路：GitHub Actions 出表
 
-- schedule：cron `30 15 * * 1-5`，`timeZone: Asia/Shanghai`
-- cwd：`/Users/duming/qoder/workspace/stock`（站点唯一发布源，不走 CodeBuddy 副本）
-- prompt 自包含，步骤：`python3 scripts/build_hotspots.py` → 读快照 JSON → 写 `comments-<date>.json` → `python3 scripts/apply_hotspot_comments.py` → 跑单测 → `git add/commit/push` → 轮询 `gh api repos/kemmy-du/stock/pages/builds/latest` 到 `built` → curl 核验线上 `data/hotspots/<date>.json` 与 `hotspots.html`。
-- 脚本内部先判交易日：`qdate != 当天` 即 `exit 3` 且不写任何文件，因此节假日误触发不会污染数据。
+新增 `.github/workflows/hotspots.yml`，结构照抄 `financials.yml`（同样的 `workflow_dispatch` 便于手动补跑、同样的「有变化才提交 + rebase 重试 5 次」逻辑）：
 
-已知代价：**电脑 15:30 未开机则当天断更**。页面必须显式显示索引里的 `latest` 日期，并在 `latest` 落后于最近交易日时给出「数据截至 YYYY-MM-DD」提示，不得伪装成当日。
+- schedule：cron `30 7 * * 1-5`（= 北京时间 15:30）。GitHub Actions 不支持 cron 时区字段，只能按 UTC 写。
+- steps：`unittest discover -s scripts` → `python3 scripts/build_hotspots.py` → 仅当 `git status --porcelain -- data/hotspots data/hotspots.json` 非空时提交 `chore(hotspots): 更新 YYYY-MM-DD 题材快照` 并推送。
+- 提交路径白名单只含 `data/hotspots/` 与 `data/hotspots.json`，与 `financials.yml`（只提交 `financials.json`/`market.json`）、radar（只提交 `radar.json`）互不覆盖。
+- 已知现象：GitHub 定时任务常延迟 1–4 小时才触发。涨停池收盘后全天可取，延迟只影响上线时间，不影响数据正确性，因此不做额外处理。
+
+### 7.2 补链路：本机 Qoder 定时任务写点评
+
+- schedule：cron `0 19 * * 1-5`，`timeZone: Asia/Shanghai`（19:00 给 Actions 的延迟留足余量）。
+- cwd：`/Users/duming/qoder/workspace/stock`（站点唯一发布源，不走 CodeBuddy 副本）。
+- prompt 自包含，步骤：读 `data/hotspots.json` → **若 `latest` 不是今天的北京日期就直接结束**（节假日/Actions 未跑，不写点评、不提交）→ 读 `data/hotspots/<latest>.json`，挑出 `comment_source == "template"` 的方向 → 写 `data/hotspots/comments-<date>.json` → `python3 scripts/apply_hotspot_comments.py` → 跑单测 → `git fetch && git rebase origin/main` 后提交 `docs(hotspots): 补充 YYYY-MM-DD 题材点评` 并推送。
+- 这一步是纯润色：失败、电脑关机、模型输出被校验全部拒绝，都只意味着点评停留在模板句，表格与数字不受影响。
+
+页面必须显式显示索引里的 `latest` 日期，并在 `latest` 落后于最近交易日时给出「数据截至 YYYY-MM-DD」提示，不得伪装成当日。
 
 ## 8. 前端
 
@@ -139,7 +162,8 @@ Qoder 本机定时任务（当前任务列表为空，新建）：
 
 ## 9. 异常处理
 
-- **非交易日 / 收盘数据未就绪**：`qdate` 校验失败 → `exit 3`，不写文件、不提交。沿用 2026-12-01 财报空快照事故的教训：宁可显红，不静默发布空表。
+- **非交易日**：先用上证指数最近一根日 K 的日期判定（实测能正确跳过周末）。该日期不等于今天（北京时间）→ 打印 `skip: 非交易日` 并 `exit 0`，不写文件、不提交、workflow 保持绿色。Actions 的 cron 无法只排交易日，若这里用非零退出，每个节假日都会白显一次红。
+- **交易日但数据未就绪**：涨停池 `qdate` 不等于今天 → 间隔 60 秒重试最多 3 次；仍不等 → `exit 3` 显红且不写文件。沿用 2026-12-01 财报空快照事故的教训：宁可显红，不静默发布空表或半表。
 - **接口部分失败**：板块榜或涨停池任一取不到 → 直接失败退出，不产出半张表。成分股个别板块 404/超时 → 跳过该板块并在 stderr 记录。
 - **方向数 < 3**（极端情况：全市场几乎无涨停，或全是撑不出梯队的窄题材）：`exit 3` 保留上一版，不发布一张只有两三行的表。
 - **点评环节失败**（Agent 没跑、模型输出不合格）：不影响发布，页面显示模板点评，`comment_source` 为 `template`。
@@ -155,12 +179,14 @@ Qoder 本机定时任务（当前任务列表为空，新建）：
 - 板块阈值：主板 / 创业板科创板 / 北交所三档大涨判定；
 - 点评校验：真实数字放行、编造数字拦截并回退模板、股票名跨方向拦截；
 - 10 日窗口裁剪与过期文件删除；
-- `qdate` 不一致时 `SystemExit` 且未写文件。
+- 交易日判定：非交易日 `exit 0` 且不写文件；交易日 `qdate` 落后时重试 3 次后 `exit 3` 且未写文件；北京日期在 UTC runner 环境下取值正确。
 
 `scripts/test_hotspots_core.js`：`buildTableRows` 的 rowspan 与行序、`foldOverflow`、`formatFund`/`formatTime` 边界（0 封单、跨小时）、`pickDay` 对缺失日期的回退。
 
-端到端：本机手动跑一次 `build_hotspots.py` 生成 2026-12-02 的历史快照（用 `date=20261202`），确认页面有数据可渲染；再等 15:30 定时任务跑当日，线上核验芯片、表格、日期切换与陈旧提示。
+端到端：先手动 `workflow_dispatch` 跑一次 `hotspots.yml`，再用 `date=20261202` 本地生成一份历史快照，确认页面至少有两个日期可切换；线上核验导航入口、KPI、10 个方向的表格、日期切换与非交易日陈旧提示。
 
 ## 11. 发布
 
-沿用现有流程：qoder 工作区 `git push` → 轮询 Pages `built` → curl 带随机参数核验实际字节。`data/hotspots/` 只由定时任务与本地产物写入，Actions 的提交白名单不含它，不会互相覆盖。
+两条提交路径都走 git push，Pages 自动部署：`hotspots.yml` 只提交 `data/hotspots/` 与 `data/hotspots.json`（题材快照），本机点评任务只提交同一批数据文件里的 `comment`/`comment_source`/`comments-*.json`（点评），源码与 HTML 的改动只来自人工提交。三者与 `financials.yml`（`financials.json`/`market.json`）、radar（`radar.json`）的提交白名单互不相交，不会互相覆盖。
+
+上线核验沿用现有流程：轮询 `gh api repos/kemmy-du/stock/pages/builds/latest` 到 `built`，再 curl 带随机参数核对实际字节；首次上线要看的是导航出现「热点题材」、表格有 10 个方向、日期切换能回到 12-02 的历史快照。
