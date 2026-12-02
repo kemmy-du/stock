@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 02:00",
+ "generated_at": "2026-12-03 02:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 231,
+ "total": 233,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -703,6 +703,24 @@
    "score": 60,
    "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1469.00元，下跌0.40%，其次是寒武纪、宇树科技等，最新收盘价分别为942.85元、666.00元。 　　市场表现方面，收盘股价超百元股中，今日平均下跌0.23%，跑输沪指0.24个百分点。",
    "url": "http://finance.eastmoney.com/a/202611263940697982.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "21a0ceb3a91cd043",
+   "title": "A股四大指数集体收涨 算力产业链全线走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台日前披露中期分红方案，每股派现25.60元、合计320亿元，创历年中期分红新高。此外，摩根大通日前发布研报，将贵州茅台目标价定为1800元/股，评级由此前的“中性”上调至“超配”。",
+   "url": "http://finance.eastmoney.com/a/202612033945820467.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2529,6 +2547,23 @@
    "score": 0,
    "summary": "截至记者发稿，已有30家券商合计推荐240只“收官月”金股，药明康德、贵州茅台、美的集团位居推荐热度前列。",
    "url": "http://finance.eastmoney.com/a/202612033945815530.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a328994bb78d36d4",
+   "title": "巴菲特与中国：两笔经典投资，四场天价午餐",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "他曾表示，自己投资苹果、贵州茅台、腾讯控股等企业，都受到了巴菲特的影响，“尤其是一直拿着这点，和老巴绝对密不可分”。 　　2008年，“私募教父”赵丹阳以211万美元拍下了另一场午餐。他在餐桌上向巴菲特推荐股票，事后这只股票上涨，赵丹阳获利近1.3亿港元。",
+   "url": "http://finance.eastmoney.com/a/202612033945818668.html",
    "has_report": false,
    "report_id": ""
   },
