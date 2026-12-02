@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 05:31",
+ "generated_at": "2026-12-03 06:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
@@ -1595,6 +1595,23 @@
    "score": 55,
    "summary": "两千余家门店覆盖31个省、市、自治区，与贵州茅台、五粮液、山西汾酒、拉菲、奔富等酒企保持长期合作。这门生意不生产酒，赚的是周转的钱，毛利率常年在个位数。 　　截自《关于全资子公司拟购买资产并签署合同的公告》。 　　2026年前三季度，华致酒行做的主要是减重。",
    "url": "http://finance.eastmoney.com/a/202611263940977281.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e1718dbe3b219478",
+   "title": "12月3日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "截至记者发稿，已有30家券商合计推荐240只“收官月”金股，药明康德、贵州茅台、美的集团位居推荐热度前列。 　　纯电车型成多家头部车企11月份销量增长主力 　　日前，多家上市车企披露11月份销量。",
+   "url": "http://finance.eastmoney.com/a/202612033945829196.html",
    "has_report": false,
    "report_id": ""
   },
@@ -3822,23 +3839,6 @@
    "score": 0,
    "summary": "据招商证券基金评价团队测算，目前主动ETF的平均仓位为91%，其平均持仓比例较高的行业包括银行、电子、医药生物、非银金融和交通运输，平均持有市值占比居前的个股包括贵州茅台、美的集团、宁德时代等。风格上，大部分主动ETF偏向价值和均衡风格。",
    "url": "http://finance.eastmoney.com/a/202611263939974581.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "acbf3ca7e287f97f",
-   "title": "11月26日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-26",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "据招商证券基金评价团队测算，目前主动ETF的平均仓位为91%，其平均持仓比例较高的行业包括银行、电子、医药生物、非银金融和交通运输，平均持有市值占比居前的个股包括贵州茅台、美的集团、宁德时代等。风格上，大部分主动ETF偏向价值和均衡风格。",
-   "url": "http://finance.eastmoney.com/a/202611263939925986.html",
    "has_report": false,
    "report_id": ""
   },
