@@ -1,47 +1,47 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "indices": [
     {
       "name": "上证指数",
       "code": "000001.SH",
       "market": "CN",
-      "close": 3653.22,
-      "change_pct": -0.58
+      "close": 3667.76,
+      "change_pct": 0.4
     },
     {
       "name": "深证成指",
       "code": "399001.SZ",
       "market": "CN",
-      "close": 11001.46,
-      "change_pct": -1.37
+      "close": 11062.43,
+      "change_pct": 0.55
     },
     {
       "name": "沪深300",
       "code": "000300.SH",
       "market": "CN",
-      "close": 4082.27,
-      "change_pct": -0.78
+      "close": 4076.09,
+      "change_pct": -0.15
     },
     {
       "name": "纳斯达克综指",
       "code": "IXIC.GI",
       "market": "US",
-      "close": 24479.21,
-      "change_pct": 1.45
+      "close": 24800.05,
+      "change_pct": 1.31
     },
     {
       "name": "标普500",
       "code": "SPX.GI",
       "market": "US",
-      "close": 7344.73,
-      "change_pct": 0.65
+      "close": 7404.2,
+      "change_pct": 0.81
     },
     {
       "name": "道琼斯工业",
       "code": "DJI.GI",
       "market": "US",
-      "close": 50823.73,
-      "change_pct": 0.1
+      "close": 50935.33,
+      "change_pct": 0.22
     }
   ]
 }
