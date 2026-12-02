@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 16:28",
+ "generated_at": "2026-12-02 16:58",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 248,
+ "total": 249,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -59,6 +59,23 @@
    "score": 185,
    "summary": "控股股东及一致行动人部分股份将被司法拍卖 　　镇洋发展：A股股票自12月4日起连续停牌直至终止上市，12月3日为最后交易日 　　万丰股份：拟以2500万元-5000万元回购公司股份 　　奥拓电子：首次回购股份23万股，成交金额107.43万元 　　信宇人：累计回购股份比例达1.39%，回购金额1778.21万元 　　贵",
    "url": "http://forex.eastmoney.com/a/202611303942590374.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f56849477617b2ed",
+   "title": "龙头连续“30cm”涨停，4天翻倍！这个板块，批量封板",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "个股方面，拓维信息获得逾22亿元主力资金净流入，兴森科技、光迅科技、华胜天成、方正科技等获得超10亿元净流入，东方海洋、烽火通信、贵州茅台、中科曙光等也都获得超7亿元净流入。 　　算力概念股今日全线走强，东数西算方向最为活跃。",
+   "url": "http://finance.eastmoney.com/a/202612023945383376.html",
    "has_report": false,
    "report_id": ""
   },
