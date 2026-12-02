@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 17:28",
+ "generated_at": "2026-12-02 17:58",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 249,
+ "total": 250,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2887,6 +2887,23 @@
    "score": 0,
    "summary": "拓维信息获得逾22亿元主力资金净流入，兴森科技、光迅科技、方正科技、华胜天成等6股均获得超10亿元净流入，东方海洋、烽火通信、贵州茅台、中科曙光等也都获得超7亿元净流入。 算力板块爆发 　　算力概念股今日全线走强，东数西算方向最为活跃，板块指数放量大涨近4%，创3周来新高。",
    "url": "http://finance.eastmoney.com/a/202612023945353861.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b59009ad553efe84",
+   "title": "A股融资余额三连增!TMT板块净买额占比近半,融资客重点加仓股扫描",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "此外，中信证券、中际旭创、贵州茅台、宁德时代、寒武纪、兆易创新、比亚迪、长江电力、新易盛共9只个股也获融资客重仓，融资余额亦均超过100亿元。 　　注：A股融资余额排行榜（截至12月1日数据） 　　以融资控盘比统计，目前全市场融资余额占流通市值比例超过一成的个股共有107只。",
+   "url": "http://finance.eastmoney.com/a/202612023945448151.html",
    "has_report": false,
    "report_id": ""
   },
