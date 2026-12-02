@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-02 12:27",
+ "generated_at": "2026-12-02 12:57",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 240,
+ "total": 241,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2730,6 +2730,23 @@
    "score": 0,
    "summary": "从其成分股构成来看，指数权重股集中于关系国计民生的龙头企业，其前十大成分股分别为工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业，具有较强的市场代表性。",
    "url": "http://stock.eastmoney.com/a/202612023945141958.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "34e0724fe44cc0b2",
+   "title": "晓数点丨券商12月金股出炉，涉及医药、消费等领域",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据不完全统计，在各家券商的“金股”名单中，药明康德最受机构青睐，入围了8家券商的推荐名单，贵州茅台获得7家券商推荐，美的集团获得6家券商推荐。",
+   "url": "http://finance.eastmoney.com/a/202612023945216996.html",
    "has_report": false,
    "report_id": ""
   },
