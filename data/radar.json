@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 13:02",
+ "generated_at": "2026-12-03 13:33",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 242,
+ "total": 245,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2736,6 +2736,57 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证A500指数(000510)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比19.94%。",
    "url": "http://stock.eastmoney.com/a/202612033946379049.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c268d48ba947d164",
+   "title": "政策底确立修复行情可期，上证指数ETF国泰（510760）近30日吸金8.72亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "该指数前十大成分股包括工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业，大盘蓝筹风格显著。从估值角度看，最新数据显示，当前上证综合指数市盈率（PE）为16.14，处于近一年20%-80%分位，估值水平正常。",
+   "url": "http://stock.eastmoney.com/a/202612033946418495.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5631f0cb7ac2c5a7",
+   "title": "市场底部特征显现，中证A500ETF国泰（159338）近30日吸金超36亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "该指数前十大权重股包括中际旭创、贵州茅台、宁德时代、中国平安、新易盛、招商银行、紫金矿业、药明康德、美的集团、长江电力。 　　从估值来看，最新数据显示，当前中证A500指数的市盈率（PE）为15.80倍，处于近一年20%至80%的分位区间，估值水平正常。",
+   "url": "http://stock.eastmoney.com/a/202612033946418394.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "38dfae0399c17938",
+   "title": "A500ETF平安(159215)交投活跃，机构建议以银行、公用事业、交通运输及煤炭为红利底仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证A500指数(000510)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比19.94%。",
+   "url": "http://stock.eastmoney.com/a/202612033946429230.html",
    "has_report": false,
    "report_id": ""
   },
