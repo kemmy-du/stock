@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 11:02",
+ "generated_at": "2026-12-03 11:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 241,
+ "total": 242,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2719,6 +2719,23 @@
    "score": 0,
    "summary": "新易盛获融资净买入4亿元，位列全市场首位；融资净买入额居前的还有拓维信息、寒武纪、宁德时代、中际旭创、贵州茅台、光迅科技、歌尔股份、华丰科技、长川科技。",
    "url": "http://finance.eastmoney.com/a/202612033946356748.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "101700d8bd3a36a6",
+   "title": "月末稳市政策提振风险偏好，A500ETF嘉实(159351)均衡布局各行业优质核心资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证A500指数(000510)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比19.94%。",
+   "url": "http://stock.eastmoney.com/a/202612033946379049.html",
    "has_report": false,
    "report_id": ""
   },
