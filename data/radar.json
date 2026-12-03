@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 10:32",
+ "generated_at": "2026-12-03 11:02",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 239,
+ "total": 241,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2685,6 +2685,40 @@
    "score": 0,
    "summary": "新易盛融资净买入额居首，当日净买入4.00亿元，其次是拓维信息、寒武纪，融资净买入金额分别为3.92亿元、3.91亿元，融资净买入金额居前的还有宁德时代、中际旭创、贵州茅台等。",
    "url": "http://finance.eastmoney.com/a/202612033946337028.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c282624e9357d0d1",
+   "title": "扩大内需和增强经济内生动力仍是2027年政策主线，沪深300ETF嘉实(159919)备受资金关注",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "http://stock.eastmoney.com/a/202612033946358156.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d8a67f07ea43c752",
+   "title": "资金风向标 | 两融余额增加156.86亿元 新易盛获融资净买入4亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "新易盛获融资净买入4亿元，位列全市场首位；融资净买入额居前的还有拓维信息、寒武纪、宁德时代、中际旭创、贵州茅台、光迅科技、歌尔股份、华丰科技、长川科技。",
+   "url": "http://finance.eastmoney.com/a/202612033946356748.html",
    "has_report": false,
    "report_id": ""
   },
