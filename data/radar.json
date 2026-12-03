@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 22:05",
+ "generated_at": "2026-12-03 22:35",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 250,
+ "total": 252,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2872,6 +2872,40 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证A500指数(000510)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比19.94%。",
    "url": "http://stock.eastmoney.com/a/202612033946429230.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3f43010a94e3fef2",
+   "title": "【数据看盘】深股通席位2.29亿元净买入常山北明，机构活跃度明显下降",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；中微公司和紫金矿业分居二、三位。 　　从深股通前十大成交个股来看，光迅科技位居首位；宁德时代和北方华创分居二、三位。",
+   "url": "http://stock.eastmoney.com/a/202612033946867142.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3c055dfd6672d450",
+   "title": "政策主线持续演绎，现金流ETF800鹏华(516460)、全指现金流ETF鹏华(512130)震荡市里展现韧性",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "http://stock.eastmoney.com/a/202612033946874723.html",
    "has_report": false,
    "report_id": ""
   },
