@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 17:33",
+ "generated_at": "2026-12-03 18:04",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 248,
+ "total": 249,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -303,6 +303,23 @@
    "url": "http://finance.eastmoney.com/a/202611273941900359.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "cc0dd305a3687c02",
+   "title": "本月首只6连板！老牌人气股热度再起，年内高位连板股盘点，这些方向占比较高",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "其中，沃格光电、华盛昌、华电辽能、锋龙股份、利通电子、金牛化工、杭电股份、金富科技年内涨停次数居前，均在27次及以上。行业层面，上述56只个股主要集中在电子、机械设备、电力设备、基础化工、通信板块。",
+   "url": "http://finance.eastmoney.com/a/202612033946614185.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "d4fa69836109780a",
