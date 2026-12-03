@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 18:34",
+ "generated_at": "2026-12-03 19:04",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 249,
+ "total": 250,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2209,6 +2209,23 @@
    "score": 25,
    "summary": "贵州茅台公告中期利润分配方案，回馈股东。i茅台累计用户数过亿，公司渠道改革效果显著。贵州茅台公告2026年中期利润分配方案，公司拟向全体股东每股派发现金红利25.6元，合计派发现金红利320.0亿元（含税），高于2024、2025年中期分红金额。",
    "url": "http://stock.eastmoney.com/a/202612033946478248.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ce125c585fa1f8e0",
+   "title": "实控人“二进宫”再被留置 烟草信息化供应商威士顿称“经营正常”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "财闻据同花顺iFinD数据不完全统计，年内已有近40家公司披露人员留置相关公告，截至12月3日，其中市值达到百亿的包括贵州茅台（600519.SH）、五粮液（000858.SZ）、恒立液压（601100.SH）、新产业（300832.SZ）、国货航（001391.SZ）、三安光电（",
+   "url": "http://finance.eastmoney.com/a/202612033946648653.html",
    "has_report": false,
    "report_id": ""
   },
