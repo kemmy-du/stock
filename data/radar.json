@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 09:02",
+ "generated_at": "2026-12-03 09:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 234,
+ "total": 235,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2598,6 +2598,23 @@
    "score": 0,
    "summary": "医药生物板块为药明康德，合计被推荐了9次；机械设备板块为芯碁微装、杰普特、中国中车、联德股份，合计均被推荐了2次；食品饮料板块为贵州茅台，合计被推荐了7次。",
    "url": "http://finance.eastmoney.com/a/202612033946031866.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4db357143c72618e",
+   "title": "主动ETF十大重仓股 贵州茅台、美的集团稳居前二 招商银行升至第3",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "http://finance.eastmoney.com/a/202612033946225388.html",
    "has_report": false,
    "report_id": ""
   },
