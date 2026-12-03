@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 04:06",
+ "generated_at": "2026-12-04 04:36",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 235,
+ "total": 236,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2582,6 +2582,23 @@
    "score": 25,
    "summary": "【导读】贵州茅台推出大手笔分红，每10股派发现金红利256元 　　贵州茅台，大手笔分红来了！ 　　11月27日晚间，贵州茅台公布2026年中期利润分配方案，拟每股派发现金红利25.60元（含税）。 　　截至2026年9月30日，贵州茅台母公司报表中未分配利润为1610.69亿元。",
    "url": "http://finance.eastmoney.com/a/202611273942022671.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d559a6422cbc596d",
+   "title": "潮涌博鳌 向新作答 ——从2026企业家博鳌论坛看智能经济的“必答题”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "中国贵州茅台酒厂（集团）有限责任公司工会主席单衍忠在主旨演讲中说。 　　识变的清醒，正成为这届论坛的第一层共识。 　　答题之实：让智能“长”在产业里 　　共识之后是落地。企业家们讲的不是概念，而是看得见的“效率账”和“获得感”。",
+   "url": "http://finance.eastmoney.com/a/202612043946968328.html",
    "has_report": false,
    "report_id": ""
   },
