@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 16:03",
+ "generated_at": "2026-12-03 16:33",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 247,
+ "total": 248,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -513,6 +513,23 @@
    "score": 60,
    "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
    "url": "http://stock.eastmoney.com/a/202612033946308160.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4c7f87355a550767",
+   "title": "11只白酒股下跌 贵州茅台上涨0.22%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "从个股来看，贵州茅台收盘价达1485.00元/股，上涨0.22%；五粮液收盘价达74.05元/股，下跌0.09%；山西汾酒收盘价达140.30元/股，上涨0.50%；泸州老窖收盘价达82.30元/股，上涨0.67%；洋河股份收盘价达35.51元/股，上涨0.82%。",
+   "url": "http://finance.eastmoney.com/a/202612033946541769.html",
    "has_report": false,
    "report_id": ""
   },
