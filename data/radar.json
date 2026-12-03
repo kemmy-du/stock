@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-03 07:31",
+ "generated_at": "2026-12-03 08:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 233,
+ "total": 234,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2581,6 +2581,23 @@
    "score": 0,
    "summary": "他曾表示，自己投资苹果、贵州茅台、腾讯控股等企业，都受到了巴菲特的影响，“尤其是一直拿着这点，和老巴绝对密不可分”。 　　2008年，“私募教父”赵丹阳以211万美元拍下了另一场午餐。他在餐桌上向巴菲特推荐股票，事后这只股票上涨，赵丹阳获利近1.3亿港元。",
    "url": "http://finance.eastmoney.com/a/202612033945818668.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1353e80245faf7f3",
+   "title": "券商12月金股增配电子、非银行业 药明康德、美的集团、茅台最热",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-03",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "医药生物板块为药明康德，合计被推荐了9次；机械设备板块为芯碁微装、杰普特、中国中车、联德股份，合计均被推荐了2次；食品饮料板块为贵州茅台，合计被推荐了7次。",
+   "url": "http://finance.eastmoney.com/a/202612033946031866.html",
    "has_report": false,
    "report_id": ""
   },
