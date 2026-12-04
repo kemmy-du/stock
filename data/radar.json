@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 19:09",
+ "generated_at": "2026-12-04 19:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 295,
+ "total": 296,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2673,6 +2673,23 @@
    "score": 25,
    "summary": "消息面上，贵州茅台披露2026年中期利润分配方案，每股派现25.6元、合计320.02亿元，约占上半年归母净利润的72%，创中期分红以来新高；当日股价收复1500元关口、创近10个月新高。板块层面，食品饮料已连续第六个交易日上涨。",
    "url": "https://finance.eastmoney.com/a/202612043947703979.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c4e103cdffa827ad",
+   "title": "白酒板块修复走强，茅台股价重返1500元！基金配置力度回升→",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "部分基金在三季度加大了对白酒的配置，如富国消费精选30前十大重仓新增山西汾酒、今世缘，同时小幅减持贵州茅台；交银欣启前十大重仓新进迎驾贡酒、今世缘；兴全欣越将山西汾酒纳入前十大重仓，并且同步加仓贵州茅台，不同基金经理对白酒标的取舍各有差异。",
+   "url": "https://finance.eastmoney.com/a/202612043947824217.html",
    "has_report": false,
    "report_id": ""
   },
