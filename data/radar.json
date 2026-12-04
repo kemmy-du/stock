@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 14:38",
+ "generated_at": "2026-12-04 15:08",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 275,
+ "total": 277,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -3267,6 +3267,40 @@
    "score": 0,
    "summary": "从个股看，现价最高的贵州茅台上涨1.44%，A股高价股阵营涨多跌少，现价前十个股中7只上涨。 　　从杠杆资金面看，截至12月3日，沪深北三市融资融券余额合计22381.01亿元，较前一交易日增加52.36亿元，已连续5个交易日增加，其间两融余额合计增加1034.59亿元。",
    "url": "http://finance.eastmoney.com/a/202612043947596897.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5a8cc2b0a7714dce",
+   "title": "A股三大指数收跌 成交额超两万亿 白酒与银行板块逆市上涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "网络安全、量子科技概念表现活跃，格尔软件走出5天4板，神州信息2连板，电科网安5天3板，大唐电信3连板；华为产业链震荡拉升，华胜天成6天4板，四川长虹6天4板，创意信息3天2板；白酒板块反弹，贵州茅台收复1500元创近10个月新高，金徽酒涨停。",
+   "url": "http://finance.eastmoney.com/a/202612043947625953.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e0bd56da2958c0d4",
+   "title": "茅台收复1500元！800现金流ETF招商(159119)低位活跃",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "当日白酒板块集体反弹，贵州茅台收复1500元并创近10个月新高。 　　分析指出，这一天指数在跌，成分股却在分化。",
+   "url": "http://stock.eastmoney.com/a/202612043947619544.html",
    "has_report": false,
    "report_id": ""
   },
