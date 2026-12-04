@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 10:07",
+ "generated_at": "2026-12-04 10:37",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 236,
+ "total": 240,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -496,6 +496,24 @@
    "score": 85,
    "summary": "贵州茅台：拟每股派现25.6元，合计派发320.02亿元 　　贵州茅台11月27日公告，经董事会决议，公司以实施权益分派股权登记日公司总股本为基数，实施2026年中期利润分配。本次利润分配方案如下：公司向全体股东每股派发现金红利25.60元（含税）。",
    "url": "http://finance.eastmoney.com/a/202611273942062774.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "61e12f7d7942dee1",
+   "title": "时隔10个月，贵州茅台股价重上1500元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "negative",
+   "tags": [
+    "利好",
+    "利空"
+   ],
+   "score": 60,
+   "summary": "【大河财立方消息】12月4日，贵州茅台盘中突破1500元/股，最新上涨1.01%，总市值18751亿元。 　　今年以来，贵州茅台一路震荡，在2月份短暂站上1500元/股，随后向下调整，最低触及1151.01元/股。今年以来，贵州茅台累计上涨11.5%。",
+   "url": "http://finance.eastmoney.com/a/202612043947493278.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2599,6 +2617,57 @@
    "score": 0,
    "summary": "中国贵州茅台酒厂（集团）有限责任公司工会主席单衍忠在主旨演讲中说。 　　识变的清醒，正成为这届论坛的第一层共识。 　　答题之实：让智能“长”在产业里 　　共识之后是落地。企业家们讲的不是概念，而是看得见的“效率账”和“获得感”。",
    "url": "http://finance.eastmoney.com/a/202612043946968328.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "94cb296b53d9a382",
+   "title": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "白酒板块盘中集体反弹，贵州茅台股价收复1500元，创近10个月新高，金徽酒、天佑德酒、迎驾贡酒、古井贡酒、山西汾酒涨超4%。消息面上，四川省商务厅开启2026川酒消费券发放平台公开遴选工作，推出省级专项促消费政策，瞄准年末白酒消费旺季，意在拉动终端动销、缓解渠道库存压力。",
+   "url": "http://finance.eastmoney.com/a/202612043947486436.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e476dff7e3f45b9d",
+   "title": "贵州茅台股价收复1500元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台股价收复1500元，现涨1.02%。",
+   "url": "http://finance.eastmoney.com/a/202612043947490152.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "73e0641663b02151",
+   "title": "沪深300ETF平安(510390)标的指数上涨0.15%，成分股恒生电子上涨5.48%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "http://stock.eastmoney.com/a/202612043947477483.html",
    "has_report": false,
    "report_id": ""
   },
