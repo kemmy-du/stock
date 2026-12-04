@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05 03:11",
+ "generated_at": "2026-12-05 03:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 250,
+ "total": 251,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -353,6 +353,23 @@
    "score": 130,
    "summary": "消息面上，12月1日A股白酒概念逆市拉升，皇台酒业涨停，贵州茅台等跟涨。 　　催化因素包括：四川省商务厅公开征选2026年川酒消费券线上发放核销平台，省级促消费政策或进入落地准备阶段；摩根大通将贵州茅台评级上调至“超配”，目标价提至1800元。",
    "url": "http://stock.eastmoney.com/a/202612023945280680.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f3e2654aef05b93b",
+   "title": "A股成交额重回2万亿元 资金流入防御性板块",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-05",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "截至收盘，贵州茅台股价收复1500元关口；金徽酒涨停，皇台酒业、山西汾酒等涨幅居前。 　　万联证券研报分析称，2026年前三季度食品饮料行业基本面呈现“边际改善+结构分化”格局。",
+   "url": "https://finance.eastmoney.com/a/202612053948152372.html",
    "has_report": false,
    "report_id": ""
   },
