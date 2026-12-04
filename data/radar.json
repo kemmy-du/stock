@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 12:08",
+ "generated_at": "2026-12-04 12:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 257,
+ "total": 260,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -371,6 +371,40 @@
    "score": 100,
    "summary": "【导读】白酒股集体上涨，贵州茅台股价重返1500元 　　中国基金报记者晨曦 　　白酒股，集体大涨！ 　　12月4日，A股白酒指数直线拉升。金徽酒涨停，皇台酒业、迎驾贡酒、顺鑫农业、山西汾酒等跟涨。 　　贵州茅台盘中涨超1.6%，股价重新站上1500元，稳居A股市场股价首位。",
    "url": "http://finance.eastmoney.com/a/202612043947515159.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "af900434e5bccca4",
+   "title": "亚太市场突现大调整！宽基ETF再度异动 发生了什么？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "与之相对，消费权重贵州茅台逆势上涨1.44%，重回1500元关口上方——避险情绪下，资金向低估值权重回流的特征明显。",
+   "url": "http://stock.eastmoney.com/a/202612043947535570.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fe8fa806f9c54c52",
+   "title": "A股“股王”贵州茅台，重回1500元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "个股方面，贵州茅台股价收复1500元，涨超1.2%，创近10个月新高，市值18789亿。 　　金徽酒涨停，迎驾贡酒、皇台酒业、舍得酒业、山西汾酒涨超4%。",
+   "url": "http://finance.eastmoney.com/a/202612043947534115.html",
    "has_report": false,
    "report_id": ""
   },
@@ -878,24 +912,6 @@
    "score": 60,
    "summary": "近日，摩根大通发布研究报告，将贵州茅台评级由“中性”上调至“超配”，目标价1800元，对应当前股价约有23%的上行空间。“超配”在卖方评级体系里意味着建议高于基准配置。该行分析师曾于今年5月将评级下调至中性，半年之内两次调整方向相反。",
    "url": "http://stock.eastmoney.com/a/202611273941481421.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "5b0613a780d66d3a",
-   "title": "A股“股王”，重回1500元",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-04",
-   "sentiment": "positive",
-   "tags": [
-    "公告",
-    "利好"
-   ],
-   "score": 55,
-   "summary": "贵州茅台日前披露中期分红方案，每股派现25.60元、合计320亿元，创历年中期分红新高。此外，摩根大通日前发布研报，将贵州茅台目标价定为1800元/股，评级由此前的“中性”上调至“超配”。",
-   "url": "http://finance.eastmoney.com/a/202612043947497438.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2960,6 +2976,40 @@
    "score": 0,
    "summary": "盘面上，网络安全、量子科技概念逆势走强，格尔软件走出5天4板，神州信息2连板，电科网安5天3板，大唐电信3连板；华为算力华胜天成6天4板；水产概念反复活跃，东方海洋3天2板，獐子岛2连板；白酒板块反弹，贵州茅台收复1500元创近10个月新高，金徽酒涨停。",
    "url": "http://finance.eastmoney.com/a/202612043947527754.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fe49da7f2def5edc",
+   "title": "时隔多月，“股王”站上1500元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "“股王”贵州茅台上涨1.44%，股价站上1500元，这也是贵州茅台自2月10日以来，股价首次站上1500元。上午收盘价为1506.4元/股，为A股第一高价股，创本轮反弹新高。 　　从今年以来走势看，贵州茅台股价呈现“深V”态势。",
+   "url": "http://finance.eastmoney.com/a/202612043947538147.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0440b43e02c5f0fc",
+   "title": "超180万手封单，002226两连板！人形机器人，马斯克最新放话（附超跌股）",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "饮料、白酒、白色家电、银行等高股息板块涨幅居前，贵州茅台股价上涨1.44%，收复1500元，创近10个月新高，古井贡酒、山西汾酒、今世缘、泸州老窖等股跟涨。",
+   "url": "http://finance.eastmoney.com/a/202612043947534023.html",
    "has_report": false,
    "report_id": ""
   },
