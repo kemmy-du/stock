@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 20:09",
+ "generated_at": "2026-12-04 20:40",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 296,
+ "total": 297,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -3625,6 +3625,23 @@
    "score": 0,
    "summary": "申万白酒指数累计上涨16.90%，皇台酒业累计涨幅高达48.60%，山西汾酒、今世缘、贵州茅台、古井贡酒集体涨逾20%；泸州老窖累计涨幅也有17.38%。",
    "url": "https://finance.eastmoney.com/a/202612043947796031.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5779bacd3f769716",
+   "title": "第酒局丨茅台王子酒调价，应如何看待？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台旗下白酒产品分为“贵州茅台酒”“酱香系列酒”两大类别，茅台王子酒属于后者。在公司营收中，酱香酒营收占比并不高，也存在产品价格倒挂现象。数据显示，自2001年贵州茅台上市以来，茅台酱香酒累计实现营业收入超1600亿元，占公司营收比重由3.54%提升至13.72%。",
+   "url": "https://finance.eastmoney.com/a/202612043947894841.html",
    "has_report": false,
    "report_id": ""
   },
