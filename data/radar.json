@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 13:08",
+ "generated_at": "2026-12-04 13:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 263,
+ "total": 268,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -76,6 +76,40 @@
    "score": 160,
    "summary": "白酒板块盘中突然拉升，金徽酒（603919）直线涨停，报17.2元/股；贵州茅台股价站上1500元，创近10个月新高；迎驾贡酒、皇台酒业、古井贡酒、山西汾酒等纷纷跟涨。",
    "url": "http://finance.eastmoney.com/a/202612043947509865.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "67a80a081ec44a74",
+   "title": "600198，三连涨停！这一板块，逆市拉升",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "食品饮料板块逆市走强，白酒龙头股贵州茅台走势强劲，股价重上1500元大关。 　　热门个股方面，多只个股连续涨停，其中大唐电信(600198)三连涨停。 　　港股市场方面，MINIMAX-W表现突出，股价一度涨超47%。",
+   "url": "http://finance.eastmoney.com/a/202612043947549138.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3d8945f4bef74f4d",
+   "title": "白酒、农业股，逆市拉升！600371，直线涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "白酒、农业板块相对活跃 　　白酒板块盘中集体反弹，贵州茅台股价收复1500元关口，创近10个月新高；金徽酒涨停，皇台酒业、迎驾贡酒、古井贡酒等均涨超4%。",
+   "url": "http://finance.eastmoney.com/a/202612043947547778.html",
    "has_report": false,
    "report_id": ""
   },
@@ -405,6 +439,40 @@
    "score": 100,
    "summary": "个股方面，贵州茅台股价收复1500元，涨超1.2%，创近10个月新高，市值18789亿。 　　金徽酒涨停，迎驾贡酒、皇台酒业、舍得酒业、山西汾酒涨超4%。",
    "url": "http://finance.eastmoney.com/a/202612043947534115.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4e55eb31c88177f0",
+   "title": "新易盛、长鑫科技、中际旭创、华胜天成、兆易创新，成交额均超百亿元！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "盘面上，量子科技概念再度走强，格尔软件5天4板，神州信息2连板；白酒股反弹，贵州茅台股价收复1500元关口，金徽酒涨停；电子特气概念震荡走弱，中船特气、华特气体跌幅超过10%。 量子科技概念多股涨停 　　早盘，量子科技概念再度拉升，三未信安盘中一度触及20%幅度涨停。",
+   "url": "http://finance.eastmoney.com/a/202612043947548413.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ce4ae51ddc14c8db",
+   "title": "全球资产，突发跳水！发生了什么？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "A股市场白酒板块逆市走强，金徽酒盘中触及涨停，皇台酒业、古井贡酒、山西汾酒、迎驾贡酒、泸州老窖、舍得酒业等涨幅居前；贵州茅台走势强劲，股价重上1500元大关。",
+   "url": "http://stock.eastmoney.com/a/202612043947568283.html",
    "has_report": false,
    "report_id": ""
   },
@@ -3062,6 +3130,23 @@
    "score": 0,
    "summary": "龙头股贵州茅台涨超1%，股价重返1500整数关口上方。 　　消息面上，飞天茅台零售均价小涨。",
    "url": "http://stock.eastmoney.com/a/202612043947545346.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7b602fce3bfee741",
+   "title": "人形机器人，马斯克最新放话！机构看好的超跌人形机器人概念股出炉",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "饮料、白酒、白色家电、银行等高股息板块涨幅居前，贵州茅台股价上涨1.44%，收复1500元，创近10个月新高，古井贡酒、山西汾酒、今世缘、泸州老窖等股跟涨。",
+   "url": "http://finance.eastmoney.com/a/202612043947554969.html",
    "has_report": false,
    "report_id": ""
   },
