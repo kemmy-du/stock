@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 14:08",
+ "generated_at": "2026-12-04 14:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 273,
+ "total": 275,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -110,6 +110,23 @@
    "score": 160,
    "summary": "白酒、农业板块相对活跃 　　白酒板块盘中集体反弹，贵州茅台股价收复1500元关口，创近10个月新高；金徽酒涨停，皇台酒业、迎驾贡酒、古井贡酒等均涨超4%。",
    "url": "http://finance.eastmoney.com/a/202612043947547778.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "92432b22356abad9",
+   "title": "午后，直线涨停！6天4板，160万手封单！这一赛道，逆市爆发",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "“股王”贵州茅台直线拉升，涨幅一度接近2%，股价时隔10个月重新站上1500元/股。此前，金徽酒已直线涨停，迎驾贡酒、古井贡酒、山西汾酒、顺鑫农业、舍得酒业等纷纷跟涨。",
+   "url": "http://finance.eastmoney.com/a/202612043947598816.html",
    "has_report": false,
    "report_id": ""
   },
@@ -3235,6 +3252,23 @@
    "url": "http://finance.eastmoney.com/a/202612043947573089.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "3e2308b0352c70ba",
+   "title": "食品饮料半日上涨1.13% 杠杆资金连续五日加仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从个股看，现价最高的贵州茅台上涨1.44%，A股高价股阵营涨多跌少，现价前十个股中7只上涨。 　　从杠杆资金面看，截至12月3日，沪深北三市融资融券余额合计22381.01亿元，较前一交易日增加52.36亿元，已连续5个交易日增加，其间两融余额合计增加1034.59亿元。",
+   "url": "http://finance.eastmoney.com/a/202612043947596897.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "2eb121dd2cf5672a",
