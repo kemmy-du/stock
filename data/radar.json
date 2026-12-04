@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 17:09",
+ "generated_at": "2026-12-04 17:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 288,
+ "total": 292,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -579,6 +579,40 @@
    "report_id": ""
   },
   {
+   "id": "50e02b5f1ca69de6",
+   "title": "四点半观市 | A股市场冲高回落 华胜天成获资金净流入超30亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "盘面上，量子科技概念表现活跃，格尔软件5天4板，三未信安、神州信息、电科网安等多只个股涨停；华为产业链局部活跃，创意信息、华胜天成涨停；白酒板块反弹，贵州茅台股价重回1500元上方，金徽酒涨停；AI硬件端集体下挫，天孚通信、中际旭创、东山精密等权重股跌幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612043947727742.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f591880cc7d5e0aa",
+   "title": "【每日收评】创业板指放量跌超4%，全市场超5000股收绿，量子科技、白酒板块逆势活跃",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "板块方面 　　白酒股逆势走强，金徽酒涨停，迎驾贡酒、古井贡酒、山西汾酒、顺鑫农业等个股涨幅居前，贵州茅台同样涨近2%股价重返1500元。",
+   "url": "https://finance.eastmoney.com/a/202612043947746917.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "cc0dd305a3687c02",
    "title": "本月首只6连板！老牌人气股热度再起，年内高位连板股盘点，这些方向占比较高",
    "stock_code": "603773",
@@ -841,6 +875,23 @@
    "url": "http://finance.eastmoney.com/a/202612043947633786.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "199e48e854592d4a",
+   "title": "PET铜箔概念下跌6.15%，主力资金净流出36股",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "4599.87 688392 骄成超声 -3.45 6.36 -4450.30 002741 光华科技 -9.05 9.00 -3911.29 688499 利元亨 -7.68 5.46 -3661.56 301150 中一科技 -7.60 4.77 -3608.88 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612043947737437.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "08438ed7ea271370",
@@ -3489,6 +3540,23 @@
    "score": 0,
    "summary": "Choice数据显示，12月4日，资金净流入额排名前十的个股依次是华胜天成、四川长虹、中国长城、东方海洋、张江高科、长鑫科技、香农芯创、贵州茅台、中微公司、瑞芯微。其中，华胜天成获净流入31.15亿元。",
    "url": "https://finance.eastmoney.com/a/202612043947684177.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8d550c77f7f06b08",
+   "title": "食品饮料行业资金流入榜：贵州茅台、金徽酒等净流入资金居前",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "以资金流向数据进行统计，该行业资金净流入的个股有52只，其中，净流入资金超3000万元的有5只，净流入资金居首的是贵州茅台，今日净流入资金5.90亿元，紧随其后的是金徽酒、五粮液，净流入资金分别为1.12亿元、9158.99万元。",
+   "url": "https://finance.eastmoney.com/a/202612043947737961.html",
    "has_report": false,
    "report_id": ""
   },
