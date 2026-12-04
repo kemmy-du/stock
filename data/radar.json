@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 21:40",
+ "generated_at": "2026-12-04 22:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 298,
+ "total": 300,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -3660,6 +3660,40 @@
    "score": 0,
    "summary": "贵州茅台旗下白酒产品分为“贵州茅台酒”“酱香系列酒”两大类别，茅台王子酒属于后者。在公司营收中，酱香酒营收占比并不高，也存在产品价格倒挂现象。数据显示，自2001年贵州茅台上市以来，茅台酱香酒累计实现营业收入超1600亿元，占公司营收比重由3.54%提升至13.72%。",
    "url": "https://finance.eastmoney.com/a/202612043947894841.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f70ba0e7c962a8fb",
+   "title": "A股回调，三大指数承压 多只宽基ETF尾盘显著放量",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "网络安全与量子科技概念领涨，格尔软件走出5天4板，神州信息2连板，电科网安5天3板，大唐电信3连板；华为产业链震荡拉升，华胜天成、四川长虹均录得6天4板，创意信息3天2板；白酒板块反弹，贵州茅台收复1500元关口、创近10个月新高，金徽酒涨停。 　　下跌方向同样集中。",
+   "url": "https://stock.eastmoney.com/a/202612043948007280.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5e21f9fc17704d85",
+   "title": "“固收+权益”受冲击，近3月六成浮亏，仅3家理财公司正收益",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "今年三季度末该产品前十大持仓中有5只银行优先股，还有3只大盘蓝筹股——贵州茅台、中国平安、兴业银行，此外该产品还配置了沪深300ETF和中证500ETF等。 　　防御配置和相对偏中性的策略可能是该产品在震荡市表现相对较佳的原因。",
+   "url": "https://bank.eastmoney.com/a/202612043948013727.html",
    "has_report": false,
    "report_id": ""
   },
