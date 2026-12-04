@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 12:38",
+ "generated_at": "2026-12-04 13:08",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 260,
+ "total": 263,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -916,6 +916,24 @@
    "report_id": ""
   },
   {
+   "id": "ce66e26d8e346d21",
+   "title": "茅台王子酒降价40元，为上线i茅台以来首次调价",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "1月13日，贵州茅台发布公告，披露了董事会2026年度第一次会议通过的《2026年贵州茅台酒市场化运营方案》。",
+   "url": "http://finance.eastmoney.com/a/202612043947541367.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "21a0ceb3a91cd043",
    "title": "A股四大指数集体收涨 算力产业链全线走强",
    "stock_code": "600519",
@@ -1820,6 +1838,23 @@
    "score": 30,
    "summary": "白酒板块震荡反弹，A股“股王”贵州茅台拉升，股价收复1500元关口，截至午间收盘，涨超1%，报1506.40元/股，总市值1.9万亿元。 　　受国际金价上涨影响，国内品牌金饰价格12月4日大幅上调，再度突破1100元/克关口。",
    "url": "http://finance.eastmoney.com/a/202612043947532712.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fd1e359def7d0e34",
+   "title": "午间收盘，贵州茅台股价重返1500元上方！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "行业龙头贵州茅台前三季度实现营业收入1309.71亿元，同比增长1.96%；归母净利润644.67亿元，同比微降0.25%。第三季度单季营收402.67亿元，同比增长3.08%；归母净利润199.51亿元，同比增长3.78%，单季实现营收净利润双增长。",
+   "url": "http://finance.eastmoney.com/a/202612043947546768.html",
    "has_report": false,
    "report_id": ""
   },
@@ -3010,6 +3045,23 @@
    "score": 0,
    "summary": "饮料、白酒、白色家电、银行等高股息板块涨幅居前，贵州茅台股价上涨1.44%，收复1500元，创近10个月新高，古井贡酒、山西汾酒、今世缘、泸州老窖等股跟涨。",
    "url": "http://finance.eastmoney.com/a/202612043947534023.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b1c039cddea7b354",
+   "title": "茅台重返1500！白酒或迎三重共振，小摩看多至1800",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "龙头股贵州茅台涨超1%，股价重返1500整数关口上方。 　　消息面上，飞天茅台零售均价小涨。",
+   "url": "http://stock.eastmoney.com/a/202612043947545346.html",
    "has_report": false,
    "report_id": ""
   },
