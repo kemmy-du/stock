@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 13:38",
+ "generated_at": "2026-12-04 14:08",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 268,
+ "total": 273,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -473,6 +473,40 @@
    "score": 100,
    "summary": "A股市场白酒板块逆市走强，金徽酒盘中触及涨停，皇台酒业、古井贡酒、山西汾酒、迎驾贡酒、泸州老窖、舍得酒业等涨幅居前；贵州茅台走势强劲，股价重上1500元大关。",
    "url": "http://stock.eastmoney.com/a/202612043947568283.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5347020a434bee57",
+   "title": "茅台股价重返1500元！白酒龙头齐涨，食品饮料ETF华宝（515710）标的指数逆市涨超1%创阶段新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "吃喝板块逆市拉升，金徽酒涨停，迎驾贡酒涨超5%，古井贡酒、山西汾酒涨超4%，贵州茅台、泸州老窖、五粮液、洋河股份等白酒龙头集体飘红，贵州茅台股价重回1500元。食品饮料ETF华宝（515710）标的指数细分食品指数逆市涨超1%，创7月以来反弹新高。 　　吃喝板块当前仍处估值低位。",
+   "url": "http://stock.eastmoney.com/a/202612043947577878.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ccfd7da2c0c2aa9f",
+   "title": "食品饮料ETF华夏（515170）、食品ETF华夏（159151）主要成分股逆市走强，标的指数估值处于“十年大底”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "食品饮料ETF华夏（515170）盘中表现强势，成交额0.68亿元，稳居同类第一，两大权重股贵州茅台、伊利股份盘中涨超1%，其余成分股表现：金徽酒涨停，古井贡酒、迎驾贡酒、山西汾酒涨超3%，顺鑫农业、泸州老窖、舍得酒业、今世缘等同步走强，水井坊、海天味业、五粮液小幅上涨。",
+   "url": "http://stock.eastmoney.com/a/202612043947580941.html",
    "has_report": false,
    "report_id": ""
   },
@@ -998,6 +1032,24 @@
    "score": 55,
    "summary": "1月13日，贵州茅台发布公告，披露了董事会2026年度第一次会议通过的《2026年贵州茅台酒市场化运营方案》。",
    "url": "http://finance.eastmoney.com/a/202612043947541367.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2c36029268e8d2a7",
+   "title": "白酒产量大幅出清，行业有望逐步进入修复期，消费ETF嘉实(512600)布局消费复苏行情",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "消息面上，贵州茅台抛出总额约320亿元的中期分红方案，创历史新高，同时五星茅台上线即售罄且飞天批价企稳回升。",
+   "url": "http://stock.eastmoney.com/a/202612043947594144.html",
    "has_report": false,
    "report_id": ""
   },
@@ -3149,6 +3201,40 @@
    "url": "http://finance.eastmoney.com/a/202612043947554969.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "d658421b347e1d49",
+   "title": "【午报】创业板指冲高回落跌1.72%，全市场超4900股飘绿，白酒板块逆势走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中网络安全、量子科技持续活跃，白酒板块逆势走强，贵州茅台收复1500元，水产、农业种植概念同样表现活跃。另一方面，化工、电子特气概念股再度陷入调整。整体而言，市场仍以结构性行情为主，各热点维持快速轮动，踏准节奏仍是关键。",
+   "url": "http://stock.eastmoney.com/a/202612043947570184.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0beb25b5c1f0882a",
+   "title": "铜箔/覆铜板板块震荡走弱 德福科技跌超10%",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "铜箔/覆铜板板块震荡走弱，德福科技跌超10%，宝鼎科技、方邦股份、铜冠铜箔、沃格光电、超声电子等跟跌。",
+   "url": "http://finance.eastmoney.com/a/202612043947573089.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "2eb121dd2cf5672a",
