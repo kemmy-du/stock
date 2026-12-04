@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 16:08",
+ "generated_at": "2026-12-04 16:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 283,
+ "total": 288,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -558,6 +558,23 @@
    "score": 100,
    "summary": "值得一提的是，白酒板块盘中突然拉升，A股“股王”贵州茅台收复1500元关口，盘中最高报15145元/股，截至午盘，涨超1.44%，报1506.40元/股，总市值近1.88万亿元。 　　此外，金徽酒直线涨停，皇台酒业、迎驾贡酒、古井贡酒、山西汾酒等纷纷跟涨。",
    "url": "http://stock.eastmoney.com/a/202612043947668270.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "82da665671a24a0b",
+   "title": "A股市场冲高回落 白酒股表现活跃",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "盘面上，量子科技概念表现活跃，格尔软件5天4板，三未信安、神州信息、电科网安等多只个股涨停；华为产业链局部活跃，创意信息、华胜天成涨停；白酒板块反弹，贵州茅台股价重回1500元上方，金徽酒涨停；AI硬件端集体下挫，天孚通信、中际旭创、东山精密等权重股跌幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612043947687563.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1118,6 +1135,24 @@
    "score": 55,
    "summary": "消息面上，贵州茅台抛出总额约320亿元的中期分红方案，创历史新高，同时五星茅台上线即售罄且飞天批价企稳回升。",
    "url": "http://stock.eastmoney.com/a/202612043947594144.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "87267ce0077071bc",
+   "title": "超5000股待涨！今天A股，“老登”活跃",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台今日盘中强势拉升，股价突破1500元/股关口。 　　近期，贵州茅台发布了中期利润分配公告，拟向全体股东每股派发现金红利25.60元（含税），合计派现规模约320亿元。数据显示，此次分红创下公司推出中期分红以来新高。",
+   "url": "https://finance.eastmoney.com/a/202612043947691572.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2574,6 +2609,23 @@
    "report_id": ""
   },
   {
+   "id": "d5a18f3f20e08f14",
+   "title": "ETF市场日报｜三大指数放量回调，消费主题ETF集体走强，创业板成长与算力方向大幅走弱",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "消息面上，贵州茅台披露2026年中期利润分配方案，每股派现25.6元、合计320.02亿元，约占上半年归母净利润的72%，创中期分红以来新高；当日股价收复1500元关口、创近10个月新高。板块层面，食品饮料已连续第六个交易日上涨。",
+   "url": "https://finance.eastmoney.com/a/202612043947703979.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "70176b2a5af7f5bc",
    "title": "食品饮料板块冲击5连涨！食品饮料ETF华夏（515170）标的指数估值位于近十年26%分位",
    "stock_code": "600519",
@@ -3403,6 +3455,40 @@
    "score": 0,
    "summary": "11月30日15时50分许，贵州茅台官方账号在张雪账号下留言：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。” 　　据央视财经报道，张雪机车第10万台整车在重庆生产基地正式下线，提前实现今年9月摩博会上提出的年末累计产量10万台的目标。",
    "url": "http://finance.eastmoney.com/a/202612043947650323.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "165464f3253b906d",
+   "title": "宽基ETF尾盘再爆量 放量大跌后A股怎么走？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "红利方向逆势走强，白酒与银行板块表现活跃，贵州茅台重回1500元上方，建设银行大涨3.14%重夺A股市值第一。AI硬件方向则集体重挫，中际旭创、新易盛成交额均超220亿元，分别收跌9.12%和8.24%，天孚通信收跌11.52%，生益科技、沪电股份等PCB龙头亦大跌。",
+   "url": "https://stock.eastmoney.com/a/202612043947685547.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c8894404b3446d82",
+   "title": "资金风向标 | 华胜天成获资金净流入超30亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "Choice数据显示，12月4日，资金净流入额排名前十的个股依次是华胜天成、四川长虹、中国长城、东方海洋、张江高科、长鑫科技、香农芯创、贵州茅台、中微公司、瑞芯微。其中，华胜天成获净流入31.15亿元。",
+   "url": "https://finance.eastmoney.com/a/202612043947684177.html",
    "has_report": false,
    "report_id": ""
   },
