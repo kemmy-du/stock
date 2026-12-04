@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 17:39",
+ "generated_at": "2026-12-04 18:09",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 292,
+ "total": 294,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -3557,6 +3557,40 @@
    "score": 0,
    "summary": "以资金流向数据进行统计，该行业资金净流入的个股有52只，其中，净流入资金超3000万元的有5只，净流入资金居首的是贵州茅台，今日净流入资金5.90亿元，紧随其后的是金徽酒、五粮液，净流入资金分别为1.12亿元、9158.99万元。",
    "url": "https://finance.eastmoney.com/a/202612043947737961.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5fa81e653477b109",
+   "title": "茅台股价重返千五关口！较第二名价差高出约五成，年内8股跻身\"千元俱乐部\"",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "此前5月至7月期间，寒武纪股价一度反超贵州茅台，其中，5月7日超过496.95元，为年内最大价差。 　　注：贵州茅台、寒武纪近期股价变动情况（截至12月4日收盘） 　　今年以来，受科技赛道活跃提振，不少个股一度登上千元榜单。",
+   "url": "https://finance.eastmoney.com/a/202612043947777288.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3edb02c779ece356",
+   "title": "【焦点复盘】沪指高开低走失守30日线，全市场超200股跌超9%，华为算力概念活跃依旧",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "成交额前20个股内，除去贵州茅台外均由科技股占据，其中海外链拖累整个硬件股表现持续欲振乏力，成为今日创业板指领跌的主因。而作为避险资产的红利股再度逆势活跃，青岛港录得日线四连阳续创历史新高，江苏银行创出收盘价历史新高。",
+   "url": "https://finance.eastmoney.com/a/202612043947753391.html",
    "has_report": false,
    "report_id": ""
   },
