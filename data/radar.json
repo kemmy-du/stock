@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-04 15:08",
+ "generated_at": "2026-12-04 15:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 277,
+ "total": 280,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -771,6 +771,23 @@
    "score": 60,
    "summary": "成分股方面涨跌互现，贵州茅台领涨1.66%，华润三九上涨1.22%，美的集团上涨1.14%；兴业银行领跌1.84%，中国通号下跌1.16%，首创环保下跌1.11%。",
    "url": "http://stock.eastmoney.com/a/202612043947521130.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0560577814c41cf8",
+   "title": "A股收评：创业板指冲高回落跌超4% 全市场下跌个股近5100只",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "盘面上，网络安全、量子科技概念表现活跃，格尔软件走出5天4板，神州信息2连板，电科网安5天3板，大唐电信3连板；华为产业链震荡拉升，华胜天成6天4板，四川长虹6天4板，创意信息3天2板；白酒板块反弹，贵州茅台收复1500元创近10个月新高，金徽酒涨停。",
+   "url": "http://finance.eastmoney.com/a/202612043947633786.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2506,6 +2523,23 @@
    "report_id": ""
   },
   {
+   "id": "ca0fc5d7d411c35a",
+   "title": "食品饮料ETF华夏（515170）成交额创近10日新高，标的指数创下7月以来反弹新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台近期还披露了《2026 年中期利润分配方案公告》，每股派现 25.6 元（含税）、总额 320.02 亿元（含税），占 2026上半年同期归母净利润 72%左右。",
+   "url": "http://stock.eastmoney.com/a/202612043947635771.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "70176b2a5af7f5bc",
    "title": "食品饮料板块冲击5连涨！食品饮料ETF华夏（515170）标的指数估值位于近十年26%分位",
    "stock_code": "600519",
@@ -3135,23 +3169,6 @@
    "report_id": ""
   },
   {
-   "id": "cd6641e79971f7a6",
-   "title": "午评：创业板指半日跌1.72% 全市场超4900只个股下挫",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-04",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "盘面上，网络安全、量子科技概念逆势走强，格尔软件走出5天4板，神州信息2连板，电科网安5天3板，大唐电信3连板；华为算力华胜天成6天4板；水产概念反复活跃，东方海洋3天2板，獐子岛2连板；白酒板块反弹，贵州茅台收复1500元创近10个月新高，金徽酒涨停。",
-   "url": "http://finance.eastmoney.com/a/202612043947527754.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "fe49da7f2def5edc",
    "title": "时隔多月，“股王”站上1500元",
    "stock_code": "600519",
@@ -3301,6 +3318,40 @@
    "score": 0,
    "summary": "当日白酒板块集体反弹，贵州茅台收复1500元并创近10个月新高。 　　分析指出，这一天指数在跌，成分股却在分化。",
    "url": "http://stock.eastmoney.com/a/202612043947619544.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ef753566f5b211bd",
+   "title": "股市三点钟丨创业板指收跌4.48%，A股近5100股飘绿",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "盘面上，白酒板块涨幅居前，其中“股王”贵州茅台股价重返1500元上方，最终收涨1.89%，报1513元/股，总市值1.89万亿元。此外，核力发电、银行等板块轮番活跃；电子化学品、元件、非金属材料等板块跌幅居前。 　　个股方面，A股460股飘红，其中39股涨停。",
+   "url": "http://finance.eastmoney.com/a/202612043947644417.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b2f0205e8d3cbbfd",
+   "title": "上证指数跌1.24%，酿酒板块逆势走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-04",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "盘面上，行业板块近乎全跌，电子化学品、元器件、能源金属、玻璃玻纤、化学制品、通信工程、电池、环境监测、影视院线等板块跌幅靠前；白色家电、酿酒等板块上涨，贵州茅台股价站上1500元，创近10个月新高。",
+   "url": "http://finance.eastmoney.com/a/202612043947643181.html",
    "has_report": false,
    "report_id": ""
   },
