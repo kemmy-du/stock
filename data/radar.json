@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-05 10:43",
+ "generated_at": "2026-12-05 11:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 251,
+ "total": 252,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -733,6 +733,23 @@
    "url": "http://finance.eastmoney.com/a/202612013944245439.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "d92fe201fd59be2e",
+   "title": "贺宛男：长鑫与茅台企稳两条风格线上不一样的风景",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-05",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "二是贵州茅台。股价自今年2月跌破1500元后，本周五重上1500元；同时带动酿酒板块指数周涨幅为3.71%。须知，今年2月贵州茅台股价跌破1500元之际，正是科技股大行情启动之时。",
+   "url": "https://finance.eastmoney.com/a/202612053948391147.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "61e12f7d7942dee1",
