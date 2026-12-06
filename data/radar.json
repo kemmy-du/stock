@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06 21:51",
+ "generated_at": "2026-12-06 22:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 252,
+ "total": 254,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -714,6 +714,23 @@
    "url": "http://finance.eastmoney.com/a/202612013944245439.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "7665d48574e74e9c",
+   "title": "湾财周报| 娃哈哈被曝多地工厂停摆、杭州桶装水“断供”；证监会拟立处罚新规，严打内幕交易“老鼠仓”；茅台股价重回1500元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-06",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "其中龙头贵州茅台涨1.89%，收报1513元/股，时隔10个月，该个股重回1500元/股大关。",
+   "url": "https://finance.eastmoney.com/a/202612063948587555.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "d92fe201fd59be2e",
@@ -2477,6 +2494,23 @@
    "score": 0,
    "summary": "截至12月3日收盘，18只主动ETF持仓市值最高的个股依旧是贵州茅台，6只产品合计持股4.63亿元，较上周（截至11月26日）减少超2亿元；12只产品集中持有美的集团，持股市值3.79亿元较上周减少0.35亿元；上周排名第三的中际旭创，本周持仓市值下降超1亿元至2.75亿元，被招商银行",
    "url": "https://finance.eastmoney.com/a/202612063948508586.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "600fffcb8b8e1631",
+   "title": "湾财周报|人物 何小鹏：人形机器人利润率将是汽车四倍；汪毅：市场有望构筑W形底部；霸王茶姬换帅；巴菲特离世",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-06",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "——小鹏集团董事长、CEO何小鹏 　　【关注】 　　张雪喊话求购茅台酒，贵州茅台评论区回应：尽全力服务好 　　张雪“求购”茅台酒的视频发出没多久，就引起贵州茅台方面的关注。",
+   "url": "https://finance.eastmoney.com/a/202612063948587966.html",
    "has_report": false,
    "report_id": ""
   },
