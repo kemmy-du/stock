@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06 12:18",
+ "generated_at": "2026-12-06 12:49",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 251,
+ "total": 252,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2462,6 +2462,23 @@
    "url": "http://finance.eastmoney.com/a/202611303943183583.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "bdeac48cdd51ff3f",
+   "title": "上市两周，主动ETF规模缩水超三分之一，持仓呈现分散化 | 主动ETF周报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-06",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至12月3日收盘，18只主动ETF持仓市值最高的个股依旧是贵州茅台，6只产品合计持股4.63亿元，较上周（截至11月26日）减少超2亿元；12只产品集中持有美的集团，持股市值3.79亿元较上周减少0.35亿元；上周排名第三的中际旭创，本周持仓市值下降超1亿元至2.75亿元，被招商银行",
+   "url": "https://finance.eastmoney.com/a/202612063948508586.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "d559a6422cbc596d",
