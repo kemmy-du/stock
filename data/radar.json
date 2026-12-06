@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06 23:51",
+ "generated_at": "2026-12-07 00:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 254,
+ "total": 245,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1060,23 +1060,6 @@
    "report_id": ""
   },
   {
-   "id": "1985774144bf9752",
-   "title": "湾财周报 | 大事 保时捷们回归广州车展；懂车帝最新回应；摩根大通上调茅台目标价",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "南都湾财社-酒水新消费指数课题组记者留意到，摩根大通分析师曾于今年5月将评级下调至中性，这次调整也意味着，该行在半年之内调整了其对贵州茅台的投资态度和方向。 　　最新股价动态来看。11月27日午盘收盘，贵州茅台报1454.69元/股跌0.97%。",
-   "url": "http://finance.eastmoney.com/a/202611293942507683.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "ce66e26d8e346d21",
    "title": "茅台王子酒降价40元，为上线i茅台以来首次调价",
    "stock_code": "600519",
@@ -1594,60 +1577,6 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
-   "id": "9b6a8ce238570303",
-   "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "positive",
-   "tags": [
-    "公告",
-    "利好"
-   ],
-   "score": 55,
-   "summary": "贵州茅台：2026年中期利润分配拟每股派现25.6元 合计派现320亿元 　　贵州茅台(600519.SH)公告称，公司董事会审议通过2026年中期利润分配方案，向全体股东每股派发现金红利25.60元(含税)，截至2026年10月31日公司总股本为12.5亿股，合计派发现金红利320.02",
-   "url": "http://forex.eastmoney.com/a/202611293942484891.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "82f91b283ce01900",
-   "title": "白酒指数周涨1.67%，贵州茅台、泸州老窖双双强调全面向C丨酒市周报",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "positive",
-   "tags": [
-    "公告",
-    "利好"
-   ],
-   "score": 55,
-   "summary": "值得关注的是，本周贵州茅台重磅发布2026年中期分红预案，拟合计分红约320亿元。",
-   "url": "http://finance.eastmoney.com/a/202611293942492636.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "4c530f22660c1d12",
-   "title": "利好来了！A股重要调整明起实施；美股下周开启“通宵交易”丨周末要闻速递",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "positive",
-   "tags": [
-    "公告",
-    "利好"
-   ],
-   "score": 55,
-   "summary": "贵州茅台：2026年中期利润分配拟每股派现25.6元 合计派现320亿元 　　贵州茅台公告称，公司董事会审议通过2026年中期利润分配方案，向全体股东每股派发现金红利25.60元（含税），截至2026年10月31日公司总股本为12.5亿股，合计派发现金红利320.02亿元（含税）。",
-   "url": "http://forex.eastmoney.com/a/202611293942495410.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "53ea207442f90242",
    "title": "贵州茅台股价突破1500元/股",
    "stock_code": "600519",
@@ -2018,57 +1947,6 @@
    "score": 30,
    "summary": "张雪在视频中称，经销商存在配额管控，单次最多供货6箱，按这个节奏需要连续41天采购才能备齐，他随即在视频中喊话贵州茅台，咨询大客户采购途径。 　　贵州茅台官方账号当日下午随即在评论区留言：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
    "url": "http://finance.eastmoney.com/a/202611303943218122.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "da5c51502772ccb0",
-   "title": "财经周报：11月23日至11月29日",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "positive",
-   "tags": [
-    "利好"
-   ],
-   "score": 30,
-   "summary": "贵州茅台发布2026年中期利润分配方案，拟向全体股东每股派发现金红利25.6元（含税），合计派发现金红利320.02亿元（含税）。 　　?小米集团第三季度总收入1072亿元，经调整净利润49亿元。",
-   "url": "http://forex.eastmoney.com/a/202611293942492589.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "586aba1563a57e19",
-   "title": "i茅台“11·29”品牌节启幕：从“平台定规则”到“用户说了算”",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "positive",
-   "tags": [
-    "利好"
-   ],
-   "score": 30,
-   "summary": "2025年底，茅台在经销商联谊会上定调“以消费者为中心，全面推进营销市场化转型”；2026年1月，《2026年贵州茅台酒市场化运营方案》发布，从产品体系、运营模式、渠道布局、价格机制四个方面作出安排。",
-   "url": "http://stock.eastmoney.com/a/202611293942528255.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "5d5a75b058d075c2",
-   "title": "002445，筹划重大资产重组",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "positive",
-   "tags": [
-    "利好"
-   ],
-   "score": 30,
-   "summary": "重大事项 　　贵州茅台：公司董事会会议审议通过《2026年中期利润分配方案》：向全体股东每股派发现金红利25.6元（含税）。截至2026年10月31日，公司总股本为12.5亿股，以此计算合计派发现金红利320.02亿元（含税）。",
-   "url": "http://finance.eastmoney.com/a/202611293942530513.html",
    "has_report": false,
    "report_id": ""
   },
@@ -4330,40 +4208,6 @@
    "score": 0,
    "summary": "红星资本局从贵州茅台处获悉，茅台酒销售公司已经与张雪机车取得联系，对于消费者日常购酒需求，企业和个人均可到贵州茅台全国各地自营店购买，每一客户单日每款产品可购买10箱。",
    "url": "http://finance.eastmoney.com/a/202611303943174893.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "a734342878abada1",
-   "title": "18只主动ETF上市首周先抑后扬，总规模却缩水至270亿元 | 主动ETF周报",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "18只主动ETF合计持股248.2亿元 贵州茅台、美的集团、中际旭创持仓居前 　　据最新PCF清单估算统计，截至11月26日收盘，18只主动ETF合计持有248.2亿元股票仓位，覆盖787只个股，30个申万一级行业。",
-   "url": "http://finance.eastmoney.com/a/202611293942457257.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "fc7ccd26e95a570c",
-   "title": "马茅新变 从消费者“选日子”开始",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-11-29",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "2026年初，贵州茅台酒（丙午马年）（简称“马茅”）上市。",
-   "url": "http://finance.eastmoney.com/a/202611293942520246.html",
    "has_report": false,
    "report_id": ""
   }
