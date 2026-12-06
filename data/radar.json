@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 04:52",
+ "generated_at": "2026-12-07 05:22",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 245,
+ "total": 246,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1947,6 +1947,23 @@
    "score": 30,
    "summary": "张雪在视频中称，经销商存在配额管控，单次最多供货6箱，按这个节奏需要连续41天采购才能备齐，他随即在视频中喊话贵州茅台，咨询大客户采购途径。 　　贵州茅台官方账号当日下午随即在评论区留言：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
    "url": "http://finance.eastmoney.com/a/202611303943218122.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b8f152c44b59807",
+   "title": "主动ETF最新调仓曝光 多只产品拓宽行业配置",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "如果按12月4日申购赎回清单估算，中际旭创已经由第三位升至首位，同时，贵州茅台、药明康德、胜宏科技、恒瑞医药进入最新的前十大重仓股，意味着其投资视野已经逐渐从电子和锂电拓展至消费、医药等领域。 　　此外，三只业绩迥异的红利型ETF也在持仓上呈现出明显的差异。",
+   "url": "https://finance.eastmoney.com/a/202612073948628783.html",
    "has_report": false,
    "report_id": ""
   },
