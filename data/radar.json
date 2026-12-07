@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 21:56",
+ "generated_at": "2026-12-07 22:26",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 280,
+ "total": 281,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2951,6 +2951,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；长鑫科技和兆易创新分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；宁德时代和东山精密分居二、三位。",
    "url": "https://finance.eastmoney.com/a/202612073948997268.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f463100ce008df6e",
+   "title": "观察｜行业深度调整，汾酒瞄准全国化和年轻化能带来哪些改变？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中，山西汾酒（600809.SH）实现营收283.82亿元，归母净利润83.38亿元，均位居A股白酒上市公司第三位，仅次于贵州茅台（600519.SH）、五粮液（000858.SZ）。",
+   "url": "https://finance.eastmoney.com/a/202612073949241047.html",
    "has_report": false,
    "report_id": ""
   },
