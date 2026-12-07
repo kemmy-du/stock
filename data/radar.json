@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 18:55",
+ "generated_at": "2026-12-07 19:25",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 278,
+ "total": 280,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -371,6 +371,24 @@
    "report_id": ""
   },
   {
+   "id": "3e418cd3c32b1e6d",
+   "title": "多只消费股股价创新高 主力资金看好这些",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "利好"
+   ],
+   "score": 130,
+   "summary": "从个股来看，金徽酒涨停，山西汾酒、五粮液、贵州茅台、泸州老窖等股跟涨。 　　开源证券认为，2026年食品饮料板块走出前低后高的V形行情，核心原因在于基本面筑底、估值与筹码双低、市场资金风格再平衡三重逻辑共振下的左侧修复。",
+   "url": "https://finance.eastmoney.com/a/202612073949066539.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "b9554dbae7439568",
    "title": "白酒盈利修复预期升温，消费ETF华夏（510630）午盘持续拉升",
    "stock_code": "600519",
@@ -419,6 +437,23 @@
    "score": 100,
    "summary": "个股方面，古越龙山、会稽山、金徽酒等5只个股涨停，山西汾酒、青海春天、金达威涨幅居前，分别上涨8.54%、8.47%、8.27%；贵州茅台上涨1.31%，收报1532.88元，公司11月28日披露2026年中期利润分配方案，拟向全体股东每股派发现金红利25.60元（含税），合计派现约",
    "url": "https://finance.eastmoney.com/a/202612073949021426.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "aae974103830f6cb",
+   "title": "尾盘异动！地产，放量走强！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "金徽酒午后开盘约11分钟直线涨停，古越龙山临近收盘也强势封板，贵州茅台连续第6日上涨，股价逼近年内最高点，五粮液则创4个月来新高。 　　饮料乳品、家电、日用化工、调味品等大消费细分板块纷纷逆市上涨，嘉亨家化、百润股份、家家悦、中央商场等涨停或涨超10%。",
+   "url": "https://finance.eastmoney.com/a/202612073949046349.html",
    "has_report": false,
    "report_id": ""
   },
