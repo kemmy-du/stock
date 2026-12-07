@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 10:23",
+ "generated_at": "2026-12-07 10:54",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 253,
+ "total": 254,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2491,6 +2491,23 @@
    "score": 0,
    "summary": "食品饮料ETF天弘（159736）紧密跟踪CS食品饮指数，其行业配置主要包括白酒Ⅱ（42.22%）、饮料乳品（20.41%）、调味发酵品Ⅱ（11.85%）等，前五大成分股为伊利股份、贵州茅台、五粮液、山西汾酒、海天味业。",
    "url": "https://stock.eastmoney.com/a/202612073948731252.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1c67930b7190fc59",
+   "title": "上周宽基ETF成交大幅放量，大资金进场信号显现，沪深300ETF嘉实(159919)获资金持续流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612073948741661.html",
    "has_report": false,
    "report_id": ""
   },
