@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 11:24",
+ "generated_at": "2026-12-07 11:54",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 255,
+ "total": 258,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2525,6 +2525,57 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证主要消费指数(000932)前十大权重股分别为伊利股份、贵州茅台、牧原股份、五粮液、温氏股份、山西汾酒、海天味业、泸州老窖、海大集团、东鹏饮料，前十大权重股合计占比70.53%。",
    "url": "https://stock.eastmoney.com/a/202612073948768722.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f80b2f901e946ae0",
+   "title": "伊利股份涨超4%，创近4年新高！消费ETF汇添富(159928)指数逆市大涨2%强势冲击五连阳",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门成分股多数飘红：东鹏饮料涨超4%，伊利股份大涨近4%盘中创近4年新高，山西汾酒、海天味业涨超3%，五粮液涨近2%，贵州茅台、牧原股份、泸州老窖微涨（成分股仅做展示，不作为个股推介）。",
+   "url": "https://stock.eastmoney.com/a/202612073948779326.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9a36f3d5aa9bdce0",
+   "title": "红利质量ETF鹏华(562150)标的指数涨超1.3%，市场波动加大，消费、物流等红利资产逆市走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证全指红利质量指数(932315)前十大权重股分别为贵州茅台、电投能源、格力电器、亿联网络、东阿阿胶、三七互娱、中国铝业、海康威视、招商轮船、巨人网络，前十大权重股合计占比58.3%。",
+   "url": "https://stock.eastmoney.com/a/202612073948781647.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d2f38d3936ca39aa",
+   "title": "现金流ETF800鹏华(516460)标的指数涨近1%，医药、建材、消费等现金流资产逆市走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "https://stock.eastmoney.com/a/202612073948776588.html",
    "has_report": false,
    "report_id": ""
   },
