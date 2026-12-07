@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 16:55",
+ "generated_at": "2026-12-07 17:25",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 268,
+ "total": 269,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2746,6 +2746,23 @@
    "score": 0,
    "summary": "U 285.05 4.58 1.67 475.38 688256 寒武纪 1005.00 -0.59 0.47 474.76 002086 东方海洋 5.31 8.15 85.75 455.33 002428 云南锗业 72.02 2.65 6.26 450.85 600519 贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612073948928120.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "59beb28b240c38f1",
+   "title": "14股特大单净流入资金超2亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "3.07 电子 603118 共进股份 15.53 9.99 2.91 通信 002396 星网锐捷 24.98 4.39 2.88 通信 002065 东华软件 7.99 8.71 2.87 计算机 600887 伊利股份 34.95 4.67 2.69 食品饮料 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612073948946273.html",
    "has_report": false,
    "report_id": ""
   },
