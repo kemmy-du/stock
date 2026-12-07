@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 22:26",
+ "generated_at": "2026-12-07 22:56",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 281,
+ "total": 283,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -868,6 +868,23 @@
    "url": "https://finance.eastmoney.com/a/202612073948992245.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "8e8fe7d9513d42ab",
+   "title": "茅台1935降价后，王子酒再降超15%！终端已跌破200元……",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "今年年初开始，贵州茅台推进市场化改革，建立“随行就市、相对平稳”的自营体系零售价格动态调整机制，产品价格不再固定，目前旗下飞天茅台、陈年茅台、茅台1935等多款产品价格已调整。",
+   "url": "https://finance.eastmoney.com/a/202612073949261547.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "7665d48574e74e9c",
@@ -2968,6 +2985,23 @@
    "score": 0,
    "summary": "其中，山西汾酒（600809.SH）实现营收283.82亿元，归母净利润83.38亿元，均位居A股白酒上市公司第三位，仅次于贵州茅台（600519.SH）、五粮液（000858.SZ）。",
    "url": "https://finance.eastmoney.com/a/202612073949241047.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7e59618bb428afa3",
+   "title": "【每日收评】双创指数均跌超2% 两市成交额萎缩近4500亿 大消费板块逆势爆发",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "另一方面，价值蓝筹与红利方向震荡走强，贵州茅台、中远海控、迈瑞医疗、中国广核、伊利股份、山西汾酒等陆续创出阶段新高，资金高低切换信号突出，市场风格呈现由科技成长向价值红利倾斜的特征。 　　短线题材热度降低，其中量子科技板块内部分化加剧，但前排核心标的仍维持强势。",
+   "url": "https://finance.eastmoney.com/a/202612073949254442.html",
    "has_report": false,
    "report_id": ""
   },
