@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 17:55",
+ "generated_at": "2026-12-07 18:25",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 273,
+ "total": 276,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -76,6 +76,23 @@
    "score": 160,
    "summary": "今日A股酒业个股迎来集体上涨，会稽山（601579.SH）、百润股份（002568.SZ）、金徽酒（603919.SH）等多股涨停，贵州茅台、五粮液等白酒龙头集体飘红。记者从中国酒类流通协会获悉，2026年第三季度中国酒类市场景气指数略有回升，行业仍处于磨底阶段。",
    "url": "https://finance.eastmoney.com/a/202612073948873990.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0dd4d1d6a24cc9bb",
+   "title": "“白黄啤”酒业个股集体飘红，“黄酒一哥”会稽山等3家白酒股涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "贵州茅台（600519.SH）、五粮液（000858.SZ）等白酒龙头集体飘红。 　　▲7日，会稽山股价涨停 　　7日开盘后，酒水股股价集体上行，黄酒股和预调鸡尾酒股龙头分别涨停。截至当日收盘，金徽酒（603919.SH）午后大单涌入，直线拉升涨停，炸板后再度回封，实现两连板。",
+   "url": "https://finance.eastmoney.com/a/202612073949009265.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2831,6 +2848,40 @@
    "score": 0,
    "summary": "大消费板块延续上周强势，食品饮料、医疗美容、纺织服装、酒店餐饮等分支均有不俗表现，金徽酒晋级2连板，贵州茅台、山西汾酒、泸州老窖、青岛啤酒、比音勒芬等多股刷新阶段高点。",
    "url": "https://finance.eastmoney.com/a/202612073948979125.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "32b4c4ef27527d3d",
+   "title": "消费板块热度攀升！食饮、家电成为关键，融资客动向扫描，当下估值情况如何？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "注1：申万一级板块本月融资余额变动情况（截至12月4日数据） 　　注2：消费核心相关的7个申万一级板块以食品饮料、家用电器、商贸零售、社会服务、美容护理、纺织服饰、农林牧渔统计 　　具体个股来看，筛选上述7个板块中的总市值位居前20只权重标的，贵州茅台、牧原股份、三花智控本月获融资客部分加仓",
+   "url": "https://finance.eastmoney.com/a/202612073948996289.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "030a58feec05524b",
+   "title": "【数据看盘】多只科创板相关ETF上周份额大增，多路资金激烈博弈深圳华强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；长鑫科技和兆易创新分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；宁德时代和东山精密分居二、三位。",
+   "url": "https://finance.eastmoney.com/a/202612073948997268.html",
    "has_report": false,
    "report_id": ""
   },
