@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 09:23",
+ "generated_at": "2026-12-07 09:53",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 250,
+ "total": 251,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2015,6 +2015,23 @@
    "score": 25,
    "summary": "如果按12月4日申购赎回清单估算，中际旭创已经由第三位升至首位，同时，贵州茅台、药明康德、胜宏科技、恒瑞医药进入最新的前十大重仓股，意味着其投资视野已经逐渐从电子和锂电拓展至消费、医药等领域。 　　此外，三只业绩迥异的红利型ETF也在持仓上呈现出明显的差异。",
    "url": "https://finance.eastmoney.com/a/202612073948628783.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b6ab9b812e73817",
+   "title": "主动ETF最新持仓：江苏银行新进前十，网宿科技获加仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行；个股变动方面，232只获增持、7只新进、614只遭减持。 　　据21财经雷达统计，主动ETF十大重仓股持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.72亿元、3.75亿元、2.83亿元。",
+   "url": "https://finance.eastmoney.com/a/202612073948702897.html",
    "has_report": false,
    "report_id": ""
   },
