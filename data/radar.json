@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 16:25",
+ "generated_at": "2026-12-07 16:55",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 266,
+ "total": 268,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2712,6 +2712,40 @@
    "score": 0,
    "summary": "Choice数据显示，12月7日，资金净流入额排名前十的个股依次是五粮液、深圳华强、贵州茅台、香农芯创、创新医疗、岩山科技、伊利股份、百亚股份、宁德时代、共进股份。其中，五粮液获净流入7.05亿元。",
    "url": "https://finance.eastmoney.com/a/202612073948907855.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a2ae0597e24c1945",
+   "title": "四点半观市 | 机构：2027年更看好A股 年底目标价隐含约20%上行空间",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "【资金风向标】 　　五粮液获资金净流入7.05亿元 　　Choice数据显示，12月7日，资金净流入额排名前十的个股依次是五粮液、深圳华强、贵州茅台、香农芯创、创新医疗、岩山科技、伊利股份、百亚股份、宁德时代、共进股份。其中，五粮液获净流入7.05亿元。",
+   "url": "https://finance.eastmoney.com/a/202612073948933897.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "192d1dfd89803461",
+   "title": "12月7日盘后固定价格交易额8.07亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "U 285.05 4.58 1.67 475.38 688256 寒武纪 1005.00 -0.59 0.47 474.76 002086 东方海洋 5.31 8.15 85.75 455.33 002428 云南锗业 72.02 2.65 6.26 450.85 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612073948928120.html",
    "has_report": false,
    "report_id": ""
   },
