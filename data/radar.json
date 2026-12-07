@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 13:24",
+ "generated_at": "2026-12-07 13:54",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 259,
+ "total": 261,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2593,6 +2593,40 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证消费50指数(931139)前十大权重股分别为贵州茅台、美的集团、伊利股份、格力电器、牧原股份、温氏股份、海尔智家、山西汾酒、海天味业、泸州老窖，前十大权重股合计占比76.07%。",
    "url": "https://stock.eastmoney.com/a/202612073948811264.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a71426036e2ec63e",
+   "title": "食品饮料午后领涨，伊利股价创近四年新高！李蓓称春节后A股可能“反向K型分化”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "细分食品指数权重股东鹏饮料涨超7%，燕京啤酒涨超5%，伊利股份、安琪酵母涨超4%，海天味业涨超3%，泸州老窖、五粮液、青岛啤酒、古井贡酒涨超2%，贵州茅台涨超1%。伊利股份股价创近四年新高。",
+   "url": "https://stock.eastmoney.com/a/202612073948818953.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c5c87297cd74fa57",
+   "title": "大消费板块午后逆势走强，消费ETF华夏（510630）持续攀升",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612073948820631.html",
    "has_report": false,
    "report_id": ""
   },
