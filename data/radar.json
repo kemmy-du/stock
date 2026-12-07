@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 15:55",
+ "generated_at": "2026-12-07 16:25",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 265,
+ "total": 266,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2695,6 +2695,23 @@
    "score": 0,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612073948861153.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4ce87c0e4a9cdbaa",
+   "title": "五粮液获资金净流入7.05亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "Choice数据显示，12月7日，资金净流入额排名前十的个股依次是五粮液、深圳华强、贵州茅台、香农芯创、创新医疗、岩山科技、伊利股份、百亚股份、宁德时代、共进股份。其中，五粮液获净流入7.05亿元。",
+   "url": "https://finance.eastmoney.com/a/202612073948907855.html",
    "has_report": false,
    "report_id": ""
   },
