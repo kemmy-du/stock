@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 17:25",
+ "generated_at": "2026-12-07 17:55",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 269,
+ "total": 273,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -765,6 +765,23 @@
    "url": "https://forex.eastmoney.com/a/202612073948672068.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "3ee95d7931a1f580",
+   "title": "共封装光学(CPO)概念下跌4.29%，40股主力资金净流出超亿元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "1277.56 301132 满坤科技 -5.21 9.85 -1216.42 688099 晶晨股份 -3.85 2.27 -1209.59 688807 优迅股份 -5.95 10.65 -1102.72 301628 强达电路 -6.97 10.51 -1033.46 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612073948992245.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "7665d48574e74e9c",
@@ -2763,6 +2780,57 @@
    "score": 0,
    "summary": "3.07 电子 603118 共进股份 15.53 9.99 2.91 通信 002396 星网锐捷 24.98 4.39 2.88 通信 002065 东华软件 7.99 8.71 2.87 计算机 600887 伊利股份 34.95 4.67 2.69 食品饮料 600519 贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612073948946273.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "eb9722c79a0ab920",
+   "title": "14.25亿主力资金净流入，白酒概念涨2.36%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "0.96 MLOps概念 -3.83 免税店 0.93 光纤概念 -3.82 　　资金面上看，今日白酒概念板块获主力资金净流入14.25亿元，其中，31股获主力资金净流入，5股主力资金净流入超5000万元，净流入资金居首的是五粮液，今日主力资金净流入6.79亿元，净流入资金居前的还有贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612073948990146.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c7a55a320ec13f1a",
+   "title": "超级品牌概念涨2.08%，主力资金净流入这些股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "0.96 MLOps概念 -3.83 免税店 0.93 光纤概念 -3.82 　　资金面上看，今日超级品牌概念板块获主力资金净流入23.71亿元，其中，34股获主力资金净流入，6股主力资金净流入超亿元，净流入资金居首的是五粮液，今日主力资金净流入6.79亿元，净流入资金居前的还有贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612073948989978.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fa558268a0091dcf",
+   "title": "【焦点复盘】沪指缩量调整险守3600点，全市场超百股跌超9%，白酒板块持续火热",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "大消费板块延续上周强势，食品饮料、医疗美容、纺织服装、酒店餐饮等分支均有不俗表现，金徽酒晋级2连板，贵州茅台、山西汾酒、泸州老窖、青岛啤酒、比音勒芬等多股刷新阶段高点。",
+   "url": "https://finance.eastmoney.com/a/202612073948979125.html",
    "has_report": false,
    "report_id": ""
   },
