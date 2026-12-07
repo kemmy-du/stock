@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 12:54",
+ "generated_at": "2026-12-07 13:24",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 258,
+ "total": 259,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -2576,6 +2576,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
    "url": "https://stock.eastmoney.com/a/202612073948776588.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "473c647dd913019e",
+   "title": "消费50ETF富国(515650)备受市场关注",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证消费50指数(931139)前十大权重股分别为贵州茅台、美的集团、伊利股份、格力电器、牧原股份、温氏股份、海尔智家、山西汾酒、海天味业、泸州老窖，前十大权重股合计占比76.07%。",
+   "url": "https://stock.eastmoney.com/a/202612073948811264.html",
    "has_report": false,
    "report_id": ""
   },
