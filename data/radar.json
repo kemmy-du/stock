@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-07 08:53",
+ "generated_at": "2026-12-07 09:23",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 248,
+ "total": 250,
  "items": [
   {
    "id": "b1efe2acd0a62dfa",
@@ -1611,6 +1611,23 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "5b9935c9cc05e698",
+   "title": "【12.7盘前哨】A股资金面三路齐进，我国首个重复使用火箭标准体系发布，美股今起迈入23小时交易",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "价格普涨：金属铟作为半导体、显示、光伏关键材料，价格从2020年每吨不到100万元涨至目前的450万元左右；锡、钽、钨等稀有算力小金属同步普涨，部分企业排产已至未来数年 　　相关ETF： 有色矿业ETF159690 　　【消费】 　　▲ 消费与红利风格同步走强：上周五白酒板块反弹、贵州茅台收复",
+   "url": "https://stock.eastmoney.com/a/202612073948692538.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "53ea207442f90242",
    "title": "贵州茅台股价突破1500元/股",
    "stock_code": "600519",
@@ -2408,6 +2425,23 @@
    "url": "http://finance.eastmoney.com/a/202611303943183583.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "636ced8b5aec40d9",
+   "title": "主动ETF十大重仓股：药明康德升至第4，江苏银行新进前十",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-07",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612073948696642.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "bdeac48cdd51ff3f",
