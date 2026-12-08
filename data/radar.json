@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 16:30",
+ "generated_at": "2026-12-08 17:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 240,
+ "total": 243,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -812,6 +812,23 @@
    "score": 60,
    "summary": "永辉超市称，根据贵州茅台酒市场化改革安排，为进一步优化国内贵州茅台酒市场渠道统筹，友谊使者公司原销售的贵州茅台酒计划已有序回到贵州茅台酒销售有限公司，友谊使者公司的经营发展将面临重大变化。",
    "url": "https://finance.eastmoney.com/a/202612083950051120.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1ffc4facd609d1b3",
+   "title": "深沪北百元股排行榜",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1502.00元，下跌2.01%，其次是寒武纪、源杰科技等，最新收盘价分别为1003.60元、754.16元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨5.45%，跑赢沪指4.36个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612083950091718.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2306,6 +2323,40 @@
    "score": 0,
    "summary": "热门成分股涨跌互现：牧原股份、东鹏饮料、百润股份涨超1%；山西汾酒跌超5%，贵州茅台跌超1%（成分股仅做展示，不作为个股推介）。",
    "url": "https://stock.eastmoney.com/a/202612083950003221.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c51127419b730998",
+   "title": "12月8日22只股盘后交易额超500万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "1.82 0.55 300.00 546.00 603186 华正新材 143.30 1.63 3.67 525.91 603986 兆易创新 225.68 3.29 2.27 512.29 300394 天孚通信 140.00 6.01 3.65 511.00 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612083950085449.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "79625f949af4c3c4",
+   "title": "贵州茅台旗下进出口公司“换帅” 陈璐接任董事长一职",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "人民财讯12月8日电，企查查数据显示，近日，贵州茅台(600519)旗下控股子公司贵州茅台酒进出口有限责任公司完成高管人事变更，该公司法定代表人及负责人由黄杰变更为陈璐；同时，陈璐担任该公司董事长及董事职务。",
+   "url": "https://finance.eastmoney.com/a/202612083950081882.html",
    "has_report": false,
    "report_id": ""
   },
