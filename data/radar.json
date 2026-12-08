@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 16:00",
+ "generated_at": "2026-12-08 16:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 239,
+ "total": 240,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -797,6 +797,23 @@
    "url": "http://finance.eastmoney.com/a/202612013944245439.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "34cf056dfa639780",
+   "title": "茅台进出口公司换帅，能否扭转海外收入下滑颓势？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "永辉超市称，根据贵州茅台酒市场化改革安排，为进一步优化国内贵州茅台酒市场渠道统筹，友谊使者公司原销售的贵州茅台酒计划已有序回到贵州茅台酒销售有限公司，友谊使者公司的经营发展将面临重大变化。",
+   "url": "https://finance.eastmoney.com/a/202612083950051120.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "2007a60efbd8384e",
