@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 08:58",
+ "generated_at": "2026-12-08 09:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 225,
+ "total": 230,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -1629,6 +1629,40 @@
    "report_id": ""
   },
   {
+   "id": "d4e6b965470cdb9b",
+   "title": "壹评级：消费主线关注度抬升 把握2027年消费修复机会",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "投资者应聚焦基本面扎实、份额持续修复的标的，如伊利股份、贵州茅台、美的集团等，其长期净资产收益率、自由现金流及分红持续性构成核心支撑。同时，可关注潮玩、小家电等出海或周期反转标的。",
+   "url": "https://finance.eastmoney.com/a/202612083949804015.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "df637a530f25c715",
+   "title": "12月8日每日研选 | 底部迎来估值修复，白酒板块迎来结构性机会",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "建议形成“防守龙头+进攻弹性”的配置思路：防守价值优先布局基本面扎实、动销稳健的贵州茅台、迎驾贡酒；重点关注三季报出清较为充分的古井贡酒、山西汾酒、泸州老窖、五粮液；想要博弈进攻弹性，可以关注舍得酒业、金徽酒。",
+   "url": "https://finance.eastmoney.com/a/202612083949715179.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "6b8f152c44b59807",
    "title": "主动ETF最新调仓曝光 多只产品拓宽行业配置",
    "stock_code": "600519",
@@ -2050,6 +2084,57 @@
    "score": 0,
    "summary": "从已披露情况的企业来看，除了贵州茅台表示“清理渠道库存”外，习酒方面近期也表示，2026年实现了“动销稳”“秩序稳”，但未披露渠道库存情况。",
    "url": "https://finance.eastmoney.com/a/202612083949599337.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fb3a432cd93bc977",
+   "title": "杠杆资金大手笔加仓股名单",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "601211 国泰海通 -1.78 21206.99 868659.89 4.18 非银金融 600256 广汇能源 5.91 21172.50 162511.77 3.73 石油石化 000066 中国长城 2.68 19370.00 166718.56 3.55 计算机 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612083949805877.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "793f8714fdccba97",
+   "title": "市场延续震荡筑底，科技成长赛道承压调整，大消费板块迎集中修复",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "板块内龙头表现同样亮眼，贵州茅台、伊利股份、山西汾酒等核心标的相继创出阶段新高。背后逻辑在于，这类板块估值位置相对偏低、现金流稳定，契合当前避险资金的配置偏好，部分价值红利权重走出独立上行行情，防御属性持续兑现。",
+   "url": "https://finance.eastmoney.com/a/202612083949749487.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "91b647ddc5101deb",
+   "title": "主动ETF十大重仓股 新增中国平安 中际旭创退出重仓股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612083949718349.html",
    "has_report": false,
    "report_id": ""
   },
