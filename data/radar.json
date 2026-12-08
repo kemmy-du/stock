@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 02:02",
+ "generated_at": "2026-12-09 02:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 195,
+ "total": 196,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -947,6 +947,24 @@
    "score": 60,
    "summary": "他长期重仓贵州茅台及白酒板块，其代表作易方达蓝筹精选近一年净值下跌约三成，近三年累计回撤明显，年内卸任多只产品基金经理职位，截至三季度末，张坤在管规模不足300亿。",
    "url": "http://money.eastmoney.com/a/202612023945778066.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0fd2b11d8fe9ea37",
+   "title": "第四季度食品饮料强势领涨 机构研判筑底信号已现",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "例如贵州茅台已回购注销近219万股；伊利股份拟回购10亿元至20亿元，用于减少注册资本。 　　从行业基本面来看，部分公司业绩企稳迹象初现。贵州茅台2026年第三季度营收、归母净利润、扣非归母净利润环比同比均实现增长。",
+   "url": "https://finance.eastmoney.com/a/202612093950457977.html",
    "has_report": false,
    "report_id": ""
   },
