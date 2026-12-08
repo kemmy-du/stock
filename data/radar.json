@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 08:28",
+ "generated_at": "2026-12-08 08:58",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 223,
+ "total": 225,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -2016,6 +2016,40 @@
    "score": 0,
    "summary": "贵州茅台酒股份有限公司把i茅台平台的16款产品改为全天动态补货，泸州老窖股份有限公司在近期举行的2026年核心经销商沟通大会上表态“全面向C”，舍得酒业股份有限公司等酒企以开瓶扫码红包、满减、会员积分、礼盒上新等活动拉动真实消费。",
    "url": "https://finance.eastmoney.com/a/202612083949322640.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f8ea2d5fd56fa5a3",
+   "title": "昨日行情回顾",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "大消费板块延续上周强势，食品饮料、医疗美容、纺织服装、酒店餐饮等分支均有不俗表现，金徽酒晋级2连板，贵州茅台、山西汾酒、泸州老窖、青岛啤酒、比音勒芬等多股刷新阶段高点。 　　4）近期楼市暖风频吹，政治局会议指出，推动房地产发展新模式基础制度平稳落地，努力稳住房地产市场。",
+   "url": "https://finance.eastmoney.com/a/202612083949602379.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b2a25fbae5fface2",
+   "title": "白酒股再度逆市大涨：房地产有政策利好支撑，酒进入消费旺季",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从已披露情况的企业来看，除了贵州茅台表示“清理渠道库存”外，习酒方面近期也表示，2026年实现了“动销稳”“秩序稳”，但未披露渠道库存情况。",
+   "url": "https://finance.eastmoney.com/a/202612083949599337.html",
    "has_report": false,
    "report_id": ""
   },
