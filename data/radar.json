@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 18:30",
+ "generated_at": "2026-12-08 19:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 247,
+ "total": 248,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -846,6 +846,23 @@
    "score": 60,
    "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1502.00元，下跌2.01%，其次是寒武纪、源杰科技等，最新收盘价分别为1003.60元、754.16元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨5.45%，跑赢沪指4.36个百分点。",
    "url": "https://finance.eastmoney.com/a/202612083950091718.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cf6fe4fb7eccf918",
+   "title": "A股三大指数集体收红 全市场超5200股上涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "贵州茅台下跌2.01%，报1502.00元/股，仍居A股股价首位；寒武纪下跌0.14%，报1003.60元/股。 　　全市场成交额居前的个股中，中际旭创成交137.47亿元居首，新易盛、拓维信息分别成交130.77亿元、114.03亿元，均属AI（人工智能）算力产业链。",
+   "url": "https://finance.eastmoney.com/a/202612083950165732.html",
    "has_report": false,
    "report_id": ""
   },
