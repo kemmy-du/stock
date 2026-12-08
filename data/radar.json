@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 06:03",
+ "generated_at": "2026-12-09 06:33",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 196,
+ "total": 197,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1623,6 +1623,23 @@
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202612081832488467.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "6938be1566e882f4",
+   "title": "主动ETF上市逾两周 逆向配置营造平稳开局",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "Wind数据显示，截至12月8日盘前，按估算持仓市值排序，主动ETF合计前十大重仓品种依次为贵州茅台、美的集团、招商银行、药明康德、宁德时代、伊利股份、中信证券、长江电力、中国平安、江苏银行。",
+   "url": "https://finance.eastmoney.com/a/202612093950489817.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "d4a37a35878cfbce",
