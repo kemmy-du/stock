@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 17:30",
+ "generated_at": "2026-12-08 18:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 243,
+ "total": 245,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -37,6 +37,23 @@
    "score": 160,
    "summary": "此外，金徽酒涨停，山西汾酒收盘上涨8.54%，皇台酒业收盘上涨7.44%，贵州茅台收涨1.31%，站上1500元大关。 　　点评：市场对白酒资产的定性正从成长型资产转为稳健型甚至红利型资产。龙头公司稳态股息率基本都能在4%—5%之间，甚至更高。",
    "url": "https://finance.eastmoney.com/a/202612083949556393.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b644de58c0f576cf",
+   "title": "【焦点复盘】科创50探底回升涨2.84%，全市场超5200股飘红，机器人概念再现大面积涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "随着市场全天展开普涨反弹，“四大行”、长江电力、中国石油等红利股逆势回调，白酒龙头贵州茅台、山西汾酒全天大部分时间也处于昨日收盘点位下方运行。",
+   "url": "https://finance.eastmoney.com/a/202612083950124543.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2357,6 +2374,23 @@
    "score": 0,
    "summary": "人民财讯12月8日电，企查查数据显示，近日，贵州茅台(600519)旗下控股子公司贵州茅台酒进出口有限责任公司完成高管人事变更，该公司法定代表人及负责人由黄杰变更为陈璐；同时，陈璐担任该公司董事长及董事职务。",
    "url": "https://finance.eastmoney.com/a/202612083950081882.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "74204c087ff42d46",
+   "title": "2.62亿元资金今日流出食品饮料股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料行业资金净流出个股中，资金净流出超3000万元的有5只，净流出资金居前的有贵州茅台、泸州老窖、山西汾酒，净流出资金分别为2.53亿元、1.96亿元、9758.20万元。",
+   "url": "https://finance.eastmoney.com/a/202612083950140330.html",
    "has_report": false,
    "report_id": ""
   },
