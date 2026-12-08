@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 15:00",
+ "generated_at": "2026-12-08 15:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 237,
+ "total": 238,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -2255,6 +2255,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证A股指数(930903)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比10.79%。（以上所列股票仅为指数成份股，无特定推荐之意）",
    "url": "https://stock.eastmoney.com/a/202612083949936250.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "56d1f052e1851e82",
+   "title": "高层会议释放哪些信号？把扩内需、促就业放在首要任务！消费ETF汇添富(159928)昨日大举揽金超2.2亿元，今日继续吸金！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门成分股涨跌互现：牧原股份、东鹏饮料、百润股份涨超1%；山西汾酒跌超5%，贵州茅台跌超1%（成分股仅做展示，不作为个股推介）。",
+   "url": "https://stock.eastmoney.com/a/202612083950003221.html",
    "has_report": false,
    "report_id": ""
   },
