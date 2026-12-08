@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 19:31",
+ "generated_at": "2026-12-08 20:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 248,
+ "total": 249,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -2443,6 +2443,23 @@
    "score": 0,
    "summary": "食品饮料行业资金净流出个股中，资金净流出超3000万元的有5只，净流出资金居前的有贵州茅台、泸州老窖、山西汾酒，净流出资金分别为2.53亿元、1.96亿元、9758.20万元。",
    "url": "https://finance.eastmoney.com/a/202612083950140330.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e4871c672ebf05af",
+   "title": "【数据看盘】江苏路席位2.57亿元买入拓维信息，多路资金联手抢筹利欧股份",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，中微公司位居首位；贵州茅台和长鑫科技分居二、三位。 　　从深股通前十大成交个股来看，宁德时代位居首位；中际旭创和东山精密分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，贵金属、军工、半导体等板块涨幅居前，白酒、银行板块跌幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612083950244860.html",
    "has_report": false,
    "report_id": ""
   },
