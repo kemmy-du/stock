@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 18:00",
+ "generated_at": "2026-12-08 18:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 245,
+ "total": 247,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -1157,6 +1157,24 @@
    "report_id": ""
   },
   {
+   "id": "2582f7d1d0fc1164",
+   "title": "涨幅榜第一！食品饮料指数连涨3个月 9股上涨空间超30%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "比如贵州茅台已回购注销近219万股；伊利股份拟回购10亿元至20亿元，用于减少注册资本。 　　机构称底部基本确立 　　从行业基本面来看，部分公司业绩企稳迹象初现。比如贵州茅台2026年第三季度营收、归母净利、扣非归母净利环比同比均实现增长。",
+   "url": "https://finance.eastmoney.com/a/202612083950158267.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "ce66e26d8e346d21",
    "title": "茅台王子酒降价40元，为上线i茅台以来首次调价",
    "stock_code": "600519",
@@ -2138,6 +2156,23 @@
    "url": "http://finance.eastmoney.com/a/202612013944121656.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "691b9d7e33a83ea5",
+   "title": "沃格光电:江西沃格光电集团股份有限公司2026年第一次临时股东会会议材料",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612081832488467.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "d4a37a35878cfbce",
