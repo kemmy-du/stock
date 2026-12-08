@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 09:28",
+ "generated_at": "2026-12-08 09:59",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 230,
+ "total": 232,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -1663,6 +1663,23 @@
    "report_id": ""
   },
   {
+   "id": "81c2bfcbcc7ab98a",
+   "title": "主动ETF最新持仓：中际旭创罕见退出前十，中国平安新进补位",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "根据上述ETF申赎清单整理，12月7日主动ETF十大重仓股新增中国平安，中际旭创退出，前五位次保持不变，贵州茅台、美的集团、招商银行、药明康德、宁德时代继续位列前五。个股变动方面，153只获增持、63只新进、701只遭减持。",
+   "url": "https://finance.eastmoney.com/a/202612083949812483.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "6b8f152c44b59807",
    "title": "主动ETF最新调仓曝光 多只产品拓宽行业配置",
    "stock_code": "600519",
@@ -2122,8 +2139,8 @@
    "report_id": ""
   },
   {
-   "id": "91b647ddc5101deb",
-   "title": "主动ETF十大重仓股 新增中国平安 中际旭创退出重仓股",
+   "id": "80e76839a7f76aca",
+   "title": "资金风向标 | 12月7日两融余额减少47.85亿元 摩尔线程获融资净买入额居首",
    "stock_code": "600519",
    "stock_name": "贵州茅台",
    "market": "CN",
@@ -2133,8 +2150,25 @@
     "动态"
    ],
    "score": 0,
-   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
-   "url": "https://finance.eastmoney.com/a/202612083949718349.html",
+   "summary": "摩尔线程获融资净买入额居首，净买入7.73亿元；融资净买入金额居前的还有电科网安、新易盛、香农芯创、国泰海通、广汇能源、中国长城、贵州茅台、工业富联、神州信息等。",
+   "url": "https://finance.eastmoney.com/a/202612083949825296.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e5ef6e8e64f4bb57",
+   "title": "政策与资金双轮驱动，沪深300增强ETF国泰（561300）获资金连续净流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其前十大成分股包括中国平安、中际旭创、紫金矿业、药明康德、贵州茅台、招商银行、宁德时代、美的集团、寒武纪、北方华创。 　　作为一只增强型产品，沪深300增强ETF国泰（561300）不仅紧跟沪深300指数，还叠加了量化策略，试图在优质beta的基础上追求超额收益。",
+   "url": "https://stock.eastmoney.com/a/202612083949820386.html",
    "has_report": false,
    "report_id": ""
   },
