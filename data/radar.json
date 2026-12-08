@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 09:59",
+ "generated_at": "2026-12-08 10:29",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 232,
+ "total": 233,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -2169,6 +2169,23 @@
    "score": 0,
    "summary": "其前十大成分股包括中国平安、中际旭创、紫金矿业、药明康德、贵州茅台、招商银行、宁德时代、美的集团、寒武纪、北方华创。 　　作为一只增强型产品，沪深300增强ETF国泰（561300）不仅紧跟沪深300指数，还叠加了量化策略，试图在优质beta的基础上追求超额收益。",
    "url": "https://stock.eastmoney.com/a/202612083949820386.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "99af25fe7f875946",
+   "title": "消费板块逆势走强符合预期，消费ETF嘉实(512600)布局消费复苏行情",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证主要消费指数(000932)前十大权重股分别为伊利股份、贵州茅台、牧原股份、五粮液、温氏股份、山西汾酒、海天味业、泸州老窖、海大集团、东鹏饮料，前十大权重股合计占比70.53%。",
+   "url": "https://stock.eastmoney.com/a/202612083949843728.html",
    "has_report": false,
    "report_id": ""
   },
