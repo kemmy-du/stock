@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 15:30",
+ "generated_at": "2026-12-08 16:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 238,
+ "total": 239,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -1694,6 +1694,23 @@
    "score": 25,
    "summary": "根据上述ETF申赎清单整理，12月7日主动ETF十大重仓股新增中国平安，中际旭创退出，前五位次保持不变，贵州茅台、美的集团、招商银行、药明康德、宁德时代继续位列前五。个股变动方面，153只获增持、63只新进、701只遭减持。",
    "url": "https://finance.eastmoney.com/a/202612083949812483.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "61f5d0cb74179547",
+   "title": "资金开始抄底消费？贵州茅台股价正在逼近年内新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "机构资金对贵州茅台的态度也在发生变化，iFinD数据显示，2026年半年报时共有1698只基金持有贵州茅台4506.32万股；到三季度末，仅从前十大重仓股口径统计，当期持股数4408.60万股，重仓基金1146只。",
+   "url": "https://finance.eastmoney.com/a/202612083950029926.html",
    "has_report": false,
    "report_id": ""
   },
