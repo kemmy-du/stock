@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-08 12:29",
+ "generated_at": "2026-12-08 12:59",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 235,
+ "total": 236,
  "items": [
   {
    "id": "75facf99c29ace6b",
@@ -2221,6 +2221,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
    "url": "https://stock.eastmoney.com/a/202612083949863959.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "729c582a2bff7bbe",
+   "title": "A股拉升，超5100只个股上涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-08",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月8日上午，A股震荡拉升，同时“跷跷板”效应显著，以四大行（工商银行、建设银行、农业银行、中国银行）、“三桶油”、长江电力、贵州茅台等为代表的红利资产走势相对较弱；非红利资产纷纷走强，贵金属、军工、乳业、可控核聚变等板块涨幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612083949908093.html",
    "has_report": false,
    "report_id": ""
   },
