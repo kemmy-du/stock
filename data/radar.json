@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 10:04",
+ "generated_at": "2026-12-09 10:34",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 203,
+ "total": 204,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1740,6 +1740,23 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
    "url": "https://finance.eastmoney.com/a/202612093950911326.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2db6f5e932e267b4",
+   "title": "更加积极的财政政策与适度宽松的货币政策定调有望延续，沪深300ETF嘉实(159919)低位布局A股核心资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612093950977358.html",
    "has_report": false,
    "report_id": ""
   },
