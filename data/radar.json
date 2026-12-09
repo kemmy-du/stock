@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 14:35",
+ "generated_at": "2026-12-09 15:05",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 210,
+ "total": 213,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -986,6 +986,24 @@
    "report_id": ""
   },
   {
+   "id": "6a3868585eabbdc2",
+   "title": "沃格光电：成都沃格第8.6代AMOLED配套产线已进入试生产",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "沃格光电在12月9日举行的2026年第三季度业绩说明会上表示，成都沃格第8.6代AMOLED配套产线已进入试生产，正在推进量产导入，该项目采用公司自主研发的玻璃薄化、切割和丝印一体化技术。",
+   "url": "https://finance.eastmoney.com/a/202612093951077526.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "2582f7d1d0fc1164",
    "title": "涨幅榜第一！食品饮料指数连涨3个月 9股上涨空间超30%",
    "stock_code": "600519",
@@ -1183,6 +1201,23 @@
    "report_id": ""
   },
   {
+   "id": "a090bf8664434877",
+   "title": "政策推动：蒙牛，在2030年营收突破千亿元？丨消费参考",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "茅台旗下子公司换帅：陈璐接任董事长、法定代表人 　　企查查数据显示，贵州茅台旗下控股子公司贵州茅台酒进出口有限责任公司完成高管变更，法定代表人由黄杰变更为陈璐，陈璐同时担任公司董事长。茅台进出口公司主要负责茅台酒及系列酒出口。",
+   "url": "https://finance.eastmoney.com/a/202612093951072949.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "5b9935c9cc05e698",
    "title": "【12.7盘前哨】A股资金面三路齐进，我国首个重复使用火箭标准体系发布，美股今起迈入23小时交易",
    "stock_code": "600519",
@@ -1368,6 +1403,23 @@
    "url": "https://finance.eastmoney.com/a/202612093950941726.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "c66b213a5f7ba7c6",
+   "title": "沃格光电：湖北通格微今年产品打样需求量较去年明显提升",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "沃格光电在2026年第三季度业绩说明会上表示，湖北通格微今年产品打样需求量较去年明显提升，受产品打样节奏及收入确认时点影响，上半年收入同比下降较多，部分打样收入年底正在验收中。",
+   "url": "https://finance.eastmoney.com/a/202612093951080222.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "d4e6b965470cdb9b",
