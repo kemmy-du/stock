@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 13:34",
+ "generated_at": "2026-12-09 14:05",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 206,
+ "total": 209,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1791,6 +1791,57 @@
    "score": 0,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612093951002514.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f18b8f8c228fa217",
+   "title": "科技筹码松动，防御属性的红利资产配置价值凸显，300红利低波ETF嘉实(515300)连续4天净流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至2026年12月9日 13:11，沪深300红利低波动指数上涨0.01%，成分股浙商银行上涨2.68%，光大银行上涨2.19%，中国广核上涨1.65%，中国电信上涨1.60%，贵州茅台上涨1.49%。",
+   "url": "https://stock.eastmoney.com/a/202612093951055734.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "691c221cf9982942",
+   "title": "机构：年末配置需兼顾收益与风险，红利质量ETF嘉实(562200)攻守兼备备受关注",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年7月31日，中证全指红利质量指数(932315)前十大权重股分别为贵州茅台、三七互娱、电投能源、中国铝业、格力电器、东阿阿胶、海康威视、巨人网络、亿联网络、招商轮船，前十大权重股合计占比58.15%。",
+   "url": "https://stock.eastmoney.com/a/202612093951055622.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "97043f11c1b099d4",
+   "title": "大消费逆市翻红，11月份CPI温和上涨！资金狂涌，消费ETF汇添富(159928)盘中大举揽金超1.3亿元，连续第三日净流入！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门成分股多数飘红：白酒股部分上涨，贵州茅台涨超1%，五粮液、泸州老窖微涨，畜牧养殖上攻，温氏股份涨超1%，牧原股份微涨；伊利股份、山西汾酒微跌（成分股仅做展示，不作为个股推介）。",
+   "url": "https://stock.eastmoney.com/a/202612093951051534.html",
    "has_report": false,
    "report_id": ""
   },
