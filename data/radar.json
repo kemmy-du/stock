@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 18:36",
+ "generated_at": "2026-12-09 19:06",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 217,
+ "total": 218,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1017,6 +1017,24 @@
    "score": 55,
    "summary": "沃格光电在12月9日举行的2026年第三季度业绩说明会上表示，成都沃格第8.6代AMOLED配套产线已进入试生产，正在推进量产导入，该项目采用公司自主研发的玻璃薄化、切割和丝印一体化技术。",
    "url": "https://finance.eastmoney.com/a/202612093951077526.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "3340e63d32a637c2",
+   "title": "沃格光电：玻璃基板在光通讯领域的业务合作预计2027-2028年落地",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "沃格光电董事长兼总经理张春姣在今日下午举行的三季度业绩说明会上表示，控股子公司湖北通格微今年产品打样需求量较去年明显提升，成都沃格第8.6代AMOLED配套产线已进入试生产，正推进量产导入。",
+   "url": "https://finance.eastmoney.com/a/202612093951260794.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
