@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 19:06",
+ "generated_at": "2026-12-09 19:36",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 218,
+ "total": 219,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -263,6 +263,23 @@
    "score": 130,
    "summary": "消息面上，12月1日A股白酒概念逆市拉升，皇台酒业涨停，贵州茅台等跟涨。 　　催化因素包括：四川省商务厅公开征选2026年川酒消费券线上发放核销平台，省级促消费政策或进入落地准备阶段；摩根大通将贵州茅台评级上调至“超配”，目标价提至1800元。",
    "url": "http://stock.eastmoney.com/a/202612023945280680.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "08722521842301b0",
+   "title": "科创50收涨1.09% 多只ETF成交额明显放量",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "白酒股中，洋河股份上涨1.49%，贵州茅台上涨1.40%，五粮液、泸州老窖分别上涨0.54%、0.48%。 　　个股层面，全市场55只个股涨停，连续3个交易日及以上上涨的个股达267只，其中吉大正元、格尔软件已连涨10个交易日。",
+   "url": "https://finance.eastmoney.com/a/202612093951268350.html",
    "has_report": false,
    "report_id": ""
   },
