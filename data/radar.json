@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 11:04",
+ "generated_at": "2026-12-09 11:34",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 204,
+ "total": 206,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1166,6 +1166,23 @@
    "report_id": ""
   },
   {
+   "id": "2040b48aa8e0ffb9",
+   "title": "传统消费龙头有望迎来触底回升，消费ETF嘉实(512600)汇集A股必选消费龙头",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "成分股方面涨跌互现，温氏股份领涨1.52%，双汇发展上涨1.34%，贵州茅台上涨0.90%；乖宝宠物领跌，今世缘、海南橡胶跟跌。 　　从市场监管总局发布会获悉，《加快推进消费品国家标准升级工作方案（2026—2028年）》发布。",
+   "url": "https://stock.eastmoney.com/a/202612093951011177.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "5b9935c9cc05e698",
    "title": "【12.7盘前哨】A股资金面三路齐进，我国首个重复使用火箭标准体系发布，美股今起迈入23小时交易",
    "stock_code": "600519",
@@ -1757,6 +1774,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
    "url": "https://stock.eastmoney.com/a/202612093950977358.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8bdb0d6d61f8bcb5",
+   "title": "机构称居民消费呈现服务与体验持续升级特征，消费ETF华夏（510630）早盘震荡",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612093951002514.html",
    "has_report": false,
    "report_id": ""
   },
