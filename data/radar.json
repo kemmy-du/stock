@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-09 09:04",
+ "generated_at": "2026-12-09 09:34",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 200,
+ "total": 203,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1336,6 +1336,23 @@
    "report_id": ""
   },
   {
+   "id": "30931fd049a70322",
+   "title": "主动ETF最新持仓：贵州茅台、潍柴动力获大幅增持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，估算市值分别为5.09亿元、3.47亿元、2.81亿元。 　　贵州茅台是白酒行业龙头，主业为茅台酒及系列酒的生产销售。",
+   "url": "https://finance.eastmoney.com/a/202612093950941726.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "d4e6b965470cdb9b",
    "title": "壹评级：消费主线关注度抬升 把握2027年消费修复机会",
    "stock_code": "600519",
@@ -1689,6 +1706,40 @@
    "score": 0,
    "summary": "NO.2 茅台人事调整：陈璐已出任贵州茅台酒进出口有限责任公司董事长 　　近日，国家企业信用信息公示系统显示，贵州茅台酒进出口有限责任公司董事长、法定代表人已变更为陈璐。公开信息显示，陈璐此前担任上海茅台贸易有限公司法定代表人。 　　点评：这个动作放回行业背景里看，会更清楚。",
    "url": "https://finance.eastmoney.com/a/202612093950704288.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9e06e3c6ae4fd40b",
+   "title": "扩内需政策定调升级，对食品饮料板块意味着什么？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料ETF华夏（515170.SH）：被动跟踪中证细分食品饮料产业主题指数，成分股均衡覆盖一二线酒企、啤酒、软饮料，以及乳品、调味品龙头，前十大成分股包括贵州茅台、伊利股份、五粮液、山西汾酒、海天味业、泸州老窖、东鹏饮料、今世缘、安琪酵母等。",
+   "url": "https://stock.eastmoney.com/a/202612093950938475.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cc2b4627a9f2a233",
+   "title": "主动ETF十大重仓股 茅台、美的、招行居前三 茅台获基金加仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-09",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612093950911326.html",
    "has_report": false,
    "report_id": ""
   },
