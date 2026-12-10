@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 09:09",
+ "generated_at": "2026-12-10 09:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 199,
+ "total": 200,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1244,6 +1244,23 @@
    "score": 30,
    "summary": "截至记者发稿，已有30家券商合计推荐240只“收官月”金股，药明康德、贵州茅台、美的集团位居推荐热度前列。 　　纯电车型成多家头部车企11月份销量增长主力 　　日前，多家上市车企披露11月份销量。",
    "url": "http://finance.eastmoney.com/a/202612033946322052.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cdb25fb260b15316",
+   "title": "主动ETF最新持仓：美的集团获大幅增持，沪电股份居加仓首位",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台是A股白酒龙头企业，兼具消费与红利属性。",
+   "url": "https://finance.eastmoney.com/a/202612103952084445.html",
    "has_report": false,
    "report_id": ""
   },
