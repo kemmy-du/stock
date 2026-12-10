@@ -1,10 +1,27 @@
 {
- "generated_at": "2026-12-10 10:39",
+ "generated_at": "2026-12-10 11:09",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 204,
+ "total": 206,
  "items": [
+  {
+   "id": "337b261ee91420f5",
+   "title": "人气龙头，惊现“过山车”行情！昨日尾盘直线跌停，今早又涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 230,
+   "summary": "今日（12月10日）早盘，白酒板块集体拉升，青海春天、酒鬼酒、舍得酒业涨停，会稽山、水井坊、古井贡酒等大涨，白酒龙头贵州茅台、五粮液、山西汾酒、泸州老窖等悉数上涨。",
+   "url": "https://finance.eastmoney.com/a/202612103952142922.html",
+   "has_report": false,
+   "report_id": ""
+  },
   {
    "id": "d50149b36965983e",
    "title": "大消费疯狂吸金！白酒行情再起，酒鬼酒涨停，泸州老窖涨近5%！消费ETF汇添富(159928)指数涨近2%，近3日累计净流入超4.5亿元！",
@@ -19,6 +36,23 @@
    "score": 160,
    "summary": "热门成分股多数飘红：白酒股涨幅居前，泸州老窖涨近5%，洋河股份涨超4%，五粮液、山西汾酒涨近3%，贵州茅台涨0.51%（成分股仅做展示，不作为个股推介）。",
    "url": "https://stock.eastmoney.com/a/202612103952131359.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "71ae5eb5213c9d35",
+   "title": "批价企稳、库存去化！白酒板块强势修复 舍得酒业涨停(名单)",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "其中，贵州茅台体量达19111.75亿元居首，五粮液以3062.59亿元位居次席，山西汾酒以1869.47亿元紧随其后，泸州老窖、古井贡酒、洋河股份、今世缘市值均超430亿元。",
+   "url": "https://finance.eastmoney.com/a/202612103952143327.html",
    "has_report": false,
    "report_id": ""
   },
