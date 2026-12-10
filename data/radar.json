@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 09:39",
+ "generated_at": "2026-12-10 10:09",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 200,
+ "total": 201,
  "items": [
   {
    "id": "9785fb1748e9a842",
@@ -1603,6 +1603,23 @@
    "url": "https://finance.eastmoney.com/a/202612093951530248.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "24759503739937b0",
+   "title": "CPO概念板块活跃",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "CPO概念板块领涨，上涨1.61%，其中快克智能上涨7.18%，C猎奇上涨4.83%，中京电子上涨4.58%，太辰光、沃格光电、致尚科技涨超3%。",
+   "url": "https://stock.eastmoney.com/a/202612103952101627.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "691b9d7e33a83ea5",
