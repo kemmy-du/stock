@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 18:11",
+ "generated_at": "2026-12-10 18:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 221,
+ "total": 222,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1282,6 +1282,23 @@
    "score": 30,
    "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
    "url": "https://stock.eastmoney.com/a/202612103952282247.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b71dfa8b523f8f18",
+   "title": "五粮液会员店App上线，酒企“全面向C”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "从11月11日起，i茅台从“定时抢购”切换为“日常售卖”，16款贵州茅台酒转为全天动态补货。茅台借此把数据、定价权和投放节奏收回自己手里，用分区域、分时段、分规格的精准投放替代过去的压货模式。",
+   "url": "https://finance.eastmoney.com/a/202612103952421894.html",
    "has_report": false,
    "report_id": ""
   },
