@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 15:40",
+ "generated_at": "2026-12-10 16:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 218,
+ "total": 220,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -91,6 +91,23 @@
    "score": 160,
    "summary": "其中，贵州茅台体量达19111.75亿元居首，五粮液以3062.59亿元位居次席，山西汾酒以1869.47亿元紧随其后，泸州老窖、古井贡酒、洋河股份、今世缘市值均超430亿元。",
    "url": "https://finance.eastmoney.com/a/202612103952143327.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "650590a6d2b8fcf1",
+   "title": "白酒股冲高，舍得酒业涨停！食品饮料ETF华夏（515170）成交活跃",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "成分股方面，白酒股集体冲高，舍得酒业涨停，酒鬼酒、水井坊、口子窖、古井贡酒等区域龙头酒涨幅居前，五粮液涨超2%，贵州茅台上涨0.65%。其他成分股方面：会稽山、古越龙山涨超3%，海天味业、东鹏饮料、新乳业、伊利股份小幅飘红。",
+   "url": "https://stock.eastmoney.com/a/202612103952298178.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1248,6 +1265,23 @@
    "score": 30,
    "summary": "肖竹青认为，贵州茅台打造的i茅台数字营销平台可精准触达高净值消费人群，建立稳定、高效的品牌直达C端通道。随着i茅台取得市场成功，已经成为中国酒业数字化转型、直面消费者营销变革的风向标，为行业提供了可参照的样本。",
    "url": "https://finance.eastmoney.com/a/202612103952214941.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d3e0265221669024",
+   "title": "多项稳增长政策落地及政府债发行提速，沪深300ETF嘉实(159919)备受资金关注",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612103952282247.html",
    "has_report": false,
    "report_id": ""
   },
