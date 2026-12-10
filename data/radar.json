@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 20:41",
+ "generated_at": "2026-12-10 21:11",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 222,
+ "total": 224,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1056,6 +1056,24 @@
    "report_id": ""
   },
   {
+   "id": "d6218c48047e89e6",
+   "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "今年三季报显示，前三季度贵州茅台直销渠道收入737.74亿元、同比增长32.79%，占主营业务收入约56.36%，已超过分销渠道。其中i茅台实现酒类不含税收入585.62亿元，同比增长361.41%。",
+   "url": "https://finance.eastmoney.com/a/202612103952563615.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "0fd2b11d8fe9ea37",
    "title": "第四季度食品饮料强势领涨 机构研判筑底信号已现",
    "stock_code": "600519",
@@ -1979,6 +1997,23 @@
    "score": 0,
    "summary": "随后，贵州茅台在评论区留言称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
    "url": "https://finance.eastmoney.com/a/202612103952359781.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "27698bf718ee2b7a",
+   "title": "头部名酒转型启示：集体转向消费驱动 价值迎来新一轮重估",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年上半年，贵州茅台、五粮液、山西汾酒、洋河股份、泸州老窖前五家上市酒企的合计营收，在所有上市白酒企业总营收中的占比从上年同期的79.3%提升至 81.5%，净利润占比更是从近87.95%提升至90.5%。",
+   "url": "https://finance.eastmoney.com/a/202612103952573956.html",
    "has_report": false,
    "report_id": ""
   },
