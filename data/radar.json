@@ -1,10 +1,27 @@
 {
- "generated_at": "2026-12-10 10:09",
+ "generated_at": "2026-12-10 10:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 201,
+ "total": 204,
  "items": [
+  {
+   "id": "d50149b36965983e",
+   "title": "大消费疯狂吸金！白酒行情再起，酒鬼酒涨停，泸州老窖涨近5%！消费ETF汇添富(159928)指数涨近2%，近3日累计净流入超4.5亿元！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "热门成分股多数飘红：白酒股涨幅居前，泸州老窖涨近5%，洋河股份涨超4%，五粮液、山西汾酒涨近3%，贵州茅台涨0.51%（成分股仅做展示，不作为个股推介）。",
+   "url": "https://stock.eastmoney.com/a/202612103952131359.html",
+   "has_report": false,
+   "report_id": ""
+  },
   {
    "id": "9785fb1748e9a842",
    "title": "白酒板块周一强势上涨，多股涨停；郎酒羊年生肖酒系列正式上市丨酒业早参",
@@ -1261,6 +1278,40 @@
    "score": 25,
    "summary": "贵州茅台是A股白酒龙头企业，兼具消费与红利属性。",
    "url": "https://finance.eastmoney.com/a/202612103952084445.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fa96feef8c133923",
+   "title": "“茅五泸”，集体上涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "截至发稿，贵州茅台涨0.39%，五粮液涨2.16%，泸州老窖涨2.79%。 　　市场人士表示，白酒板块大概率在2027年上半年企稳，下半年依托低基数迎来改善，企业之间业绩、估值弹性会出现明显分化。接下来市场如何给经营“确定性”定价，将是白酒板块收益的关键变量。",
+   "url": "https://finance.eastmoney.com/a/202612103952120944.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e64fe57a1e593f30",
+   "title": "泸州老窖控股股东拟增持5000万-1亿元！食品饮料ETF天弘（159736）标的指数盘中涨超1.5%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "食品饮料ETF天弘（159736）紧密跟踪CS食品饮指数，其行业配置主要包括白酒Ⅱ（42.22%）、饮料乳品（20.41%）、调味发酵品Ⅱ（11.85%）等，前五大成分股为伊利股份、贵州茅台、五粮液、山西汾酒、海天味业。",
+   "url": "https://stock.eastmoney.com/a/202612103952120313.html",
    "has_report": false,
    "report_id": ""
   },
