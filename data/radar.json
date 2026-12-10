@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-10 17:11",
+ "generated_at": "2026-12-10 17:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 220,
+ "total": 221,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1945,6 +1945,23 @@
    "score": 0,
    "summary": "贵州茅台、伊利股份也小幅上涨，年初至今分别涨超10%、25%。 　　食品饮料ETF华夏（515170.SH）及其联接C（013126.OF），被动跟踪中证细分食品饮料产业主题指数。",
    "url": "https://stock.eastmoney.com/a/202612103952248281.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1eddcabd69244c7f",
+   "title": "张雪打算挖人来当CEO，称最大瓶颈是自己的管理能力",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-10",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "随后，贵州茅台在评论区留言称：“张总好，您对员工的关心非常温暖，我们尽全力服务好。祝张雪机车越来越好。”",
+   "url": "https://finance.eastmoney.com/a/202612103952359781.html",
    "has_report": false,
    "report_id": ""
   },
