@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 18:16",
+ "generated_at": "2026-12-11 18:46",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 230,
+ "total": 234,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1093,6 +1093,24 @@
    "report_id": ""
   },
   {
+   "id": "626f2c7edb5cf3ca",
+   "title": "贵州茅台“发红包”：2026年中期每股派现25.6元，共计派发320.02亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "12月11日，贵州茅台公告，公司2026年中期利润分配方案已获第五届董事会2026年度第八次会议审议通过。本次利润分配以方案实施前的公司总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元(含税)。",
+   "url": "https://finance.eastmoney.com/a/202612113953598622.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "d6218c48047e89e6",
    "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
    "stock_code": "600519",
@@ -1592,6 +1610,57 @@
    "score": 25,
    "summary": "分配方案实施",
    "url": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "77eb7e7ac668a28e",
+   "title": "晚间公告丨12月11日这些公告有看头",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "【品大事】 　　贵州茅台：2026年中期每股派现25.6元股权登记日为12月17日 　　贵州茅台公告，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。",
+   "url": "https://finance.eastmoney.com/a/202612113953606935.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "80e5759734d3a6be",
+   "title": "10派256元！600519，分红320亿元，下周四登记！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "12月11日，贵州茅台(600519)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元（含税）。股权登记日为2026年12月17日，除权(息)日及现金红利发放日为2026年12月18日。",
+   "url": "https://finance.eastmoney.com/a/202612113953596480.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "db657ef4822f42ce",
+   "title": "10派256元！600519，大手笔分红",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台(600519)12月11日公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元（含税）。股权登记日为2026年12月17日，除权(息)日及现金红利发放日为2026年12月18日。",
+   "url": "https://finance.eastmoney.com/a/202612113953596758.html",
    "has_report": false,
    "report_id": ""
   },
