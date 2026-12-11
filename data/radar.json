@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 14:15",
+ "generated_at": "2026-12-11 14:45",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 217,
+ "total": 218,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1948,6 +1948,23 @@
    "score": 0,
    "summary": "热门成分股多数飘绿：五粮液跌超2%，牧原股份、泸州老窖、山西汾酒跌超1%，贵州茅台微跌；汤臣倍健逆市涨超5%，伊利股份、东鹏饮料微涨（成分股仅做展示，不作为个股推介）。 　　港股今日多数飘绿，消费板块逆市飘红。",
    "url": "https://stock.eastmoney.com/a/202612113953366274.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d5e2089b5a94c084",
+   "title": "食品饮料ETF华夏（515170）权重股贵州茅台创本轮反弹新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "ETF方面，食品饮料ETF华夏（515170）横盘震荡，盘中成交0.94亿元，稳居同类第一，权重股贵州茅台上涨超1%，盘中创本轮反弹新高，东鹏饮料涨超2%。",
+   "url": "https://stock.eastmoney.com/a/202612113953383659.html",
    "has_report": false,
    "report_id": ""
   },
