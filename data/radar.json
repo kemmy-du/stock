@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 09:44",
+ "generated_at": "2026-12-11 10:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 209,
+ "total": 211,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1005,6 +1005,24 @@
    "report_id": ""
   },
   {
+   "id": "7ce35747f1a901e2",
+   "title": "中证800现金流指数调仓在即，贵州茅台意外出局！调入组估值大降25%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台PCF17.49倍、企业价值1.85万亿元，虽盈利质量极佳，但现金流价格偏贵，被调出。 　　换样后指数收益来源发生了什么变化？ 　　不以股息率为目标，现金流再投资优先于分红，收益来源是资本开支回报而非派息。",
+   "url": "https://stock.eastmoney.com/a/202612113953266573.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "d6218c48047e89e6",
    "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
    "stock_code": "600519",
@@ -1215,6 +1233,23 @@
    "score": 30,
    "summary": "贵州茅台PCF17.49倍、企业价值1.85万亿元，虽盈利质量极佳，但现金流价格偏贵，被调出。",
    "url": "https://stock.eastmoney.com/a/202612113953246265.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c20eb8ec3a08e173",
+   "title": "调仓在即！中证红利质量指数“双升双降”，贵州茅台压舱、 格力电器意外出局！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "需注意，指数2.87倍的PB处于偏高水平，反映组合持有较多高ROE、轻资产的消费与医药资产，对盈利下修的敏感度高于以银行、公用事业为主的红利指数，ROE同比变化这一因子在下次检讨中的方向值得持续跟踪；得分倾斜加权放大了单一股票与单一行业的影响，贵州茅台单只占净值约10.02%、前十大合计约",
+   "url": "https://stock.eastmoney.com/a/202612113953264277.html",
    "has_report": false,
    "report_id": ""
   },
