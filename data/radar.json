@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 17:16",
+ "generated_at": "2026-12-11 17:46",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 227,
+ "total": 229,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -334,6 +334,23 @@
    "score": 130,
    "summary": "主力资金净流入前三的个股是五粮液、深圳华强和贵州茅台，净流入额分别为7.05亿元、6.47亿元和4.91亿元。 　　○深圳华强（000062）12月7日涨停，成交额43.55亿元。盘后龙虎榜数据显示，深股通专用买入1.34亿元，卖出1.36亿元。",
    "url": "https://finance.eastmoney.com/a/202612073949296348.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1c089a03ac3294d9",
+   "title": "【焦点复盘】科创50弱势震荡跌2.82%，芯片产业链全天低迷，人形机器人概念午后再度活跃",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "不过几个大消费分支投机小票涨停股不断涌现的同时，此前作为大消费板块容量核心的白酒板块分化加剧，仅有贵州茅台刷新阶段高点，古井贡酒、金徽酒、舍得酒业等二三线品种纷纷展开大幅调整。",
+   "url": "https://finance.eastmoney.com/a/202612113953557179.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1041,6 +1058,24 @@
    "report_id": ""
   },
   {
+   "id": "feb4765a6413f151",
+   "title": "贵州茅台：每股派25.60元，股权登记日为12月17日",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "21财经12月11日电，贵州茅台发布2026年中期权益分派实施公告，本次权益分派每股派发现金红利25.60元（含税），共计派发现金红利320.02亿元（含税）。股权登记日为2026年12月17日。",
+   "url": "https://finance.eastmoney.com/a/202612113953533176.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "d6218c48047e89e6",
    "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
    "stock_code": "600519",
@@ -1540,23 +1575,6 @@
    "score": 25,
    "summary": "分配方案实施",
    "url": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "f1e52bc8dddf6b5a",
-   "title": "贵州茅台：2026年中期每股派现25.6元 股权登记日为12月17日",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-11",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "贵州茅台(600519.SH)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。股权登记日为2026年12月17日，除权(息)日及现金红利发放日为2026年12月18日。",
-   "url": "https://finance.eastmoney.com/a/202612113953529991.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2120,6 +2138,23 @@
    "url": "https://finance.eastmoney.com/a/202612113953514850.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "53dbda3b5bd77a6b",
+   "title": "茅台股价创年内新高！总市值逼近2万亿元，年内11股市值增超千亿",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "目前，贵州茅台总市值在全市场个股中位列第七，并在整个白酒板块（申万二级）中占比68.1%。 　　资金方面，截至12月10日数据，贵州茅台当前融资余额规模近146.23亿元，近1个月均围绕145亿元关口上下震荡。以年内行情统计，贵州茅台目前融资余额处于今年较低水平。",
+   "url": "https://finance.eastmoney.com/a/202612113953548627.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "d1baea0ea63234b7",
