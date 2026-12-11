@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 14:45",
+ "generated_at": "2026-12-11 15:15",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 218,
+ "total": 219,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1302,6 +1302,23 @@
    "score": 30,
    "summary": "今日（12月11日）午后，贵州茅台开盘后直线拉升，截至发稿，涨幅超1.3%，最新价报1545元/股，突破年内2月6日高点，股价创出年内新高，最新总市值突破1.93万亿元。从6月29日触底反弹以来，贵州茅台累计上涨超30%。",
    "url": "https://finance.eastmoney.com/a/202612113953367730.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f1def2ae5d85f20f",
+   "title": "盘中一度涨至1550元/股！“股王”贵州茅台股价创年内新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "今日（12月11日）午后，贵州茅台开盘后直线拉升，最高报1550元/股，截至发稿，涨幅约1.3%，最新报价1545元/股，股价创出年内新高，最新总市值突破1.93万亿元。从6月29日触底反弹以来，贵州茅台股价累计上涨超30%。 　　对于贵州茅台的整体经营状况，外界持续看好。",
+   "url": "https://finance.eastmoney.com/a/202612113953399410.html",
    "has_report": false,
    "report_id": ""
   },
