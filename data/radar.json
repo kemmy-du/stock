@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 20:17",
+ "generated_at": "2026-12-11 20:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 239,
+ "total": 240,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -21,6 +21,25 @@
    "score": 275,
    "summary": "再比如贵州茅台，2025年利润同比下滑4.53%，预计2026年同比上涨1.6%。",
    "url": "https://finance.eastmoney.com/a/202612103952163939.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "65b67fd12327e392",
+   "title": "突发！75亿算力芯片概念股实控人等涉嫌信披违法违规遭证监会立案|盘后公告集锦",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "negative",
+   "tags": [
+    "突发",
+    "公告",
+    "利空"
+   ],
+   "score": 230,
+   "summary": "【贵州茅台：2026年中期每股派现25.6元股权登记日为12月17日】 　　贵州茅台(600519.SH)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。",
+   "url": "https://finance.eastmoney.com/a/202612113953713941.html",
    "has_report": false,
    "report_id": ""
   },
