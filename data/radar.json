@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 09:14",
+ "generated_at": "2026-12-11 09:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 203,
+ "total": 209,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -987,6 +987,24 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "dcf9b18326e884c0",
+   "title": "主动ETF最新持仓：新易盛获增持，中际旭创重回十大重仓股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为5.13亿元、3.46亿元、2.76亿元。 　　中邮证券研报指出，贵州茅台2026年前三季度营业收入同比增长1.96%，净利润同比小幅下降0.25%，毛利率、归母净利率有所回落。",
+   "url": "https://finance.eastmoney.com/a/202612113953252552.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "d6218c48047e89e6",
    "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
    "stock_code": "600519",
@@ -1163,6 +1181,40 @@
    "score": 55,
    "summary": "除了相关动销动作外，资本市场对于贵州茅台的前景也表示看好，据南都湾财社记者此前报道，摩根大通发布研究报告，将贵州茅台评级由“中性”上调至“超配”，目标价1800元/股，对应当前股价约有23%的上行空间；同时，贵州茅台2026年度的中期分红即将落地，此次320亿元的中期分红创了贵州茅台中期分红金额新高",
    "url": "https://finance.eastmoney.com/a/202612043947983858.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b6a1efdbb42ef3d",
+   "title": "中证红利质量调仓在即！ROE中位数升至15.31%、毛利率升5.4个百分点",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "但需注意，指数2.87倍的PB处于偏高水平，反映组合持有较多高ROE、轻资产的消费与医药资产，对盈利下修的敏感度高于以银行、公用事业为主的红利指数，ROE同比变化这一因子在下次检讨中的方向值得持续跟踪；得分倾斜加权放大了单一股票与单一行业的影响，贵州茅台单只占净值约10.02%、前十大合计约",
+   "url": "https://stock.eastmoney.com/a/202612113953237550.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1a861f04b1cf4d77",
+   "title": "【调仓】调入组估值大降25%！800现金流ETF招商(159119)为何调出贵州茅台？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "贵州茅台PCF17.49倍、企业价值1.85万亿元，虽盈利质量极佳，但现金流价格偏贵，被调出。",
+   "url": "https://stock.eastmoney.com/a/202612113953246265.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1707,6 +1759,57 @@
    "score": 25,
    "summary": "部分基金在三季度加大了对白酒的配置，如富国消费精选30前十大重仓新增山西汾酒、今世缘，同时小幅减持贵州茅台；交银欣启前十大重仓新进迎驾贡酒、今世缘；兴全欣越将山西汾酒纳入前十大重仓，并且同步加仓贵州茅台，不同基金经理对白酒标的取舍各有差异。",
    "url": "https://finance.eastmoney.com/a/202612043947824217.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "423ff4b6cc55ec8b",
+   "title": "沪深300指数上涨0.53%，沪深300ETF平安(510390)近5个交易日净流入1.21亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612113953239213.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "47e45c645b3702d1",
+   "title": "上证180指数上涨0.22%，上证180ETF平安(530280)成分股合盛硅业上涨6.69%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
+   "url": "https://stock.eastmoney.com/a/202612113953231642.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ccaaefcbe6891c44",
+   "title": "重磅会议再提“稳市机制”，关注上证指数ETF国泰（510760）：紧跟大盘，超额显著",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其前十大成分股包括工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业，汇聚了众多关系国计民生的大盘蓝筹龙头企业。",
+   "url": "https://stock.eastmoney.com/a/202612113953239426.html",
    "has_report": false,
    "report_id": ""
   },
