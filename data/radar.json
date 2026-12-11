@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 10:14",
+ "generated_at": "2026-12-11 10:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 211,
+ "total": 212,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1250,6 +1250,23 @@
    "score": 30,
    "summary": "需注意，指数2.87倍的PB处于偏高水平，反映组合持有较多高ROE、轻资产的消费与医药资产，对盈利下修的敏感度高于以银行、公用事业为主的红利指数，ROE同比变化这一因子在下次检讨中的方向值得持续跟踪；得分倾斜加权放大了单一股票与单一行业的影响，贵州茅台单只占净值约10.02%、前十大合计约",
    "url": "https://stock.eastmoney.com/a/202612113953264277.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6304f979eba3d0d6",
+   "title": "小摩发布中国A股股票策略2027年展望，沪深300ETF嘉实(159919)低位布局A股核心资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612113953290777.html",
    "has_report": false,
    "report_id": ""
   },
