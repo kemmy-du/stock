@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 16:16",
+ "generated_at": "2026-12-11 16:46",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 220,
+ "total": 222,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1510,6 +1510,23 @@
    "report_id": ""
   },
   {
+   "id": "ef035443ac2f01a0",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于2025年员工持股计划首次授予部分第一个锁定期解锁股份完成非交易过户的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-12",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "员工持股计划",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612111832624129.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "cdb25fb260b15316",
    "title": "主动ETF最新持仓：美的集团获大幅增持，沪电股份居加仓首位",
    "stock_code": "600519",
@@ -1999,6 +2016,23 @@
    "score": 0,
    "summary": "他曾任茅台集团财务处资金与投资管理科科长、副处长，财务部副主任，贵州茅台酒厂集团技术开发有限公司财务总监，贵阳贵银金融租赁有限责任公司党委委员、财务总监，茅台建信（贵州）投资基金管理有限公司副总经理等职务。",
    "url": "https://insurance.eastmoney.com/a/202612113953450796.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "871a5d608bbbd20c",
+   "title": "A股“股王”年内新高！高股息蓝筹股本周集体走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "高股息蓝筹股本周集体走强，A股股王贵州茅台自9月见底后持续走高，月线连收3阳，本周五更是创出年内新高（复权，下同），其间累计大涨逾24%。 　　成都银行、隆鑫通用、永新股份、羚锐制药等高股息股本周股价均创出历史新高，江河集团、雅戈尔、唐山港、海信视像等则创10多年新高。",
+   "url": "https://finance.eastmoney.com/a/202612113953508416.html",
    "has_report": false,
    "report_id": ""
   },
