@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 11:14",
+ "generated_at": "2026-12-11 11:45",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 212,
+ "total": 213,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1019,6 +1019,24 @@
    "score": 55,
    "summary": "贵州茅台PCF17.49倍、企业价值1.85万亿元，虽盈利质量极佳，但现金流价格偏贵，被调出。 　　换样后指数收益来源发生了什么变化？ 　　不以股息率为目标，现金流再投资优先于分红，收益来源是资本开支回报而非派息。",
    "url": "https://stock.eastmoney.com/a/202612113953266573.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3d6ef4ae6c01306d",
+   "title": "五粮液自营APP对标“i茅台”，820元的普五被抢光",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "今年三季报显示，前三季度贵州茅台直销渠道收入737.74亿元、同比增长32.79%，占主营业务收入约56.36%，已超过分销渠道。其中i茅台实现酒类不含税收入585.62亿元，同比增长361.41%。",
+   "url": "https://finance.eastmoney.com/a/202612113953319488.html",
    "has_report": false,
    "report_id": ""
   },
