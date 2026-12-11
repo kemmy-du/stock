@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 13:15",
+ "generated_at": "2026-12-11 13:45",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 213,
+ "total": 217,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1289,6 +1289,23 @@
    "report_id": ""
   },
   {
+   "id": "e9622f385eb638b8",
+   "title": "A股“一哥”，股价创年内新高！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "今日（12月11日）午后，贵州茅台开盘后直线拉升，截至发稿，涨幅超1.3%，最新价报1545元/股，突破年内2月6日高点，股价创出年内新高，最新总市值突破1.93万亿元。从6月29日触底反弹以来，贵州茅台累计上涨超30%。",
+   "url": "https://finance.eastmoney.com/a/202612113953367730.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "c4fd5f01020b7b38",
    "title": "沃格光电发布基于TGV的136寸4K Micro LED显示屏",
    "stock_code": "603773",
@@ -1880,6 +1897,57 @@
    "score": 0,
    "summary": "其前十大成分股包括工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业，汇聚了众多关系国计民生的大盘蓝筹龙头企业。",
    "url": "https://stock.eastmoney.com/a/202612113953239426.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "353bc68cb1c30d8e",
+   "title": "多地推出以“票根经济”为载体的系列促消费举措，消费ETF嘉实(512600)布局消费复苏行情",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证主要消费指数(000932)前十大权重股分别为伊利股份、贵州茅台、牧原股份、五粮液、温氏股份、山西汾酒、海天味业、泸州老窖、海大集团、东鹏饮料，前十大权重股合计占比70.53%。",
+   "url": "https://stock.eastmoney.com/a/202612113953361880.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "267e6261e4d98a25",
+   "title": "市场波动加大背景下红利稳定属性有望回归，红利质量ETF嘉实(562200)有望受益",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证全指红利质量指数(932315)前十大权重股分别为贵州茅台、电投能源、格力电器、亿联网络、东阿阿胶、三七互娱、中国铝业、海康威视、招商轮船、巨人网络，前十大权重股合计占比58.3%。",
+   "url": "https://stock.eastmoney.com/a/202612113953363850.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "847f8c6175a04a0b",
+   "title": "重要经济工作会议召开，释放哪些信号？大消费连续吸金，消费ETF汇添富(159928)此前4日净流入近8亿元！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门成分股多数飘绿：五粮液跌超2%，牧原股份、泸州老窖、山西汾酒跌超1%，贵州茅台微跌；汤臣倍健逆市涨超5%，伊利股份、东鹏饮料微涨（成分股仅做展示，不作为个股推介）。 　　港股今日多数飘绿，消费板块逆市飘红。",
+   "url": "https://stock.eastmoney.com/a/202612113953366274.html",
    "has_report": false,
    "report_id": ""
   },
