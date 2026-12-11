@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 23:17",
+ "generated_at": "2026-12-11 23:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 242,
+ "total": 243,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -676,6 +676,24 @@
    "score": 100,
    "summary": "板块方面 　　白酒股逆势走强，金徽酒涨停，迎驾贡酒、古井贡酒、山西汾酒、顺鑫农业等个股涨幅居前，贵州茅台同样涨近2%股价重返1500元。",
    "url": "https://finance.eastmoney.com/a/202612043947746917.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7620db65c81deff7",
+   "title": "晶华微可能被实施重大违法强制退市；贵州茅台中期分红320.02亿元丨公告精选",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "贵州茅台：2026年中期每股派现25.6元股权登记日为12月17日 　　贵州茅台(600519.SH)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。",
+   "url": "https://finance.eastmoney.com/a/202612113953910754.html",
    "has_report": false,
    "report_id": ""
   },
