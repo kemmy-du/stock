@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 19:46",
+ "generated_at": "2026-12-11 20:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 236,
+ "total": 239,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1111,6 +1111,24 @@
    "report_id": ""
   },
   {
+   "id": "f20c7b04f8c26248",
+   "title": "贵州茅台“大红包”，下周“到账”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "拉长时间维度看，贵州茅台自2001年上市以来，累计现金分红已达到4011.45亿元（未包含本次中期分红数据）。根据中国上市公司协会2026年9月份发布的上市公司现金分红榜单，贵州茅台位居现金分红总额榜单第七、股利支付率第八。",
+   "url": "https://finance.eastmoney.com/a/202612113953695945.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "d6218c48047e89e6",
    "title": "五粮液抄i茅台作业？自营App悄然上线，820元的普五已被抢光、买满2万元还送演唱会门票",
    "stock_code": "600519",
@@ -1699,6 +1717,23 @@
    "report_id": ""
   },
   {
+   "id": "9032c4cfdbf32e78",
+   "title": "每股25.60元，总额320.02亿元！贵州茅台中期分红创三年新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "12月11日盘后，贵州茅台（SH600519，股价1542.00元）披露《2026年中期权益分派实施公告》。",
+   "url": "https://finance.eastmoney.com/a/202612113953707615.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "cdb25fb260b15316",
    "title": "主动ETF最新持仓：美的集团获大幅增持，沪电股份居加仓首位",
    "stock_code": "600519",
@@ -2273,6 +2308,23 @@
    "score": 0,
    "summary": "目前，贵州茅台总市值在全市场个股中位列第七，并在整个白酒板块（申万二级）中占比68.1%。 　　资金方面，截至12月10日数据，贵州茅台当前融资余额规模近146.23亿元，近1个月均围绕145亿元关口上下震荡。以年内行情统计，贵州茅台目前融资余额处于今年较低水平。",
    "url": "https://finance.eastmoney.com/a/202612113953548627.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2f4b3b0285816575",
+   "title": "黄付生：从地产到科技 中国经济驱动引擎基本完成历史性切换",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年年中，光模块龙头中际旭创总市值一度超越贵州茅台，此后有所调整，贵州茅台则逐步企稳走高。黄付生分析，两者产业链归属不同，正是估值分化的重要原因；贵州茅台依托国内产业链，自主可控程度更高。",
+   "url": "https://finance.eastmoney.com/a/202612113953696159.html",
    "has_report": false,
    "report_id": ""
   },
