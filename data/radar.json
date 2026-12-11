@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12 01:48",
+ "generated_at": "2026-12-12 02:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 178,
+ "total": 179,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1574,6 +1574,23 @@
    "score": 25,
    "summary": "以贵州茅台为例，2015年三季度中央汇金现身前十大股东，持仓约1079万股，直至2026半年报退出前十大股东名单。贵州茅台在2015年7月的股价约270元/股，而过去十年每股分红也高达270元。",
    "url": "https://forex.eastmoney.com/a/202612063948479830.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c34a406427b850b6",
+   "title": "元旦临近大消费板块炙热 高股息股走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-12",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "高股息蓝筹股本周集体走强，龙头贵州茅台自9月见底后持续走高，月线连收3阳，本周五更是创出年内新高（复权，下同），其间累计大涨逾24%。 　　成都银行、隆鑫通用、永新股份、羚锐制药等高股息股本周股价均创出历史新高，江河集团、雅戈尔、唐山港、海信视像等则创十多年新高。",
+   "url": "https://finance.eastmoney.com/a/202612123953936454.html",
    "has_report": false,
    "report_id": ""
   },
