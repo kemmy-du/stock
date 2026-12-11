@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-11 16:46",
+ "generated_at": "2026-12-11 17:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 222,
+ "total": 227,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1527,6 +1527,40 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "479f7049ded3d6b9",
+   "title": "贵州茅台:贵州茅台2026年中期权益分派实施公告",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-12",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "分配方案实施",
+   "url": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f1e52bc8dddf6b5a",
+   "title": "贵州茅台：2026年中期每股派现25.6元 股权登记日为12月17日",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台(600519.SH)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。股权登记日为2026年12月17日，除权(息)日及现金红利发放日为2026年12月18日。",
+   "url": "https://finance.eastmoney.com/a/202612113953529991.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "cdb25fb260b15316",
    "title": "主动ETF最新持仓：美的集团获大幅增持，沪电股份居加仓首位",
    "stock_code": "600519",
@@ -2035,6 +2069,57 @@
    "url": "https://finance.eastmoney.com/a/202612113953508416.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "fb12f37b103247e5",
+   "title": "A股这一板块，逾130亿元资金流入！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "高股息蓝筹股本周集体走强，龙头贵州茅台自9月见底后持续走高，月线连收3阳，本周五更是创出年内新高（复权，下同），其间累计大涨逾24%。 　　成都银行、隆鑫通用、永新股份、羚锐制药等高股息股本周股价均创出历史新高，江河集团、雅戈尔、唐山港、海信视像等则创10多年新高。",
+   "url": "https://finance.eastmoney.com/a/202612113953525924.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c1974bfbf1418306",
+   "title": "火了！旅游股成为近期最强板块",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "高股息蓝筹股本周集体走强，A股股王贵州茅台自9月见底后持续走高，月线连收3阳，本周五更是创出年内新高（复权，下同），其间累计大涨逾24%。 　　成都银行、隆鑫通用、永新股份、羚锐制药等高股息股本周股价均创出历史新高，江河集团、雅戈尔、唐山港、海信视像等则创10多年新高。",
+   "url": "https://finance.eastmoney.com/a/202612113953510913.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "115d1acda4897908",
+   "title": "沃格光电：员工持股计划64.15万股完成解锁过户",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-11",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年前三季度，沃格光电实现收入18.66亿元，归母净利润-1.87亿元。",
+   "url": "https://finance.eastmoney.com/a/202612113953514850.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "d1baea0ea63234b7",
