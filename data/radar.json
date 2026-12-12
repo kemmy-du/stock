@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12 15:51",
+ "generated_at": "2026-12-12 16:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 180,
+ "total": 181,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1608,6 +1608,23 @@
    "score": 0,
    "summary": "2.32%，法国CAC40指数跌1.4%，英国富时100指数跌1.69%； 　　【公司新闻】 　　①马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍； 　　②OpenAI据悉寻求最早于2027年初IPO； 　　③晶华微：公司股票可能被实施重大违法强制退市； 　　④贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612123954146661.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7e6ef5fe6a070205",
+   "title": "贺宛男：央视50指数 弱市里的“稳市”样本",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-12",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "如家电板块中的美的集团，食品板块中的伊利股份，交运板块中的上港集团，白酒板块中的贵州茅台等。",
+   "url": "https://stock.eastmoney.com/a/202612123954214712.html",
    "has_report": false,
    "report_id": ""
   },
