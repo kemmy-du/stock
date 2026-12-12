@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12 18:21",
+ "generated_at": "2026-12-12 18:52",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 181,
+ "total": 182,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1625,6 +1625,23 @@
    "score": 0,
    "summary": "如家电板块中的美的集团，食品板块中的伊利股份，交运板块中的上港集团，白酒板块中的贵州茅台等。",
    "url": "https://stock.eastmoney.com/a/202612123954214712.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ce07bca281689d31",
+   "title": "年内68只沪深新股首日零破发：59只上市当天股价翻倍，联讯仪器7个月涨超1000%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-12",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "上市第5个交易日，股价破千元，6月25日盘中市值逼近2900亿元，一度取代贵州茅台成为A股“第一高价股”。 　　此后数月，联讯仪器股价经历了剧烈波动。很长一段时间内，股价在1000元至1700元区间反复震荡。进入9月后，股价持续回落，至12月中旬较前期高点腰斩。",
+   "url": "https://finance.eastmoney.com/a/202612123954228480.html",
    "has_report": false,
    "report_id": ""
   },
