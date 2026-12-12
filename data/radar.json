@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-12 23:53",
+ "generated_at": "2026-12-13 00:23",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 183,
+ "total": 180,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -374,23 +374,6 @@
    "report_id": ""
   },
   {
-   "id": "f3e2654aef05b93b",
-   "title": "A股成交额重回2万亿元 资金流入防御性板块",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-05",
-   "sentiment": "neutral",
-   "tags": [
-    "突发"
-   ],
-   "score": 100,
-   "summary": "截至收盘，贵州茅台股价收复1500元关口；金徽酒涨停，皇台酒业、山西汾酒等涨幅居前。 　　万联证券研报分析称，2026年前三季度食品饮料行业基本面呈现“边际改善+结构分化”格局。",
-   "url": "https://finance.eastmoney.com/a/202612053948152372.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
    "id": "7620db65c81deff7",
    "title": "晶华微可能被实施重大违法强制退市；贵州茅台中期分红320.02亿元丨公告精选",
    "stock_code": "600519",
@@ -679,40 +662,6 @@
    "score": 60,
    "summary": "其中龙头贵州茅台涨1.89%，收报1513元/股，时隔10个月，该个股重回1500元/股大关。",
    "url": "https://finance.eastmoney.com/a/202612063948587555.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "d92fe201fd59be2e",
-   "title": "贺宛男：长鑫与茅台企稳两条风格线上不一样的风景",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-05",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "二是贵州茅台。股价自今年2月跌破1500元后，本周五重上1500元；同时带动酿酒板块指数周涨幅为3.71%。须知，今年2月贵州茅台股价跌破1500元之际，正是科技股大行情启动之时。",
-   "url": "https://finance.eastmoney.com/a/202612053948391147.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "1c30bb2883499fe8",
-   "title": "i茅台，如何作答茅台“全面向C”？",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-05",
-   "sentiment": "negative",
-   "tags": [
-    "利空"
-   ],
-   "score": 60,
-   "summary": "飞天53%vol 500ml贵州茅台酒（2026）等产品于1月1日陆续上架i茅台，1月3日晚间，平台宣布自1月4日至春节前，将飞天茅台每人每日限购数量由12瓶下调至6瓶。同月，平台风控系统全月累计拦截各类异常行为5.4亿次。",
-   "url": "https://finance.eastmoney.com/a/202612053948421161.html",
    "has_report": false,
    "report_id": ""
   },
