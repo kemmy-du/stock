@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-13 13:56",
+ "generated_at": "2026-12-13 14:26",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 181,
+ "total": 182,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1134,6 +1134,23 @@
    "score": 30,
    "summary": "2021年4月，工信部工业文化发展中心和中国文物交流中心组织贵州茅台等7家酒企，启动白酒世界文化遗产申报，从国家工业遗产层面推动联合申遗。 　　2024年12月，国家文物局发布《中国世界文化遗产预备名单》，由16处酒类文化遗产组成的“中国白酒老作坊”入选。",
    "url": "https://finance.eastmoney.com/a/202612073948844527.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "23771b6a6dcbdc94",
+   "title": "近400亿元现金分红下周密集落地 3家公司股息率超5%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-13",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "其中，贵州茅台、伊利股份两大消费龙头将派发中期现金红利，合计金额约346亿元，占据下周“红包雨”的绝对大头。 　　贵州茅台拔头筹，320亿元下周到账 　　作为A股市场的“股王”，贵州茅台将于下周实施2026年中期权益分派。",
+   "url": "https://finance.eastmoney.com/a/202612133954305646.html",
    "has_report": false,
    "report_id": ""
   },
