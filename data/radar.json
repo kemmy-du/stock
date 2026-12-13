@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 03:29",
+ "generated_at": "2026-12-14 03:59",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 179,
+ "total": 181,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -440,6 +440,23 @@
    "score": 70,
    "summary": "胡定忠从事相关经济工作、财务工作及金融管理工作20余年，曾历任中国贵州茅台酒厂（集团）有限责任公司财务处副处长，贵阳贵银金融租赁有限责任公司副董事长、财务总监，茅台建信（贵州）投资基金管理有限公司副总经理，中国贵州茅台酒厂（集团）有限责任公司财务管理部副主任、投资金融事业部主任，茅台",
    "url": "https://insurance.eastmoney.com/a/202612093951436616.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "15682d0e02d5e133",
+   "title": "风水轮流转 多只消费基金下半年涨超20%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "此前，白酒指数已连续下跌5年，而下半年以来反弹，涨幅达24.41%，白酒龙头贵州茅台股价近日再度站上1500元大关。多只白酒相关基金走势与之相近，以招商中证白酒A为例，下半年涨幅为23.48%。",
+   "url": "https://finance.eastmoney.com/a/202612143954410382.html",
    "has_report": false,
    "report_id": ""
   },
@@ -897,6 +914,23 @@
    "score": 55,
    "summary": "比如贵州茅台已回购注销近219万股；伊利股份拟回购10亿元至20亿元，用于减少注册资本。 　　机构称底部基本确立 　　从行业基本面来看，部分公司业绩企稳迹象初现。比如贵州茅台2026年第三季度营收、归母净利、扣非归母净利环比同比均实现增长。",
    "url": "https://finance.eastmoney.com/a/202612083950158267.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6234a42f6ce7ad03",
+   "title": "资本市场何以事关经济发展大局？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "贵州茅台持续推进营销渠道变革，牵动全国高端白酒市场格局；以旧换新政策加力扩围，带动2025年新能源汽车、消费电子行业营收和净利润均实现两位数增长。上市公司一边丰富消费供给，一边反哺居民收入。",
+   "url": "https://finance.eastmoney.com/a/202612143954411116.html",
    "has_report": false,
    "report_id": ""
   },
