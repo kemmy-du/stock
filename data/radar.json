@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 16:01",
+ "generated_at": "2026-12-14 16:31",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 210,
+ "total": 212,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -2074,6 +2074,40 @@
    "score": 0,
    "summary": "今日科创板第一高价股寒武纪高开低走跌近3%，收盘价时隔12个交易日重回1000元下方，当前A股千元股再度仅剩贵州茅台一只。",
    "url": "https://finance.eastmoney.com/a/202612143954677525.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1da01bdfcb717c65",
+   "title": "现金流ETF800鹏华(516460)、自由现金流ETF鹏华(512130)标的指数均涨超1%，资金高低切延续，现金流资产迎政策催化",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "https://stock.eastmoney.com/a/202612143954702812.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "83a77840a5065155",
+   "title": "白酒板块回暖，行业仍处磨底期",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从个股来看，舍得酒业月内涨约20%，泸州老窖涨16.53%，洋河股份涨15.65%，山西汾酒涨14.63%，酒鬼酒涨11.47%，古井贡酒涨9.64%，五粮液涨9.02%，口子窖涨7.68%；贵州茅台也涨了5.07%，12月11日盘中触及1550元，为年内新高。",
+   "url": "https://finance.eastmoney.com/a/202612143954691540.html",
    "has_report": false,
    "report_id": ""
   },
