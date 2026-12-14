@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 10:30",
+ "generated_at": "2026-12-14 11:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 197,
+ "total": 198,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1053,6 +1053,23 @@
    "score": 30,
    "summary": "该机构称，鉴于显示面板相关产业经验迁移，我国TGV玻璃加工或以京东方A、TCL科技为核心链主，其他如蓝思科技、沃格光电、凯盛科技、长信科技等，非上市企业如巽霖科技、玻芯成、佛智芯等或在各细分领域应用亦值得关注。",
    "url": "https://finance.eastmoney.com/a/202612143954458411.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "4831a46c6baac252",
+   "title": "今日642只个股突破五日均线",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "10.77 11.54 7.17 601633 长城汽车 9.98 0.86 11.94 12.78 7.05 301172 君逸数码 11.98 11.37 14.83 15.80 6.54 002920 德赛西威 10.00 1.69 75.31 79.96 6.17 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612143954537677.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
