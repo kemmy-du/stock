@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 13:31",
+ "generated_at": "2026-12-14 14:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 199,
+ "total": 202,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -737,6 +737,24 @@
    "report_id": ""
   },
   {
+   "id": "74f0e455bf076cbe",
+   "title": "每股现金红利25.60元！红利质量（931468.CSI）新晋成分股贵州茅台（600519.SH）发布2026年中期权益分派实施公告！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "26年12月12日，贵州茅台（600519.SH）发布《贵州茅台酒股份有限公司2026年中期权益分派实施公告》：每股现金红利25.60元（含税），股权登记日：2026-12-17，除息除权日：2026-12-18。",
+   "url": "https://stock.eastmoney.com/a/202612143954598679.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "4be3f4c05ef250e3",
    "title": "周末要闻汇总：A股重要调整明起实施；华为昇腾2026年发货量突破百万",
    "stock_code": "600519",
@@ -1072,6 +1090,23 @@
    "url": "https://finance.eastmoney.com/a/202612143954537677.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "ba98d0c1d467595b",
+   "title": "五部门发布《乳制品产业提质升级指导意见》，消费ETF华夏（510630）午盘涨幅收窄",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612143954602055.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "6b6a1efdbb42ef3d",
@@ -1886,6 +1921,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
    "url": "https://stock.eastmoney.com/a/202612143954511538.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a6d7478ca0d53119",
+   "title": "现金流ETF800鹏华(516460)、自由现金流ETF鹏华(512130)标的指数均涨超1%，汽车、化工、物流等多板块上涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "https://stock.eastmoney.com/a/202612143954607695.html",
    "has_report": false,
    "report_id": ""
   },
