@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 19:32",
+ "generated_at": "2026-12-14 20:02",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 220,
+ "total": 222,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -2244,6 +2244,40 @@
    "score": 0,
    "summary": "公开资料显示，胡定忠历任中国贵州茅台酒厂（集团）有限责任公司财务处副处长，贵阳贵银金融租赁有限责任公司副董事长、财务总监，茅台建信（贵州）投资基金管理有限公司副总经理，中国贵州茅台酒厂（集团）有限责任公司财务管理部副主任、投资金融事业部主任，茅台（上海）融资租赁有限公司董事等职务。",
    "url": "https://insurance.eastmoney.com/a/202612143954847651.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "95e37e8f01d6fcd8",
+   "title": "上市三周 四大变化看主动ETF 有的十大重仓调了六只",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据最新披露的PCF申赎清单估算，前十大重仓股中，中际旭创、长江电力新进，江苏银行、中国石油退出；贵州茅台、美的集团、招商银行等仍稳居前三，但内部也有分化的调仓动作。 　　其次是规模端的同步退潮。",
+   "url": "https://finance.eastmoney.com/a/202612143954878935.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c8547ba31a6e9a25",
+   "title": "大消费能接稳轮动大旗？ETF资金回流转正，机构有哪些共识与分歧？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中，贵州茅台7月以来自底部反弹，年内涨超14%，重返1500元/股上方；部分高位科技股则回撤明显。",
+   "url": "https://finance.eastmoney.com/a/202612143954871597.html",
    "has_report": false,
    "report_id": ""
   },
