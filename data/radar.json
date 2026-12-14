@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 15:01",
+ "generated_at": "2026-12-14 15:31",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 205,
+ "total": 208,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1989,6 +1989,57 @@
    "score": 0,
    "summary": "指数第一大权重为贵州茅台11.91%，其后电投能源7.08%、亿联网络5.61%、东阿阿胶5.36%、海康威视5.09%，前十大合计约52.3%，资源类合计仅约12%。",
    "url": "https://stock.eastmoney.com/a/202612143954636291.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "89522e33b5124b04",
+   "title": "【主力】加速了！红利质量ETF招商(159209)盘中净流入超2400万，中证红利质量一度涨1.24%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "指数第一大权重为贵州茅台11.91%，其后电投能源7.08%、亿联网络5.61%、东阿阿胶5.36%、海康威视5.09%，前十大合计约52.3%，资源类合计仅约12%。但需注意，得分倾斜加权放大了单一股票与单一行业的影响，可结合自身风险承受能力审慎关注。",
+   "url": "https://stock.eastmoney.com/a/202612143954648545.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "62adddb15f5e8a97",
+   "title": "A股千元股仅剩1只",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至发稿，A股“千元股”仅剩贵州茅台。",
+   "url": "https://finance.eastmoney.com/a/202612143954646666.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1c1ccb55925c7c8e",
+   "title": "时隔12个交易日 A股千元股再度仅剩贵州茅台",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "今日科创板第一高价股寒武纪高开低走跌近3%，收盘价时隔12个交易日重回1000元下方，当前A股千元股再度仅剩贵州茅台一只。",
+   "url": "https://finance.eastmoney.com/a/202612143954647241.html",
    "has_report": false,
    "report_id": ""
   },
