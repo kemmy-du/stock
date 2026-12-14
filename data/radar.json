@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 14:31",
+ "generated_at": "2026-12-14 15:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 204,
+ "total": 205,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1974,6 +1974,23 @@
    "url": "https://stock.eastmoney.com/a/202612143954623158.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "4171c97d23a90154",
+   "title": "全面反攻！红利质量ETF招商(159209)连续2日净流入超2200万，电投能源、羚锐制药领涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "指数第一大权重为贵州茅台11.91%，其后电投能源7.08%、亿联网络5.61%、东阿阿胶5.36%、海康威视5.09%，前十大合计约52.3%，资源类合计仅约12%。",
+   "url": "https://stock.eastmoney.com/a/202612143954636291.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "7a3e04952f472744",
