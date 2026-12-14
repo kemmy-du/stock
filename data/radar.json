@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 08:00",
+ "generated_at": "2026-12-14 08:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 181,
+ "total": 182,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -931,6 +931,23 @@
    "score": 30,
    "summary": "贵州茅台持续推进营销渠道变革，牵动全国高端白酒市场格局；以旧换新政策加力扩围，带动2025年新能源汽车、消费电子行业营收和净利润均实现两位数增长。上市公司一边丰富消费供给，一边反哺居民收入。",
    "url": "https://finance.eastmoney.com/a/202612143954411116.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d08e4fc0e7e6861b",
+   "title": "盘前必读丨A股多只重要指数样本调整；证监会严查晶华微财务造假",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "成为上期所瓦楞原纸期货首批交割厂库 　　章源钨业：拟投建淘锡坑钨矿改扩建工程项目 　　白银有色：拟在铜业公司建设20万吨/年智能化铜电解项目 　　安洁科技：拟收购至鑫达泰100%股权 　　开滦股份：4万吨/年尼龙66工程项目投产 　　华正新材：定增申请获得证监会同意注册批复 　　贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612143954449389.html",
    "has_report": false,
    "report_id": ""
   },
