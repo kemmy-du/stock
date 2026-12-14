@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 18:32",
+ "generated_at": "2026-12-14 19:02",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 218,
+ "total": 219,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -2212,6 +2212,23 @@
    "url": "https://finance.eastmoney.com/a/202612143954733757.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "1a76e36a7c8a4d2d",
+   "title": "近半年涨超20%！30多只ETF和50万持有人“喝汤吃肉”，有没有你？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "上述三只ETF跟踪的是中证消费50指数 (CS消费50)，该指数从可选消费与除乘用车及零部件行业外的主要消费行业中选取规模大、经营质量好的50只龙头作为指数样本，前十大权重包括贵州茅台、美的集团、伊利股份、格力电器等消费白马。下半年以来，贵州茅台累计涨幅就接近30%。",
+   "url": "https://stock.eastmoney.com/a/202612143954830615.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "7a3e04952f472744",
