@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 08:30",
+ "generated_at": "2026-12-14 09:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 182,
+ "total": 187,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -370,6 +370,43 @@
    "score": 100,
    "summary": "金徽酒午后开盘约11分钟直线涨停，古越龙山临近收盘也强势封板，贵州茅台连续第6日上涨，股价逼近年内最高点，五粮液则创4个月来新高。 　　饮料乳品、家电、日用化工、调味品等大消费细分板块纷纷逆市上涨，嘉亨家化、百润股份、家家悦、中央商场等涨停或涨超10%。",
    "url": "https://finance.eastmoney.com/a/202612073949046349.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e0920f6b0bdb46cd",
+   "title": "财闻早知道丨华为昇腾发货量突破百万 晶华微虚假披露面临强制退市风险",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利好",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "贵州茅台（600519.SH）：2026年中期每股派现25.6元，合计320.02亿元。以总股本12.5亿股为基数，股权登记日为12月17日，除权（息）日及现金红利发放日为12月18日。 　　美的集团（000333.SZ）：完成回购股份注销，累计支付121.06亿元。",
+   "url": "https://finance.eastmoney.com/a/202612143954455420.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f51abf2a97c6392f",
+   "title": "拆解43期季报持仓 揭开鹏华基金伍旋持续斩获超额收益的秘密",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "四季度以来，市场继续调整，沪深300指数下跌8.44%、创业板指下跌26.10%；基金三季度末前十大重仓股均逆势收获正收益，山西汾酒、贵州茅台涨幅超20%，陕西煤业涨幅超10%。 　　复盘全年走势，二季度的大幅跑输并未驱动基金经理推翻原有框架。",
+   "url": "https://finance.eastmoney.com/a/202612143954453622.html",
    "has_report": false,
    "report_id": ""
   },
@@ -950,6 +987,40 @@
    "url": "https://finance.eastmoney.com/a/202612143954449389.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "583aeea018e2a9ad",
+   "title": "资本市场何以事关经济发展大局？｜证券时报“我为A股稳市捎句话”专栏来了",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "贵州茅台持续推进营销渠道变革，牵动全国高端白酒市场格局；以旧换新政策加力扩围，带动2025年新能源汽车、消费电子行业营收和净利润均实现两位数增长。上市公司一边丰富消费供给，一边反哺居民收入。",
+   "url": "https://finance.eastmoney.com/a/202612143954452394.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ce546602e265cff0",
+   "title": "玻璃基板产业化进程提速 博通联手TOPPAN建试产线 目标明年投产",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "该机构称，鉴于显示面板相关产业经验迁移，我国TGV玻璃加工或以京东方A、TCL科技为核心链主，其他如蓝思科技、沃格光电、凯盛科技、长信科技等，非上市企业如巽霖科技、玻芯成、佛智芯等或在各细分领域应用亦值得关注。",
+   "url": "https://finance.eastmoney.com/a/202612143954458411.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "6b6a1efdbb42ef3d",
@@ -1596,6 +1667,23 @@
    "url": "https://stock.eastmoney.com/a/202612073948720247.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "1dead123ea2c72e3",
+   "title": "沃格光电等成立智芯科技公司，含AI相关业务",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "企查查股权穿透显示，该公司由沃格光电等共同持股。",
+   "url": "https://finance.eastmoney.com/a/202612143954459153.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "7a3e04952f472744",
