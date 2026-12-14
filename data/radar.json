@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 18:02",
+ "generated_at": "2026-12-14 18:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 216,
+ "total": 218,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1394,6 +1394,40 @@
    "score": 25,
    "summary": "酒企动态 　　贵州茅台将于本周实施320亿元中期分红 　　12月11日晚，贵州茅台公告，公司将实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元（含税），共计派发现金红利320.02亿元。",
    "url": "https://finance.eastmoney.com/a/202612143954557540.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "909ebe13a75d0835",
+   "title": "龙头从容，渠道承压！白酒见底了吗？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "次日，贵州茅台公告2026年中期分红方案，每股派现25.6元，合计320.02亿元，股权登记日为12月17日。两则消息挨得很近，放在一起看，比单独看其中一则有意思。",
+   "url": "https://finance.eastmoney.com/a/202612143954807145.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2c947746e5ecde84",
+   "title": "仅隔12个交易日！千元股又剩“茅台独苗”，近年行情扫描，此前市场一度5股同框",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "至此，A股千元股仅剩贵州茅台1只，上一次出现这一局面是在11月26日，距今12个交易日。 　　注：A股股价排行榜（截至12月14日收盘） 　　寒武纪再收千元下方，融资客近期回流增持 　　8月以来，寒武纪股价持续于千元关口上下反复震荡。",
+   "url": "https://finance.eastmoney.com/a/202612143954759512.html",
    "has_report": false,
    "report_id": ""
   },
