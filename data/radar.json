@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 16:31",
+ "generated_at": "2026-12-14 17:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 212,
+ "total": 216,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -2110,6 +2110,74 @@
    "url": "https://finance.eastmoney.com/a/202612143954691540.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "0264e096859e041b",
+   "title": "【每日收评】三大指数缩量整理小幅收涨，全市场超3700股飘红，电力、电网设备概念股走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "板块内权重标的同步走强，贵州茅台、伊利股份、山西汾酒、双汇发展等维持趋势上行，题材与价值标的形成共振。 　　电力、电网设备热度持续，望变电气拿下3连板，大连热电、华电辽能、杭州热电收获2连板。机器人方向同样表现亮眼，华新精科4连板领涨，五洲新春、国茂股份、精锻科技封板走强。",
+   "url": "https://finance.eastmoney.com/a/202612143954726553.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "380a4ca57e5418fe",
+   "title": "新规后，杠杆资金加仓800亿元，这4只个股加仓超10亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至目前，中国平安仍为A股融资资金持仓最大的个股，融资余额高达331.67亿元；东方财富融资余额200.1亿元，排名第二；中信证券、中际旭创、寒武纪、新易盛、宁德时代、贵州茅台等融资余额超100亿元。",
+   "url": "https://finance.eastmoney.com/a/202612143954712129.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6ec94917d4f1b6bc",
+   "title": "电子行业资金流出榜：寒武纪等25股净流出资金超亿元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "以资金流向数据进行统计，该行业资金净流入的个股有200只，其中，净流入资金超亿元的有9只，净流入资金居首的是长鑫科技，今日净流入资金9.65亿元，紧随其后的是中微公司、沃格光电，净流入资金分别为2.81亿元、2.54亿元。",
+   "url": "https://finance.eastmoney.com/a/202612143954733918.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "74c31e071af5afec",
+   "title": "16股特大单净流入资金超2亿元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "3.09 通信 601633 长城汽车 12.78 9.98 2.77 汽车 601669 中国电建 4.68 5.17 2.55 建筑装饰 300258 精锻科技 10.20 20.00 2.55 汽车 000533 顺钠股份 10.15 9.97 2.39 电力设备 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612143954733757.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "7a3e04952f472744",
