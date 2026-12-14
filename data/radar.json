@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 09:30",
+ "generated_at": "2026-12-14 10:00",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 189,
+ "total": 195,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -494,6 +494,40 @@
    "score": 60,
    "summary": "此前，白酒指数已连续下跌5年，而下半年以来反弹，涨幅达24.41%，白酒龙头贵州茅台股价近日再度站上1500元大关。多只白酒相关基金走势与之相近，以招商中证白酒A为例，下半年涨幅为23.48%。",
    "url": "https://finance.eastmoney.com/a/202612143954410382.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8ce24a741192f771",
+   "title": "主动ETF最新持仓：中国平安重回十大重仓股，贵州茅台被大幅减持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 60,
+   "summary": "据21财经雷达统计，主动ETF十大重仓股名单新增中国平安，紫金矿业退出，贵州茅台、中际旭创被大幅减持。持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.28亿元、3.52亿元、2.76亿元。 　　贵州茅台是白酒龙头企业。",
+   "url": "https://finance.eastmoney.com/a/202612143954493125.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ba9825a4ccbd25d0",
+   "title": "上证180指数下跌0.65%，上证180ETF平安(530280)成分股方面涨跌互现，巨化股份领涨6.86%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
+   "url": "https://stock.eastmoney.com/a/202612143954478234.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1261,6 +1295,23 @@
    "report_id": ""
   },
   {
+   "id": "66d41124bd104403",
+   "title": "贵州茅台派发中期红利超320亿元，白酒高股息资产配置预期升温｜红利早参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "消息面上，贵州茅台近日公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元（含税），共计派发现金红利320.02亿元。股权登记日为2026年12月17日，除权（息）日及现金红利发放日为2026年12月18日。",
+   "url": "https://stock.eastmoney.com/a/202612143954486058.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "23771b6a6dcbdc94",
    "title": "近400亿元现金分红下周密集落地 3家公司股息率超5%",
    "stock_code": "600519",
@@ -1716,6 +1767,57 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
    "url": "https://finance.eastmoney.com/a/202612143954462831.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "88bc2418077cff63",
+   "title": "资金关注大盘指数，上证指数ETF国泰（510760）上一交易日获净流入7195.05万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "该ETF紧密跟踪上证综合指数，反映上海证券交易所上市公司的整体表现，其前十大成分股为工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业。",
+   "url": "https://stock.eastmoney.com/a/202612143954497678.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "14721906729018c8",
+   "title": "中证A500ETF国泰（159338）获资金持续关注，连续2日净流入合计超10亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "该指数的前十大权重股包括中际旭创、贵州茅台、宁德时代、中国平安、新易盛、招商银行、紫金矿业、药明康德、美的集团、长江电力。从估值水平来看，最新数据显示，当前中证A500指数的市盈率（PE）为15.54倍，处于近一年20%的分位点，估值水平相对偏低。",
+   "url": "https://stock.eastmoney.com/a/202612143954486218.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c1159cd1fc9a9564",
+   "title": "10股受融资客青睐，净买入超亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "600930 华电新能 2.17 6996.30 82121.44 1.80 公用事业 002017 东信和平 10.00 6980.72 39158.08 3.88 通信 600887 伊利股份 0.43 6720.04 160165.68 0.73 食品饮料 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612143954484667.html",
    "has_report": false,
    "report_id": ""
   },
