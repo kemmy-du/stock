@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-14 10:00",
+ "generated_at": "2026-12-14 10:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 195,
+ "total": 197,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1818,6 +1818,40 @@
    "score": 0,
    "summary": "600930 华电新能 2.17 6996.30 82121.44 1.80 公用事业 002017 东信和平 10.00 6980.72 39158.08 3.88 通信 600887 伊利股份 0.43 6720.04 160165.68 0.73 食品饮料 600519 贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612143954484667.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d8c5a7a98bdb8f64",
+   "title": "扩内需政策提振消费板块信心，消费ETF华夏（510630）早盘震荡走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612143954523347.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e5ee8a648509db13",
+   "title": "政策托底对冲外部扰动，A股有望迎来修复行情，沪深300ETF嘉实(159919)低位布局A股核心资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-14",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612143954511538.html",
    "has_report": false,
    "report_id": ""
   },
