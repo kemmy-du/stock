@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 02:39",
+ "generated_at": "2026-12-16 03:09",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 185,
+ "total": 186,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -817,6 +817,23 @@
    "score": 55,
    "summary": "沃格光电董事长兼总经理张春姣在今日下午举行的三季度业绩说明会上表示，控股子公司湖北通格微今年产品打样需求量较去年明显提升，成都沃格第8.6代AMOLED配套产线已进入试生产，正推进量产导入。",
    "url": "https://finance.eastmoney.com/a/202612093951260794.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "ab3ffbc76f1e8f82",
+   "title": "玻璃基微型发光二极管技术路线获多路径验证",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "方案多点突破 　　日前，沃格光电对外展出一款基于TGV技术的136英寸4K Micro LED显示屏。",
+   "url": "https://finance.eastmoney.com/a/202612163956166728.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
