@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 10:35",
+ "generated_at": "2026-12-15 11:05",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 191,
+ "total": 193,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -76,6 +76,25 @@
    "score": 230,
    "summary": "今日（12月10日）早盘，白酒板块集体拉升，青海春天、酒鬼酒、舍得酒业涨停，会稽山、水井坊、古井贡酒等大涨，白酒龙头贵州茅台、五粮液、山西汾酒、泸州老窖等悉数上涨。",
    "url": "https://finance.eastmoney.com/a/202612103952142922.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c2fbde30b943b725",
+   "title": "美的集团，历史新高；688130，20cm跌停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "公告",
+    "利好"
+   ],
+   "score": 225,
+   "summary": "另外，贵州茅台涨超1%，股价刷新年内新高。 　　12月14日，财政部、海关总署、税务总局对外发布公告，明确自2027年1月1日起，调整消费税部分应税消费品征收环节、税目、税率。",
+   "url": "https://finance.eastmoney.com/a/202612153955585474.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1649,6 +1668,23 @@
    "score": 0,
    "summary": "12月15日，贵州茅台涨超1%，最高报1558.73元，刷新年内新高，较阶段低点涨幅超25%。",
    "url": "https://finance.eastmoney.com/a/202612153955572720.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b62cfce313fa59c",
+   "title": "扩内需定调叠加奶价上行，食品饮料迎多重催化，机构：食饮底部信号明显，2027年迎周期拐点",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从年度策略维度看，国投证券表示，白酒行业景气传导遵循“动销开瓶>经销商出库>厂方回款”，2027年板块有望迎来报表周期与渠道库存周期的双重拐点，龙头贵州茅台全面向C的渠道改革正在集中清理历史库存包袱，行业出清已进入后半程。",
+   "url": "https://stock.eastmoney.com/a/202612153955590578.html",
    "has_report": false,
    "report_id": ""
   },
