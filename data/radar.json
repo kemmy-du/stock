@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 13:06",
+ "generated_at": "2026-12-15 13:36",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 194,
+ "total": 196,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -199,6 +199,24 @@
    "score": 160,
    "summary": "随着市场全天展开普涨反弹，“四大行”、长江电力、中国石油等红利股逆势回调，白酒龙头贵州茅台、山西汾酒全天大部分时间也处于昨日收盘点位下方运行。",
    "url": "https://finance.eastmoney.com/a/202612083950124543.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5fce8c2072419be3",
+   "title": "思念、卫华、贵州茅台、阿里、京东、小米、霸王茶姬等紧急捐赠",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "利好"
+   ],
+   "score": 130,
+   "summary": "贵州茅台：向甘肃省慈善联合总会捐赠1000万元现金，用于支持甘肃会宁抗震救灾各项工作。 　　阿里巴巴：通过盒马紧急调集自热饭、保暖衣物等1.5万件物资，协调菜鸟于12月14日下午发出，并筹备500台电暖器送往灾区。",
+   "url": "https://finance.eastmoney.com/a/202612153955644091.html",
    "has_report": false,
    "report_id": ""
   },
@@ -616,6 +634,24 @@
    "score": 55,
    "summary": "贵州茅台是白酒行业龙头。华创证券研报指出，公司重视股东回报，长期主义一以贯之，中期分红金额创新高兑现承诺。",
    "url": "https://finance.eastmoney.com/a/202612153955538049.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b52fc6dde2a89b6",
+   "title": "中证红利质量指数焕新升级！有何变化？美的集团涨近2%，红利质量ETF汇添富(561650)指数涨近1%冲击两连涨！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台中期分红即将实施。近日，贵州茅台发布2026年中期权益分派实施公告，拟每股派发现金红利25.60元（含税），合计派发约320亿元；股权登记日为12月17日，除息日及现金红利发放日为12月18日。 　　【指数调整生效！有何变化？】",
+   "url": "https://stock.eastmoney.com/a/202612153955642173.html",
    "has_report": false,
    "report_id": ""
   },
