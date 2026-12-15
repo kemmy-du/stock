@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 10:05",
+ "generated_at": "2026-12-15 10:35",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 188,
+ "total": 191,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1177,6 +1177,23 @@
    "report_id": ""
   },
   {
+   "id": "ca7ef767abc56398",
+   "title": "食品饮料ETF华夏（515170）连续3日净流入，权重股贵州茅台成A股唯一“千元股”，年度分红率预计达75%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "大消费赛道近期持续逆势活跃，贵州茅台成为A股唯一“千元股”，截至2026年12月14日，贵州茅台年内股价涨幅升至14%。",
+   "url": "https://stock.eastmoney.com/a/202612153955570684.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "66d41124bd104403",
    "title": "贵州茅台派发中期红利超320亿元，白酒高股息资产配置预期升温｜红利早参",
    "stock_code": "600519",
@@ -1598,6 +1615,40 @@
    "score": 25,
    "summary": "机构资金对贵州茅台的态度也在发生变化，iFinD数据显示，2026年半年报时共有1698只基金持有贵州茅台4506.32万股；到三季度末，仅从前十大重仓股口径统计，当期持股数4408.60万股，重仓基金1146只。",
    "url": "https://finance.eastmoney.com/a/202612083950029926.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5df0c6be481de53b",
+   "title": "扩内需政策效应释放，食品饮料ETF华夏（515170）权重股贵州茅台、伊利股份震荡拉升",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "扩内需政策效应持续释放，食品饮料ETF华夏（515170）冲击日K四连涨，盘中成交额超3500万元，居同类第一，权重股伊利股份、贵州茅台震荡拉升，海天味业、山西汾酒、洋河股份、青岛啤酒、燕京啤酒等涨超1%。",
+   "url": "https://stock.eastmoney.com/a/202612153955570051.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b0eb45406f9fc8db",
+   "title": "贵州茅台涨超1%，刷新年内新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月15日，贵州茅台涨超1%，最高报1558.73元，刷新年内新高，较阶段低点涨幅超25%。",
+   "url": "https://finance.eastmoney.com/a/202612153955572720.html",
    "has_report": false,
    "report_id": ""
   },
