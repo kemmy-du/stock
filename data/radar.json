@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 19:37",
+ "generated_at": "2026-12-15 20:07",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 208,
+ "total": 212,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -235,6 +235,23 @@
    "score": 130,
    "summary": "近期，贵州茅台酒进出口有限责任公司迎来重要人事调整。每日经济新闻记者从第三方工商查询系统了解到，茅台进出口公司法定代表人已于12月4日由黄杰变更为陈璐。 　　2. 12月8日，《每日经济新闻》记者获悉，字节跳动CEO梁汝波在全员邮件中更新了字节对使命的阐述。",
    "url": "https://finance.eastmoney.com/a/202612083950414462.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ca7aa73c6951e1a8",
+   "title": "风雨同舟 一批企业紧急驰援甘肃会宁",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "贵州茅台也立即行动起来。据了解，灾害发生后，贵州茅台决定向甘肃省慈善联合总会捐赠1000万元现金，用于支持甘肃会宁抗震救灾各项工作。",
+   "url": "https://finance.eastmoney.com/a/202612153955935447.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1283,6 +1300,40 @@
    "report_id": ""
   },
   {
+   "id": "6d9b15ee4452c63e",
+   "title": "贵州茅台大手笔分红将发放，沪市中期分红已派发超6380亿",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "如贵州茅台待发放金额高达320.02亿元，将于12月18日到账；伊利股份的26.54亿元、光大证券的7.84亿元“定档”在12月16日。此外，尚有51笔、合计约700亿元的分红方案虽已公告，除息日尚待敲定。 　　分红加码的趋势同样清晰。",
+   "url": "https://finance.eastmoney.com/a/202612153955941629.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "211ad3e771c16f71",
+   "title": "利好！900亿光芯片龙头，最新公告",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "此后升势不减，4月17日，公司以1445元/股（除权前口径）的收盘价超越贵州茅台，登顶A股第一高价股，成为新晋“股王”；6月23日，公司股价盘中触及1967.01元/股的历史高点。",
+   "url": "https://finance.eastmoney.com/a/202612153955941447.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "66d41124bd104403",
    "title": "贵州茅台派发中期红利超320亿元，白酒高股息资产配置预期升温｜红利早参",
    "stock_code": "600519",
@@ -1942,6 +1993,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；药明康德和中国平安分居二、三位。 　　从深股通前十大成交个股来看，北方华创位居首位；中际旭创和光迅科技分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，机器人、电池、半导体等板块涨幅居前，华为算力等板块跌幅居前。",
    "url": "https://finance.eastmoney.com/a/202612153955880543.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5fc3fbcbe2674d0e",
+   "title": "沪市公司今年以来累计派现超1.89万亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中，贵州茅台将于12月18日派发三季度现金红利320.02亿元。（澎湃新闻）",
+   "url": "https://finance.eastmoney.com/a/202612153955930768.html",
    "has_report": false,
    "report_id": ""
   },
