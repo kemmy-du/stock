@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 21:08",
+ "generated_at": "2026-12-15 21:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 212,
+ "total": 213,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -2010,6 +2010,23 @@
    "score": 0,
    "summary": "其中，贵州茅台将于12月18日派发三季度现金红利320.02亿元。（澎湃新闻）",
    "url": "https://finance.eastmoney.com/a/202612153955930768.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9e5035ebd355ff93",
+   "title": "白酒跨年行情成色几何？终端抢跑春节动销，一场“开瓶仗”提前打响",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "自12月1日至12月15日时间段，多只白酒股走出一波可观反弹行情，舍得酒业区间涨幅18.66%，金徽酒、洋河股份涨幅超15%，泸州老窖、山西汾酒、五粮液等个股同步走高，贵州茅台在15日盘中触及1558.73元，再创年内新高。",
+   "url": "https://finance.eastmoney.com/a/202612153956019233.html",
    "has_report": false,
    "report_id": ""
   },
