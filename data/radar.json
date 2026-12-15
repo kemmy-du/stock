@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 17:37",
+ "generated_at": "2026-12-15 18:07",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 201,
+ "total": 204,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1249,6 +1249,23 @@
    "report_id": ""
   },
   {
+   "id": "1f787a5406cc1f8f",
+   "title": "沪市中期分红已派发超6380亿元，还有超千亿元红包在路上",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "本周五（12月18日），贵州茅台超320亿元的三季度分红将发放，将为本周沪市年末派息潮贡献一笔可观的“大红包”。 　　最新统计显示，543家沪市上市公司今年中期分红（一季报、中报、三季报）宣告总额超过7400亿元。",
+   "url": "https://finance.eastmoney.com/a/202612153955853396.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "66d41124bd104403",
    "title": "贵州茅台派发中期红利超320亿元，白酒高股息资产配置预期升温｜红利早参",
    "stock_code": "600519",
@@ -1825,6 +1842,40 @@
    "url": "https://finance.eastmoney.com/a/202612153955803553.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "623bd905c11ce0f4",
+   "title": "A股昔日“股王”，签订17.8亿元大单",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "今年4月17日，源杰科技盘中一度超越贵州茅台，跃居A股第一，成为新晋“股王”，并于今年6月23日盘中触及历史高点1967.01元/股。 　　不过，今年下半年伴随科技股的集体回撤，源杰科技股价也持续下挫，截至今日收盘，源杰科技股价距离其6月份高点，回撤超60%。",
+   "url": "https://finance.eastmoney.com/a/202612153955854483.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "81dc68d36009d034",
+   "title": "市值站上七千亿大关！“家电一哥”股价历史新高，这些方向新高股也涌现",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "注：今日创历史新高的个股股息率情况（截至12月15日收盘） 　　若以年内新高的个股来看，筛选总市值前20只标的，除历史新高的美的集团外，贵州茅台、京沪高铁、伊利股份、华能水电、中国中车、云南白药共6只千亿市值股也在列。",
+   "url": "https://finance.eastmoney.com/a/202612153955835359.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "1dead123ea2c72e3",
