@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 18:37",
+ "generated_at": "2026-12-15 19:07",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 207,
+ "total": 208,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1927,6 +1927,23 @@
    "url": "https://finance.eastmoney.com/a/202612153955865460.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "f95ddedd63c6af60",
+   "title": "【数据看盘】中证500ETF嘉实成交额激增超6倍，西大街席位抢筹多只机器人概念股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；药明康德和中国平安分居二、三位。 　　从深股通前十大成交个股来看，北方华创位居首位；中际旭创和光迅科技分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，机器人、电池、半导体等板块涨幅居前，华为算力等板块跌幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612153955880543.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "1dead123ea2c72e3",
