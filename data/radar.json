@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 15:36",
+ "generated_at": "2026-12-15 16:07",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 198,
+ "total": 199,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1772,6 +1772,23 @@
    "score": 0,
    "summary": "相较纯酒ETF，食品饮料ETF华夏（515170.SH）更聚焦一二线龙头酒企，如贵州茅台、五粮液、泸州老窖等，以及区域龙头酒企，如今世缘、古井贡酒等，同时还覆盖了黄酒、啤酒、饮料和食品龙头，如东鹏饮料、青岛啤酒、会稽山，以及伊利股份、海天味业等，行业分布更为均衡。",
    "url": "https://stock.eastmoney.com/a/202612153955696649.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "22312ab2a2696d9d",
+   "title": "年度策略聚焦出清后半程：白酒渠道改革提速，食饮跨年配置窗口开启",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从年度策略维度看，国投证券表示，白酒行业景气传导遵循“动销开瓶>经销商出库>厂方回款”，2027年板块有望迎来报表周期与渠道库存周期的双重拐点，龙头贵州茅台全面向C的渠道改革正在集中清理历史库存包袱，行业出清已进入后半程。",
+   "url": "https://stock.eastmoney.com/a/202612153955737069.html",
    "has_report": false,
    "report_id": ""
   },
