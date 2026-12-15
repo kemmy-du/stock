@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 17:07",
+ "generated_at": "2026-12-15 17:37",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 199,
+ "total": 201,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1791,6 +1791,40 @@
    "url": "https://stock.eastmoney.com/a/202612153955737069.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "a4f9228f4471b690",
+   "title": "30.04亿主力资金净流入，先进封装概念涨1.21%",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "600206 有研新材 3.30 6.80 3937.20 1.65 688400 凌云光 1.95 2.86 3741.29 7.72 603991 领先股份 4.02 3.66 3398.74 5.26 600460 士兰微 1.21 3.41 3335.66 2.52 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612153955807971.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "8d22bc1e246dd0f1",
+   "title": "存储芯片概念上涨1.27%，12股主力资金净流入超亿元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "有研新材 3.30 6.80 3937.20 1.65 002415 海康威视 1.44 0.53 3463.89 2.03 603991 领先股份 4.02 3.66 3398.74 5.26 688627 精智达 2.89 5.02 3382.10 2.95 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612153955803553.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "1dead123ea2c72e3",
