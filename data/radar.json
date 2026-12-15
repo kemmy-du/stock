@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 09:05",
+ "generated_at": "2026-12-15 09:35",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 186,
+ "total": 188,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -561,6 +561,42 @@
    "score": 60,
    "summary": "贵州茅台下跌2.01%，报1502.00元/股，仍居A股股价首位；寒武纪下跌0.14%，报1003.60元/股。 　　全市场成交额居前的个股中，中际旭创成交137.47亿元居首，新易盛、拓维信息分别成交130.77亿元、114.03亿元，均属AI（人工智能）算力产业链。",
    "url": "https://finance.eastmoney.com/a/202612083950165732.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "93a34e5861348a7e",
+   "title": "存量博弈下市场热点轮动加速，大消费持续活跃，科技赛道分化调整",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "另一方面，贵州茅台、伊利股份、山西汾酒、双汇发展等权重龙头保持趋势上行，资金承接稳定。此外昨日盘后财政部、海关总署、税务总局联合发布公告，自明年起部分消费品消费税征收环节后移至零售环节，市场预期该政策有望持续提振消费板块情绪，成为消费行情的潜在催化。",
+   "url": "https://finance.eastmoney.com/a/202612153955537653.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5cde384ccece1aa6",
+   "title": "主动ETF最新持仓：紫金矿业新进前十，中南传媒居加仓首位",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台是白酒行业龙头。华创证券研报指出，公司重视股东回报，长期主义一以贯之，中期分红金额创新高兑现承诺。",
+   "url": "https://finance.eastmoney.com/a/202612153955538049.html",
    "has_report": false,
    "report_id": ""
   },
