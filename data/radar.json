@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 18:07",
+ "generated_at": "2026-12-15 18:37",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 204,
+ "total": 207,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -376,6 +376,23 @@
    "score": 70,
    "summary": "胡定忠从事相关经济工作、财务工作及金融管理工作20余年，曾历任中国贵州茅台酒厂（集团）有限责任公司财务处副处长，贵阳贵银金融租赁有限责任公司副董事长、财务总监，茅台建信（贵州）投资基金管理有限公司副总经理，中国贵州茅台酒厂（集团）有限责任公司财务管理部副主任、投资金融事业部主任，茅台",
    "url": "https://insurance.eastmoney.com/a/202612093951436616.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1229caaddab7b094",
+   "title": "主力资金 | 尾盘抢筹，“易中天”被爆买",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "拓维信息净流出居首，金额超2.2亿元，美的集团、中国长城、贵州茅台等尾盘净流出居前。 　　拓维信息此前被认定为华为算力概念龙头，11月26日至12月8日期间累计上涨超86%，之后股价大幅回调，近5个交易日累计下跌超26%。",
+   "url": "https://finance.eastmoney.com/a/202612153955865684.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1876,6 +1893,40 @@
    "url": "https://finance.eastmoney.com/a/202612153955835359.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "78939f96cc728e2c",
+   "title": "源杰科技拿下17.8亿元大单，金额超前三季度营收！股价较年内高点回撤超60%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "4月17日，其盘中股价一度超越贵州茅台，成为A股新晋“股王”。6月30日，公司股价收报1886元，处于年内收盘高位。 　　进入下半年，源杰科技股价震荡回落。Wind行情数据显示，7月末公司股价收于1091.47元，9月末一度回升至1613元，10月末又跌至688.99元。",
+   "url": "https://finance.eastmoney.com/a/202612153955876161.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7c5155e35930c552",
+   "title": "新型显示这两个投资热点，会持续么？",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "11月，沃格光电定增募资10.6亿元投向玻璃基Mini LED显示背光模组项目，达产后将形成年产605万片产能。 　　Micro LED芯片和模组端项目最为集中。",
+   "url": "https://finance.eastmoney.com/a/202612153955865460.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "1dead123ea2c72e3",
