@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15 15:06",
+ "generated_at": "2026-12-15 15:36",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 197,
+ "total": 198,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1755,6 +1755,23 @@
    "score": 0,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612153955682911.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9928148748ba3665",
+   "title": "A股科技、消费轮番表现！国内政策+G20峰会扰动市场情绪，资金连续净买入食品饮料ETF华夏（515170）",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-15",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "相较纯酒ETF，食品饮料ETF华夏（515170.SH）更聚焦一二线龙头酒企，如贵州茅台、五粮液、泸州老窖等，以及区域龙头酒企，如今世缘、古井贡酒等，同时还覆盖了黄酒、啤酒、饮料和食品龙头，如东鹏饮料、青岛啤酒、会稽山，以及伊利股份、海天味业等，行业分布更为均衡。",
+   "url": "https://stock.eastmoney.com/a/202612153955696649.html",
    "has_report": false,
    "report_id": ""
   },
