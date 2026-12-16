@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 21:43",
+ "generated_at": "2026-12-16 22:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 204,
+ "total": 205,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -599,6 +599,24 @@
    "url": "https://finance.eastmoney.com/a/202612163956751988.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "13b44aa96d6f3425",
+   "title": "沃格光电：股东会审议通过《关于公司符合向特定对象发行A股股票条件的议案》等多项议案",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "证券日报网讯12月16日，沃格光电发布公告称，公司于2026年12月16日召开2026年第一次临时股东会，审议通过《关于公司符合向特定对象发行A股股票条件的议案》等多项议案。",
+   "url": "https://finance.eastmoney.com/a/202612163957154781.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "93a34e5861348a7e",
