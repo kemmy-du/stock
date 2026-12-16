@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 01:44",
+ "generated_at": "2026-12-17 02:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 176,
+ "total": 178,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -803,6 +803,23 @@
    "report_id": ""
   },
   {
+   "id": "82039ab4bf95eefd",
+   "title": "半数主动ETF跑出超额收益 主动管理效果初见分晓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "截至12月16日，18只产品持仓样本数量小幅增加，前十大重仓集中度小幅下降；贵州茅台、中国神华等部分大盘权重股配置降低，医药、军工及中小市值方向则获得加仓。 　　上市以来，多只主动ETF通过扩围、分散和结构微调优化组合跑出超额收益，量化等特色产品也展现出策略迭代优势。",
+   "url": "https://finance.eastmoney.com/a/202612173957251846.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "ab3ffbc76f1e8f82",
    "title": "玻璃基微型发光二极管技术路线获多路径验证",
    "stock_code": "603773",
@@ -1583,6 +1600,23 @@
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202612161832794584.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "8fc11f00b87df1b9",
+   "title": "消费股年末反弹了 有消费基金遗憾先撤了",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "值得一提的是，鹏扬消费主题也成立于三年前的12月26日，同前述国寿安保品质消费类似，该基金也是一只消费主题产品，截至今年三季度末，该基金的重仓股包括贵州茅台、牧原股份、安井食品等，因此11月份以来逆势上涨约10%。",
+   "url": "https://stock.eastmoney.com/a/202612173957252754.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "e4bae2953ff19f64",
