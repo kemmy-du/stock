@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 10:41",
+ "generated_at": "2026-12-16 11:11",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 188,
+ "total": 189,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1599,6 +1599,23 @@
    "score": 0,
    "summary": "从贵州茅台联名瑞幸推出“酱香拿铁”，全网刷屏，被称作“年轻人的第一口茅台”；涪陵榨菜此前也与腾讯游戏《暗区突围》联名推出“乌江老贝榨”；此外，金种子酒、茶百道等消费企业此前也推出过跨界联名产品。",
    "url": "https://finance.eastmoney.com/a/202612163956417952.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "17189dda84a96428",
+   "title": "主动ETF最新持仓：伊利股份重回前十，中国铝业获加仓居首",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "前三位次保持不变，仍为贵州茅台、美的集团、招商银行，市值分别为4.24亿元、3.47亿元、2.69亿元。中段则发生两组位次对调，长江电力升至第6位，宁德时代退至第7位；中信证券升至第8位、中国平安降至第9位。 　　贵州茅台主营白酒的生产与销售。",
+   "url": "https://finance.eastmoney.com/a/202612163956714192.html",
    "has_report": false,
    "report_id": ""
   },
