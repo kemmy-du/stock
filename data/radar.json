@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 17:42",
+ "generated_at": "2026-12-16 18:12",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 192,
+ "total": 195,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -374,6 +374,23 @@
    "score": 60,
    "summary": "源杰科技上涨12.37%，涨幅在股价前十个股中居首，猎奇智能上涨7.78%，宇树科技-W上涨6.17%，联讯仪器上涨6.13%，北方华创上涨1.79%，拓荆科技上涨0.90%，频准激光上涨0.77%；贵州茅台下跌1.05%，寒武纪下跌2.40%，茂莱光学下跌3.44%。",
    "url": "https://finance.eastmoney.com/a/202612163956771664.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4fb8155ffe5eb1b9",
+   "title": "百元股数量达154只，一日增加4只",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1514.02元，下跌0.72%，其次是寒武纪、源杰科技等，最新收盘价分别为949.50元、816.00元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨0.97%，跑赢沪指1.12个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612163956945055.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1670,6 +1687,40 @@
    "url": "https://finance.eastmoney.com/a/202612163956714192.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "cce76cdde507b6d6",
+   "title": "食品饮料行业资金流出榜：贵州茅台等5股净流出资金超亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料行业资金净流出个股中，资金净流出超亿元的有5只，净流出资金居前的有贵州茅台、五粮液、泸州老窖，净流出资金分别为3.22亿元、1.98亿元、1.54亿元。",
+   "url": "https://finance.eastmoney.com/a/202612163956948982.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "190fa17232978321",
+   "title": "共封装光学(CPO)概念涨1.31%，主力资金净流入这些股",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "0.60 0.68 -893.49 -2.47 301205 联特科技 2.64 7.15 -901.67 -1.18 603220 中贝通信 -0.71 3.97 -971.98 -2.97 002429 兆驰股份 -0.61 0.79 -1031.75 -4.40 603773 沃格光电",
+   "url": "https://finance.eastmoney.com/a/202612163956945676.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "5df0c6be481de53b",
