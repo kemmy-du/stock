@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 19:43",
+ "generated_at": "2026-12-16 20:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 200,
+ "total": 201,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -922,6 +922,23 @@
    "url": "https://finance.eastmoney.com/a/202612163956166728.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "e011e7591a4fec88",
+   "title": "多只红利个股频创新高！下半年8只红利基金涨超20%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "该基金为偏股混合型基金，截至今年三季度末，主要持有食品饮料和纺织服饰板块，前十大重仓股包括贵州茅台、比音勒芬、燕京啤酒、迎驾贡酒、歌力思、永新股份、药明康德等个股。",
+   "url": "https://finance.eastmoney.com/a/202612163957029140.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "6234a42f6ce7ad03",
