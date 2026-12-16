@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 06:45",
+ "generated_at": "2026-12-17 07:15",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 179,
+ "total": 180,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1141,6 +1141,23 @@
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202612161832794585.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "dbf611b07df60c5e",
+   "title": "消费主题基金强势逆袭",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "从持仓情况来看，业绩领先的消费主题基金“含酒量”颇高，其中“贵州茅台”仍是多数组合的底仓，“燕京啤酒”“迎驾贡酒”等品牌酒企也高频上榜上述基金三季度末的前五大重仓股。同时，温氏股份、牧原股份、德康农牧等农业养殖链标的也获多只基金集中下注。",
+   "url": "https://finance.eastmoney.com/a/202612173957294561.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "5adb4bc2af10a6a2",
