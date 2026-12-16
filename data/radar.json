@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 20:43",
+ "generated_at": "2026-12-16 21:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 203,
+ "total": 204,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1311,6 +1311,23 @@
    "score": 25,
    "summary": "伊利股份与紫金矿业再度换位 　　从18只主动ETF合计估算持仓市值来看，12月15日，贵州茅台、美的集团、招商银行仍居前三。 　　值得关注的是，前十大重仓股名单连续两个交易日发生变化。12月14日，紫金矿业跻身前十，伊利股份退出。",
    "url": "https://finance.eastmoney.com/a/202612163957043331.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "27897e3d7d41ea4e",
+   "title": "2026年千元股浮沉录：从5只同框到茅台独守，AI热度退潮",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "即便白酒行业进入下行周期，贵州茅台的股价仍长期守在千元上方。 　　支撑贵州茅台股价表现的，是公司难以替代的品牌壁垒、充裕的经营性现金流与持续分红能力，业绩波动远小于科技成长股。",
+   "url": "https://finance.eastmoney.com/a/202612163957074773.html",
    "has_report": false,
    "report_id": ""
   },
