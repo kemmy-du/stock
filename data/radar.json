@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 10:10",
+ "generated_at": "2026-12-16 10:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 187,
+ "total": 188,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -323,6 +323,23 @@
    "score": 70,
    "summary": "胡定忠从事相关经济工作、财务工作及金融管理工作20余年，曾历任中国贵州茅台酒厂（集团）有限责任公司财务处副处长，贵阳贵银金融租赁有限责任公司副董事长、财务总监，茅台建信（贵州）投资基金管理有限公司副总经理，中国贵州茅台酒厂（集团）有限责任公司财务管理部副主任、投资金融事业部主任，茅台",
    "url": "https://insurance.eastmoney.com/a/202612093951436616.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "eae9f8102e914052",
+   "title": "主动ETF十大重仓股：伊利股份重回前十，美的集团遭减持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 60,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612163956695559.html",
    "has_report": false,
    "report_id": ""
   },
