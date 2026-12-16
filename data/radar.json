@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 02:14",
+ "generated_at": "2026-12-17 02:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 178,
+ "total": 179,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1615,6 +1615,23 @@
    "score": 0,
    "summary": "值得一提的是，鹏扬消费主题也成立于三年前的12月26日，同前述国寿安保品质消费类似，该基金也是一只消费主题产品，截至今年三季度末，该基金的重仓股包括贵州茅台、牧原股份、安井食品等，因此11月份以来逆势上涨约10%。",
    "url": "https://stock.eastmoney.com/a/202612173957252754.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "93460d6f1110e852",
+   "title": "新规助力两融余额回升近千亿 “硬科技”仍是杠杆资金心头好",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从个股方面来看，Wind最新数据显示，融资余额最高的前十只个股分别为中国平安、东方财富、中际旭创、中信证券、贵州茅台、宁德时代、寒武纪、兆易创新、新易盛和长江电力，融资余额均在110亿元以上。其中，中国平安融资余额最高，为336.93亿元。",
+   "url": "https://finance.eastmoney.com/a/202612173957252043.html",
    "has_report": false,
    "report_id": ""
   },
