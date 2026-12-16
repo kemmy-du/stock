@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 18:12",
+ "generated_at": "2026-12-16 18:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 195,
+ "total": 199,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1230,6 +1230,40 @@
    "report_id": ""
   },
   {
+   "id": "6f3969903d86a94d",
+   "title": "沃格光电:江西沃格光电集团股份有限公司2026年第一次临时股东会决议公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "增发预案股东大会决议公告",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612161832794585.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "5adb4bc2af10a6a2",
+   "title": "大盘筑底 机构看多白酒板块配置时机",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "值得注意的是，三季报显示公募基金对贵州茅台、山西汾酒、古井贡酒、今世缘4只白酒股的重仓比例出现环比回升，机构投资者开始对优质白酒股进行前瞻布局。",
+   "url": "https://finance.eastmoney.com/a/202612163956973286.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "ca7ef767abc56398",
    "title": "食品饮料ETF华夏（515170）连续3日净流入，权重股贵州茅台成A股唯一“千元股”，年度分红率预计达75%",
    "stock_code": "600519",
@@ -1655,6 +1689,23 @@
    "report_id": "CN-603773-2026-11-07"
   },
   {
+   "id": "47988be887b08e92",
+   "title": "沃格光电:国浩律师(上海)事务所关于江西沃格光电集团股份有限公司2026年第一次临时股东会的法律意见书",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "法律意见书",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612161832794584.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "e4bae2953ff19f64",
    "title": "榨菜配酒！泸州老窖联名涪陵榨菜 背后有何考量？",
    "stock_code": "600519",
@@ -1721,6 +1772,40 @@
    "url": "https://finance.eastmoney.com/a/202612163956945676.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "faeeabaaa5f07858",
+   "title": "股市面面观丨食品饮料行业下半年领涨两市 “底部复苏”有望持续演绎",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "与上半年科技成长板块占据主导地位不同，下半年来，高股息现金流和必需消费等方向获得资金更多青睐，其中食品饮料行业下半年涨幅位居市场前列，贵州茅台、伊利股份等行业龙头股价不断逆市上扬。",
+   "url": "https://finance.eastmoney.com/a/202612163956969446.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5e695fd2e3090bcb",
+   "title": "【数据看盘】深股通席位1.83亿元净买入双环传动，超5.2亿元资金卖出华为算力人气股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，澜起科技位居首位；寒武纪和贵州茅台分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；美的集团和北方华创分居二、三位。",
+   "url": "https://finance.eastmoney.com/a/202612163956978461.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "5df0c6be481de53b",
@@ -3030,23 +3115,6 @@
    "url": "https://finance.eastmoney.com/a/202612103952657223.html",
    "has_report": false,
    "report_id": ""
-  },
-  {
-   "id": "691b9d7e33a83ea5",
-   "title": "沃格光电:江西沃格光电集团股份有限公司2026年第一次临时股东会会议材料",
-   "stock_code": "603773",
-   "stock_name": "沃格光电",
-   "market": "CN",
-   "date": "2026-12-09",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "",
-   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612081832488467.html",
-   "has_report": true,
-   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "6938be1566e882f4",
