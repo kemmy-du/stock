@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-16 12:11",
+ "generated_at": "2026-12-16 12:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 189,
+ "total": 190,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -340,6 +340,23 @@
    "score": 60,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
    "url": "https://finance.eastmoney.com/a/202612163956695559.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5415b253a1645e00",
+   "title": "茅台退出！新信号",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-16",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "有网友评论摩根调仓时表示，如今贵州茅台到了该买的时候。也有网友认为，消息一出贵州茅台股价会应声下跌。截至发稿，贵州茅台方面未就上述ETF调仓事项作出回应。",
+   "url": "https://finance.eastmoney.com/a/202612163956747116.html",
    "has_report": false,
    "report_id": ""
   },
