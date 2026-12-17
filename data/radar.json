@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 09:15",
+ "generated_at": "2026-12-17 09:45",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 183,
+ "total": 185,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1700,6 +1700,40 @@
    "score": 0,
    "summary": "从个股方面来看，Wind最新数据显示，融资余额最高的前十只个股分别为中国平安、东方财富、中际旭创、中信证券、贵州茅台、宁德时代、寒武纪、兆易创新、新易盛和长江电力，融资余额均在110亿元以上。其中，中国平安融资余额最高，为336.93亿元。",
    "url": "https://finance.eastmoney.com/a/202612173957252043.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e759dd1fd4115910",
+   "title": "连续4日加仓！调仓后，红利质量ETF招商(159209)吸金不停，什么信号？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "但需注意，得分倾斜加权放大了单一股票与单一行业的影响，贵州茅台单只占净值超10%，与纯高股息策略的定位差异进一步拉大。",
+   "url": "https://stock.eastmoney.com/a/202612173957641681.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d28777c2a8e4955a",
+   "title": "杠杆资金大手笔加仓股名单",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "银行 003021 兆威机电 10.00 10298.04 48063.38 2.10 电力设备 603893 瑞芯微 0.73 9622.46 221520.12 2.34 电子 001232 嘉立创 5.10 8425.45 65912.46 7.71 电子 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612173957604016.html",
    "has_report": false,
    "report_id": ""
   },
