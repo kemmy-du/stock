@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 18:47",
+ "generated_at": "2026-12-17 19:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 191,
+ "total": 192,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -901,6 +901,23 @@
    "score": 30,
    "summary": "截至12月16日，18只产品持仓样本小幅增加，前十大重仓集中度小幅下降；贵州茅台、中国神华等部分大盘权重股配置降低，医药、军工及中小市值方向则获得加仓。 　　上市以来，多只主动ETF通过扩围、分散和结构微调优化组合跑出超额收益，量化等特色产品也展现出策略迭代优势。",
    "url": "https://finance.eastmoney.com/a/202612173957870690.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7a8369874c71adda",
+   "title": "电子ETF上涨；首批主动ETF运行平稳 | ETF晚报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "截至12月16日，18只产品持仓样本小幅增加，前十大重仓集中度小幅下降；贵州茅台、中国神华等部分大盘权重股配置降低，医药、军工及中小市值方向则获得加仓。上市以来，多只主动ETF通过扩围、分散和结构微调优化组合跑出超额收益，量化等特色产品也展现出策略迭代优势。",
+   "url": "https://stock.eastmoney.com/a/202612173958050812.html",
    "has_report": false,
    "report_id": ""
   },
