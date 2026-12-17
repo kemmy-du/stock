@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 17:47",
+ "generated_at": "2026-12-17 18:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 188,
+ "total": 190,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -289,6 +289,23 @@
    "score": 70,
    "summary": "历任中国贵州茅台酒厂（集团）有限责任公司财务处副处长，贵阳贵银金融租赁有限责任公司副董事长、财务总监，茅台建信（贵州）投资基金管理有限公司副总经理，中国贵州茅台酒厂（集团）有限责任公司财务管理部副主任、投资金融事业部主任，茅台（上海）融资租赁有限公司董事、华创云信数字技术股份有限公司董事等职务",
    "url": "https://insurance.eastmoney.com/a/202612103952218281.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0e2d7a40ec45e027",
+   "title": "深沪北百元股排行榜",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1512.00元，下跌0.13%，其次是寒武纪、源杰科技等，最新收盘价分别为947.04元、808.99元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨0.05%，跑赢沪指0.22个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612173958009255.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1785,6 +1802,23 @@
    "score": 0,
    "summary": "个股方面，源杰科技获融资净买入5.17亿元，位列全市场首位；融资净买入额居前的还有深南电路、二六三、五洲新春、招商银行、兆威机电、瑞芯微、嘉立创、贵州茅台、西部矿业。",
    "url": "https://finance.eastmoney.com/a/202612173957730889.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cbb5e72623130659",
+   "title": "【数据看盘】多路资金联手抢筹襄阳轴承，江苏路席位1.12亿元买入广和通",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，工业富联位居首位；兆易创新和贵州茅台分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；东山精密和北方华创分居二、三位。",
+   "url": "https://finance.eastmoney.com/a/202612173958005063.html",
    "has_report": false,
    "report_id": ""
   },
