@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 20:48",
+ "generated_at": "2026-12-17 21:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 192,
+ "total": 194,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1296,6 +1296,23 @@
    "report_id": ""
   },
   {
+   "id": "4473d40dff54909c",
+   "title": "超八成消费基金月内收红，年末资金站在赛道轮换路口",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "三季报显示，泰信消费精选A的第二大重仓股为泸州老窖，华商消费行业（004189）的前三大重仓股则分别是贵州茅台（600519.SH）、山西汾酒、泸州老窖。 　　经过这一波“回血”，一批产品的年内业绩就此由亏转盈。",
+   "url": "https://finance.eastmoney.com/a/202612173958141821.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "5adb4bc2af10a6a2",
    "title": "大盘筑底 机构看多白酒板块配置时机",
    "stock_code": "600519",
@@ -1853,6 +1870,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，工业富联位居首位；兆易创新和贵州茅台分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；东山精密和北方华创分居二、三位。",
    "url": "https://finance.eastmoney.com/a/202612173958005063.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d491a65f5077b9a9",
+   "title": "10派256元！A股“股王”，明日发放320亿元现金红利",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至12月17日收盘，贵州茅台股价报1512元/股，为A股最高价股。",
+   "url": "https://finance.eastmoney.com/a/202612173958138235.html",
    "has_report": false,
    "report_id": ""
   },
