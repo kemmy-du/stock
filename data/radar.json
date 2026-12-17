@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17 09:45",
+ "generated_at": "2026-12-17 10:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 185,
+ "total": 186,
  "items": [
   {
    "id": "f5165bce101f8df5",
@@ -1734,6 +1734,23 @@
    "score": 0,
    "summary": "银行 003021 兆威机电 10.00 10298.04 48063.38 2.10 电力设备 603893 瑞芯微 0.73 9622.46 221520.12 2.34 电子 001232 嘉立创 5.10 8425.45 65912.46 7.71 电子 600519 贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612173957604016.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "536ce6e548ed7e56",
+   "title": "资金风向标 | 两融余额微降9.89亿元 源杰科技获融资净买入5.17亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-17",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股方面，源杰科技获融资净买入5.17亿元，位列全市场首位；融资净买入额居前的还有深南电路、二六三、五洲新春、招商银行、兆威机电、瑞芯微、嘉立创、贵州茅台、西部矿业。",
+   "url": "https://finance.eastmoney.com/a/202612173957730889.html",
    "has_report": false,
    "report_id": ""
   },
