@@ -1,29 +1,10 @@
 {
- "generated_at": "2026-12-19 23:59",
+ "generated_at": "2026-12-20 00:29",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 127,
+ "total": 120,
  "items": [
-  {
-   "id": "dc2c2e2802446a88",
-   "title": "下周一停牌，可能被实施重大违法强制退市",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "negative",
-   "tags": [
-    "突发",
-    "公告",
-    "利空"
-   ],
-   "score": 265,
-   "summary": "贵州茅台：12月11日晚公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每10股派发现金红利256元（含税），共计派发现金红利320.02亿元。股权登记日为12月17日，除权（息）日及现金红利发放日为12月18日。 　　3.",
-   "url": "https://forex.eastmoney.com/a/202612123954245198.html",
-   "has_report": false,
-   "report_id": ""
-  },
   {
    "id": "c2fbde30b943b725",
    "title": "美的集团，历史新高；688130，20cm跌停",
@@ -987,40 +968,6 @@
    "score": 25,
    "summary": "其中，贵州茅台、伊利股份两大消费龙头将派发中期现金红利，合计金额约346亿元，占据下周“红包雨”的绝对大头。 　　贵州茅台拔头筹，320亿元下周到账 　　作为A股市场的“股王”，贵州茅台将于下周实施2026年中期权益分派。",
    "url": "https://finance.eastmoney.com/a/202612133954305646.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "ef035443ac2f01a0",
-   "title": "沃格光电:江西沃格光电集团股份有限公司关于2025年员工持股计划首次授予部分第一个锁定期解锁股份完成非交易过户的公告",
-   "stock_code": "603773",
-   "stock_name": "沃格光电",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "员工持股计划",
-   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612111832624129.html",
-   "has_report": true,
-   "report_id": "CN-603773-2026-11-07"
-  },
-  {
-   "id": "479f7049ded3d6b9",
-   "title": "贵州茅台:贵州茅台2026年中期权益分派实施公告",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "分配方案实施",
-   "url": "https://data.eastmoney.com/notices/detail/600519/AN202612111832628858.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2109,74 +2056,6 @@
    "score": 0,
    "summary": "截至12月10日收盘，主动ETF持仓市值TOP6排名均维持上周（截至12月3日，下同）的格局，榜首贵州茅台被7只产品合计持股5.16亿元，较上周回升0.53亿元；11只产品集中持有美的集团，持股市值3.49亿元较上周减少0.3亿元；招商银行、中际旭创、药明康德和宁德时代排名和持仓产品数量维持不变",
    "url": "https://finance.eastmoney.com/a/202612133954280059.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "c34a406427b850b6",
-   "title": "元旦临近大消费板块炙热 高股息股走强",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "高股息蓝筹股本周集体走强，龙头贵州茅台自9月见底后持续走高，月线连收3阳，本周五更是创出年内新高（复权，下同），其间累计大涨逾24%。 　　成都银行、隆鑫通用、永新股份、羚锐制药等高股息股本周股价均创出历史新高，江河集团、雅戈尔、唐山港、海信视像等则创十多年新高。",
-   "url": "https://finance.eastmoney.com/a/202612123953936454.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "31f0da1eec8a1c65",
-   "title": "昨夜今晨重大事件汇总",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "2.32%，法国CAC40指数跌1.4%，英国富时100指数跌1.69%； 　　【公司新闻】 　　①马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍； 　　②OpenAI据悉寻求最早于2027年初IPO； 　　③晶华微：公司股票可能被实施重大违法强制退市； 　　④贵州茅台",
-   "url": "https://finance.eastmoney.com/a/202612123954146661.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "7e6ef5fe6a070205",
-   "title": "贺宛男：央视50指数 弱市里的“稳市”样本",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "如家电板块中的美的集团，食品板块中的伊利股份，交运板块中的上港集团，白酒板块中的贵州茅台等。",
-   "url": "https://stock.eastmoney.com/a/202612123954214712.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "ce07bca281689d31",
-   "title": "年内68只沪深新股首日零破发：59只上市当天股价翻倍，联讯仪器7个月涨超1000%",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-12",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "上市第5个交易日，股价破千元，6月25日盘中市值逼近2900亿元，一度取代贵州茅台成为A股“第一高价股”。 　　此后数月，联讯仪器股价经历了剧烈波动。很长一段时间内，股价在1000元至1700元区间反复震荡。进入9月后，股价持续回落，至12月中旬较前期高点腰斩。",
-   "url": "https://finance.eastmoney.com/a/202612123954228480.html",
    "has_report": false,
    "report_id": ""
   }
