@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 08:40",
+ "generated_at": "2026-12-21 09:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 117,
+ "total": 136,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -93,6 +93,23 @@
    "score": 85,
    "summary": "四季度以来，市场继续调整，沪深300指数下跌8.44%、创业板指下跌26.10%；基金三季度末前十大重仓股均逆势收获正收益，山西汾酒、贵州茅台涨幅超20%，陕西煤业涨幅超10%。 　　复盘全年走势，二季度的大幅跑输并未驱动基金经理推翻原有框架。",
    "url": "https://finance.eastmoney.com/a/202612143954453622.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9c6c704a9ab8f9cb",
+   "title": "周跌2.7%！白酒指数结束周线三连阳，伊力特等成分股本周下跌约5%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "板块内，仅洋河股份和贵州茅台实现上涨；而古井贡酒、皇台酒业、酒鬼酒以及伊力特周跌幅在5%左右，回调幅度相对较大。 　　《每日经济新闻·将进酒》记者注意到，白酒两大龙头贵州茅台和五粮液双双召开大会，定调积极。",
+   "url": "https://finance.eastmoney.com/a/202612203959855214.html",
    "has_report": false,
    "report_id": ""
   },
@@ -410,6 +427,91 @@
    "report_id": ""
   },
   {
+   "id": "7eecbee7bd5d38bf",
+   "title": "消费股逆袭 公募基金积极研判板块机会",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "汇丰晋信消费红利的涨幅紧随其后，净值增长率约为27%，该基金前十大重仓股中有伊利股份、贵州茅台、格力电器等多只消费股。",
+   "url": "https://finance.eastmoney.com/a/202612213959964915.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "48eee769d735436d",
+   "title": "十年年化超11%、最大回撤40% 拆解易方达平稳增长为何“涨多跌少”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "2016年以来的43个季度报告期中，东山精密、胜宏科技各出现19期，五粮液、华贸物流各13期，巨化股份12期，贵州茅台出现10期，标的以细分行业龙头为主，在大、中、小盘个股上均取得超额收益。 　　三是风险控制。",
+   "url": "https://stock.eastmoney.com/a/202612213959934166.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b0302d4e696c48e6",
+   "title": "渠道转型、授权合作、代售赛马、合规经营，茅台“三场会议”提前释放2027年战略信号",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "先是12月14日，在2026年贵州茅台酒市场工作会上，茅台集团党委书记、董事长陈华把2027年市场化改革的主题定了下来——全面推进渠道转型，实现服务跃升。",
+   "url": "https://finance.eastmoney.com/a/202612203959819598.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "34465df2e46bb0e2",
+   "title": "赖茅酒（臻信）新品正式登陆i茅台",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "12月19日晚间，贵州茅台旗下赖茅官微发布消息，53%vol 500ml赖茅酒（臻信）新品正式发布。据了解，该产品已同步上线i茅台以及赖茅抖音、天猫、京东等电商官方旗舰店，官方零售指导价为458元/瓶。",
+   "url": "https://finance.eastmoney.com/a/202612193959786276.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c53e7afe74e1c551",
+   "title": "白酒产业加速“向C”转型 宜宾定下3000亿元产区目标",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "当天，大会开幕式以“美好酿造，美酒向C·宜宾报告（2027）”为核心议题，宜宾市市长杜海洋、中国酒业协会理事长宋书玉、五粮液董事长邓敏、贵州茅台董事长陈华、泸州老窖董事长刘淼、郎酒董事长汪俊林等出席现场会议，业内普遍认为白酒行业增长逻辑正从渠道推动转向消费拉动。",
+   "url": "https://finance.eastmoney.com/a/202612193959770687.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "82039ab4bf95eefd",
    "title": "半数主动ETF跑出超额收益 主动管理效果初见分晓",
    "stock_code": "600519",
@@ -627,6 +729,23 @@
    "score": 30,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612143954602055.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f0de4a6684943767",
+   "title": "10派31.25元、10派7元！A股大手笔分红，就在下周",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台：微信公众号12月19日消息，12月14日，2026年贵州茅台酒市场工作会在会议中心召开。会议要求，要紧紧锚定渠道协同、服务跃升两大方向，聚焦重点攻坚，切实提升精细化运营水平和市场化运营质效。",
+   "url": "https://finance.eastmoney.com/a/202612203959801452.html",
    "has_report": false,
    "report_id": ""
   },
@@ -933,6 +1052,210 @@
    "score": 25,
    "summary": "至此，A股千元股仅剩贵州茅台1只，上一次出现这一局面是在11月26日，距今12个交易日。 　　注：A股股价排行榜（截至12月14日收盘） 　　寒武纪再收千元下方，融资客近期回流增持 　　8月以来，寒武纪股价持续于千元关口上下反复震荡。",
    "url": "https://finance.eastmoney.com/a/202612143954759512.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "01d6e08a753a9e1c",
+   "title": "主动ETF十大重仓股 美的集团、中际旭创获加仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612213959993539.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dbc175450536ef09",
+   "title": "红利低波“换血” 消费板块成份股数量翻倍！18只高股息潜力股出炉",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "根据新浪财经“酒价内参”数据，截至12月19日，飞天茅台终端成交均价1758元/瓶，较近期低点（12月3日为1750元/瓶）提升8元/瓶，而贵州茅台今年以来已多次上调核心产品价格。",
+   "url": "https://finance.eastmoney.com/a/202612213959964263.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7910e59a18f72c6a",
+   "title": "茅台近期举行的三场会议，提前释放哪些2027年战略信号？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "距离年度渠道商大会越来越近，贵州茅台已经连开三场重磅会议。 　　先是12月14日，在2026年贵州茅台酒市场工作会上，茅台集团党委书记、董事长陈华把2027年市场化改革的主题定了下来：全面推进渠道转型，实现服务跃升。 　　茅台集团党委书记、董事长陈华。",
+   "url": "https://finance.eastmoney.com/a/202612203959869736.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b1a76bb59f17399f",
+   "title": "茅台集团：2027年代售模式实施“赛马”机制 配套“超额累进激励”佣金制度",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月19日，贵州茅台微信公号同时披露了于12月14日召开的2026年贵州茅台酒市场工作会（下称“市场工作会”）相关信息。",
+   "url": "https://finance.eastmoney.com/a/202612203959826039.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cc34889d0f72c91f",
+   "title": "主动ETF总规模降至210亿元，这只产品逆势吸金1.36亿元 | 主动ETF周报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "具体来看，截至12月17日收盘，主动ETF持仓市值TOP5排名均维持上周（截至12月17日，下同）的格局，榜首贵州茅台持股市值合计4.2亿元，较上周下降0.96亿元，持有产品数减少1只至6只；12只产品集中持有美的集团，持股市值3.33亿元较上周减少0.16亿元；招商银行、中际旭创和药明康德排名维持不变",
+   "url": "https://stock.eastmoney.com/a/202612203959813240.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a85297523cdba35d",
+   "title": "新华财经早报：12月20日",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-20",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "（新华财经） 　　12月19日，贵州茅台官微消息，近日，2026年贵州茅台酒市场工作会召开，系统复盘今年市场化改革成效。会议强调，2027年市场化改革主题为“全面推进渠道转型，实现服务跃升”，要坚定市场化改革的信心与决心，把精细化运营贯穿市场化改革的全过程，用心打磨各项服务举措。",
+   "url": "https://finance.eastmoney.com/a/202612203959802980.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ecda9ce521df3078",
+   "title": "贵州茅台：2027年全面推进渠道转型",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "人民财讯12月19日电，12月19日，贵州茅台(600519)官微消息，近日，2026年贵州茅台酒市场工作会召开，系统复盘今年市场化改革成效。",
+   "url": "https://finance.eastmoney.com/a/202612193959788985.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d55e9743e2f1a9b7",
+   "title": "消费行情年末再起，有消费基金却先撤了",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "值得一提的是，鹏扬消费主题成立于三年前的12月26日，同前述国寿安保品质消费类似，该基金也是一只消费主题产品，截至今年三季度，其重仓股名单中包括了贵州茅台、牧原股份、安井食品等，因此11月份以来逆势上涨约10%。",
+   "url": "https://finance.eastmoney.com/a/202612193959763686.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7e37af1bbeb5af44",
+   "title": "贵州茅台酒六省区渠道商座谈会召开",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "会议深入分析了行业形势、消费趋势、市场态势，系统解读了贵州茅台酒2027年市场政策，围绕渠道转型、代售模式、市场运营等内容，全面阐述新一年营销思路、政策导向与重点工作，对渠道商关切的市场支持、考核机制、产品投放等问题作出清晰回应。",
+   "url": "https://finance.eastmoney.com/a/202612193959756888.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a75dd5e37517dbc4",
+   "title": "2026年贵州茅台酒市场工作会召开",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月14日，2026年贵州茅台酒市场工作会在会议中心召开，系统复盘今年市场化改革成效，进一步统一思想，为明年更好开展茅台酒市场工作打好基础、凝聚合力。 　　茅台集团党委书记、董事长陈华出席会议并讲话，党委副书记、总经理王莉主持会议，集团及股份公司领导张贵超、张旭参加。",
+   "url": "https://finance.eastmoney.com/a/202612193959756992.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dbb951bb0d83ea55",
+   "title": "贵州茅台：把市场稳定作为2027年工作的重中之重 保持渠道低库存、动销顺畅的良性态势",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台消息，12月14日，2026年贵州茅台酒市场工作会在会议中心召开。会议要求，要紧紧锚定渠道协同、服务跃升两大方向，聚焦重点攻坚，切实提升精细化运营水平和市场化运营质效。",
+   "url": "https://finance.eastmoney.com/a/202612193959752180.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a0a406bb45a276bc",
+   "title": "光模块反弹，主力资金集中抢筹“易中天”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-19",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台本周遭净流出 　　主力资金净流出方面，本周，贵州茅台遭到主力资金净流出6.46亿元，位居主力资金净流出榜第十位。 本周主力资金净流出金额前十股票 　　两只计算机行业个股占据净流出榜前两位。",
+   "url": "https://finance.eastmoney.com/a/202612193959752077.html",
    "has_report": false,
    "report_id": ""
   },
