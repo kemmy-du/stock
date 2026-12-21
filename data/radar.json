@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 12:11",
+ "generated_at": "2026-12-21 12:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 140,
+ "total": 141,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -492,6 +492,23 @@
    "score": 30,
    "summary": "2016年以来的43个季度报告期中，东山精密、胜宏科技各出现19期，五粮液、华贸物流各13期，巨化股份12期，贵州茅台出现10期，标的以细分行业龙头为主，在大、中、小盘个股上均取得超额收益。 　　三是风险控制。",
    "url": "https://stock.eastmoney.com/a/202612213959934166.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "17ff1490522ecbd7",
+   "title": "会稽山新任总经理，立下年增20%“军令状”｜观酒周报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "企业动态 　　茅台市场工作会：明年将推行社会渠道授权合作代售模式将实施“赛马”机制 　　12月14日，茅台举行了2026年贵州茅台酒市场工作会。会上披露，2027年茅台将以“平等、互利、公平、透明”原则，实施社会渠道授权合作运营。",
+   "url": "https://finance.eastmoney.com/a/202612213960110811.html",
    "has_report": false,
    "report_id": ""
   },
