@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 17:12",
+ "generated_at": "2026-12-21 17:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 143,
+ "total": 144,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -1206,6 +1206,23 @@
    "score": 0,
    "summary": "热门成分股多数飘绿：五粮液、温氏股份、海天味业、安井食品跌超1%，贵州茅台、伊利股份、山西汾酒、泸州老窖微跌（成分股仅做展示，不作为个股推介）。 　　聚焦新消费的港股通消费ETF汇添富（159268）标的指数回调近1%，近5日有2日获净流入。",
    "url": "https://stock.eastmoney.com/a/202612213960208916.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6890d82befcd108a",
+   "title": "33股特大单净流入资金超2亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "688256 寒武纪 916.45 -2.51 -7.37 电子 600036 招商银行 42.52 -0.61 -4.98 银行 688981 中芯国际 117.25 -2.41 -4.88 电子 688041 海光信息 189.22 -3.95 -4.31 电子 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612213960284229.html",
    "has_report": false,
    "report_id": ""
   },
