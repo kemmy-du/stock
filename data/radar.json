@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 09:10",
+ "generated_at": "2026-12-21 09:40",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 136,
+ "total": 138,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -298,6 +298,24 @@
    "score": 60,
    "summary": "此外，今天寒武纪股价跌破千元，A股市场仅剩贵州茅台这一只千元股，而今年A股新诞生了多只千元股，半年时间不到，这些公司的股价都回到了三位数。",
    "url": "https://finance.eastmoney.com/a/202612143954680013.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8c1de55bddd02750",
+   "title": "主动ETF最新持仓：贵州茅台稳居重仓榜首，中国广核获大幅增持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.19亿元、3.49亿元、2.75亿元。 　　贵州茅台是A股白酒龙头企业。华创证券研报指出，公司中期分红金额创新高兑现承诺，重视股东回报，长期主义一以贯之。",
+   "url": "https://finance.eastmoney.com/a/202612213960012478.html",
    "has_report": false,
    "report_id": ""
   },
@@ -729,6 +747,23 @@
    "score": 30,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612143954602055.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4779e2a5c8c3e802",
+   "title": "上周五尾盘宽基ETF放量，沪深300ETF单日净流入108亿！沪深300指数最新ERP超6%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "消息面上，四季度以来，沪深300指数权重股贵州茅台、宁德时代、工商银行等中期分红相继落地，显示头部公司重视股东回报。其中，贵州茅台派现约320.02亿元，为其启动中期分红以来金额最高的一次。",
+   "url": "https://stock.eastmoney.com/a/202612213960001362.html",
    "has_report": false,
    "report_id": ""
   },
