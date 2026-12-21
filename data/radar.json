@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21 16:11",
+ "generated_at": "2026-12-21 16:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 142,
+ "total": 143,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -110,6 +110,23 @@
    "score": 60,
    "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
    "url": "https://stock.eastmoney.com/a/202612213960018696.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dc78f44b2951efc8",
+   "title": "超级品牌概念下跌0.10%，主力资金净流出32股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-21",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "0.13 财税数字化 6.02 海南自贸区 0.14 数字水印 5.99 养鸡 0.17 网络安全 5.86 黄金概念 0.17 　　资金面上看，今日超级品牌概念板块获主力资金净流出8.33亿元，其中，32股获主力资金净流出，5股主力资金净流出超5000万元，净流出资金居首的是贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612213960252877.html",
    "has_report": false,
    "report_id": ""
   },
