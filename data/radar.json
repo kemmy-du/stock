@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 10:12",
+ "generated_at": "2026-12-22 10:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 107,
+ "total": 108,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -981,6 +981,23 @@
    "score": 0,
    "summary": "在产品特点与成分股配置方面，指数前十大成分股为中际旭创、贵州茅台、宁德时代、中国平安、新易盛、招商银行、紫金矿业、药明康德、美的集团、长江电力。这些标的汇聚了通信电子、高端制造、新能源、大消费、金融服务、有色金属及公用事业等核心领域的领军企业，兼备成长弹性与防御属性。",
    "url": "https://stock.eastmoney.com/a/202612223961077689.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "390f3e0faa1d88e1",
+   "title": "东鹏饮料涨超3%，食品饮料ETF华夏（515170）盘中成交额同类第一",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "权重股方面，贵州茅台、五粮液、安琪酵母、伊利股份、山西汾酒等均小幅上涨。 　　消息面上，个股方面：东鹏饮料公布，于2026年12月21日，董事会决议批准建议采纳H股股份奖励计划。",
+   "url": "https://stock.eastmoney.com/a/202612223961116932.html",
    "has_report": false,
    "report_id": ""
   },
