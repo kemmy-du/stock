@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 10:42",
+ "generated_at": "2026-12-22 11:12",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 108,
+ "total": 111,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -998,6 +998,57 @@
    "score": 0,
    "summary": "权重股方面，贵州茅台、五粮液、安琪酵母、伊利股份、山西汾酒等均小幅上涨。 　　消息面上，个股方面：东鹏饮料公布，于2026年12月21日，董事会决议批准建议采纳H股股份奖励计划。",
    "url": "https://stock.eastmoney.com/a/202612223961116932.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d82b5d0a3a0839b0",
+   "title": "明确把实施扩大内需战略和就业优先战略摆在突出位置！食品饮料ETF天弘（159736）标的指数盘中逆市涨0.76%，成交额和换手率均为同标的第一",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料ETF天弘（159736）紧密跟踪CS食品饮指数，其行业配置主要包括白酒Ⅱ（42.22%）、饮料乳品（20.57%）、调味发酵品Ⅱ（11.93%）等，前五大成分股为伊利股份、贵州茅台、五粮液、山西汾酒、海天味业。",
+   "url": "https://stock.eastmoney.com/a/202612223961134734.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0d58c1ddf2a13835",
+   "title": "消费内部分化值得关注，消费ETF华夏（510630）早盘震荡攀升",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612223961129483.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "325d2658540aec61",
+   "title": "食品饮料板块四季度以来大幅跑赢电子通信，“红利”资产扩圈至白酒、乳品、软饮料等品种",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "相较纯酒ETF，食品饮料ETF华夏（515170.SH）更聚焦一二线白酒龙头，如贵州茅台、泸州老窖、山西汾酒等，同时还覆盖了大众食品龙头，如伊利股份、海天味业、东鹏饮料、安琪酵母等，兼顾全面、均衡。",
+   "url": "https://stock.eastmoney.com/a/202612223961128048.html",
    "has_report": false,
    "report_id": ""
   },
