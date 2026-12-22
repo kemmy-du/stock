@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 07:42",
+ "generated_at": "2026-12-22 08:12",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 101,
+ "total": 102,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -227,6 +227,23 @@
    "score": 60,
    "summary": "拓维信息净流出居首，金额超2.2亿元，美的集团、中国长城、贵州茅台等尾盘净流出居前。 　　拓维信息此前被认定为华为算力概念龙头，11月26日至12月8日期间累计上涨超86%，之后股价大幅回调，近5个交易日累计下跌超26%。",
    "url": "https://finance.eastmoney.com/a/202612153955865684.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a919f7230ad9da0f",
+   "title": "年末分红与回购增持齐升温 A股上市公司持续释放回报信号",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。多位受访人士告诉记者，四季度分红密集兑现，既直接体现了前三季度的经营成果，也有助于稳定市场对上市公司派息连续性的预期。",
+   "url": "https://finance.eastmoney.com/a/202612223960755048.html",
    "has_report": false,
    "report_id": ""
   },
