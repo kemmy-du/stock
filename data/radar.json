@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 15:43",
+ "generated_at": "2026-12-22 16:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 117,
+ "total": 118,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -675,6 +675,23 @@
    "score": 25,
    "summary": "消息面上，临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，包括贵州茅台等行业头部公司。四季度分红密集兑现直接体现前三季度经营成果，有助于稳定市场对派息连续性的预期。",
    "url": "https://stock.eastmoney.com/a/202612223961098784.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "33ed4694ca25dfb9",
+   "title": "603293，尾盘封板！多只股票，获资金大幅流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台获得近15亿元主力资金净流入，海能达获得逾12亿元净流入，太极股份获得逾10亿元净流入，兆威机电获得逾8亿元净流入，锋龙股份、荣联科技也均获得超7亿元净流入。 　　汽配股今日表现相对活跃，板块指数放量创反弹以来新高。",
+   "url": "https://finance.eastmoney.com/a/202612223961238595.html",
    "has_report": false,
    "report_id": ""
   },
