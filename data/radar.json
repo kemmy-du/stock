@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 11:12",
+ "generated_at": "2026-12-22 11:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 111,
+ "total": 112,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -1049,6 +1049,23 @@
    "score": 0,
    "summary": "相较纯酒ETF，食品饮料ETF华夏（515170.SH）更聚焦一二线白酒龙头，如贵州茅台、泸州老窖、山西汾酒等，同时还覆盖了大众食品龙头，如伊利股份、海天味业、东鹏饮料、安琪酵母等，兼顾全面、均衡。",
    "url": "https://stock.eastmoney.com/a/202612223961128048.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "aa72711f91e1db92",
+   "title": "扩内需再加码！食品饮料板块走强 多股获融资客抢筹(名单)",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中，*ST田野、*ST福成、ST嘉必优3股均跌逾70%；贵州茅台、伊利股份等13股回撤不足10%，表现出较强抗跌性。",
+   "url": "https://finance.eastmoney.com/a/202612223961144623.html",
    "has_report": false,
    "report_id": ""
   },
