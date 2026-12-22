@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 01:46",
+ "generated_at": "2026-12-23 02:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 105,
+ "total": 107,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -259,6 +259,24 @@
    "score": 60,
    "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1514.02元，下跌0.72%，其次是寒武纪、源杰科技等，最新收盘价分别为949.50元、816.00元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨0.97%，跑赢沪指1.12个百分点。",
    "url": "https://finance.eastmoney.com/a/202612163956945055.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6a4b2e53978c66c4",
+   "title": "上市公司中期分红进入集中实施窗口期",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "例如，12月11日，贵州茅台发布公告显示，本次利润分配以方案实施前公司总股本约12.5亿股为基数，每股派发现金红利25.6元（含税），合计派发现金红利约320.02亿元。",
+   "url": "https://finance.eastmoney.com/a/202612233961624876.html",
    "has_report": false,
    "report_id": ""
   },
@@ -908,6 +926,23 @@
    "score": 25,
    "summary": "即便白酒行业进入下行周期，贵州茅台的股价仍长期守在千元上方。 　　支撑贵州茅台股价表现的，是公司难以替代的品牌壁垒、充裕的经营性现金流与持续分红能力，业绩波动远小于科技成长股。",
    "url": "https://finance.eastmoney.com/a/202612163957074773.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "acdb02c32fb6d181",
+   "title": "首批主动ETF上市满月 半数产品实现超额收益 透明运作支撑价值成长",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "例如，万得数据显示，截至12月22日，均衡主动ETF华宝的前十大重仓股（按PCF披露信息估算，下同）包括贵州茅台、美的集团，也包括新易盛、药明康德等；均衡智选主动ETF汇添富的前十大重仓股中，既出现了长江电力、格力电器，也出现了中际旭创等。",
+   "url": "https://finance.eastmoney.com/a/202612233961622258.html",
    "has_report": false,
    "report_id": ""
   },
