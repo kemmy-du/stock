@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 14:13",
+ "generated_at": "2026-12-22 14:43",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 114,
+ "total": 116,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -1100,6 +1100,40 @@
    "score": 0,
    "summary": "具体到个股来看，海能达、太极股份、贵州茅台获净流入12.53亿元、7.93亿元、7.19亿元。 　　净流出方面，华胜天成、常山北明、新易盛遭抛售12.00亿元、7.83亿元、7.77亿元。",
    "url": "https://stock.eastmoney.com/a/202612223961162176.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ecc375a6e87fe61f",
+   "title": "沪深北三市半日成交8741亿元 食品饮料、石油石化、银行涨幅居前",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中，中国石油以2.03%的涨幅居首，建设银行涨1.14%，贵州茅台涨1.09%。 图片来源：万得数据 　　从杠杆资金面看，截至12月21日，沪深北三市融资融券余额合计22315.53亿元，较前一交易日增加55.13亿元。",
+   "url": "https://finance.eastmoney.com/a/202612223961198915.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8e342eab51dcb093",
+   "title": "贵州茅台半日涨超1%，食品饮料ETF华夏（515170）盘中估算持仓贵州茅台19%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中，东鹏饮料涨超4%，贵州茅台涨超1%，泸州老窖、山西汾酒等跟涨。 　　消息面上，12月14日贵州茅台召开市场工作会议，明确2027年稳定的工作基调，并将“全面推进渠道转型，实现服务跃升”作为2027年市场化改革的核心主题。",
+   "url": "https://stock.eastmoney.com/a/202612223961202718.html",
    "has_report": false,
    "report_id": ""
   },
