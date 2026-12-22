@@ -1,10 +1,27 @@
 {
- "generated_at": "2026-12-22 16:13",
+ "generated_at": "2026-12-22 16:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 118,
+ "total": 122,
  "items": [
+  {
+   "id": "b44ad5d71c860ffd",
+   "title": "光刻机概念股大幅拉升涨停，千亿PCB龙头跌停，联讯仪器、源杰科技、新易盛、天孚通信等下挫",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 230,
+   "summary": "白酒股逆市拉升，皇台酒业涨超7%，泸州酒窖涨超3%，迎驾贡酒、贵州茅台等多股上涨。 　　海南自贸概念回暖，海汽集团3天2板，凯撒旅业3连板；稀土英洛华涨停。",
+   "url": "https://finance.eastmoney.com/a/202612223961274375.html",
+   "has_report": false,
+   "report_id": ""
+  },
   {
    "id": "c2fbde30b943b725",
    "title": "美的集团，历史新高；688130，20cm跌停",
@@ -21,6 +38,24 @@
    "score": 225,
    "summary": "另外，贵州茅台涨超1%，股价刷新年内新高。 　　12月14日，财政部、海关总署、税务总局对外发布公告，明确自2027年1月1日起，调整消费税部分应税消费品征收环节、税目、税率。",
    "url": "https://finance.eastmoney.com/a/202612153955585474.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "31a26b4f76c1d780",
+   "title": "尾盘异动！603293，急拉封涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "突发",
+    "公告"
+   ],
+   "score": 185,
+   "summary": "贵州茅台获得近15亿元主力资金净流入，海能达获得逾12亿元净流入，太极股份获得逾10亿元净流入，兆威机电获得逾8亿元净流入，锋龙股份、荣联科技也均获得超7亿元净流入。 　　汽配股今日表现相对活跃，板块指数放量创反弹以来新高。",
+   "url": "https://finance.eastmoney.com/a/202612223961262971.html",
    "has_report": false,
    "report_id": ""
   },
@@ -73,6 +108,23 @@
    "score": 60,
    "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
    "url": "https://stock.eastmoney.com/a/202612223961050097.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "bed73ba28217ec40",
+   "title": "深沪北百元股数量达152只，电子行业占比最高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1530.00元，上涨1.94%，其次是寒武纪、宇树科技等，最新收盘价分别为900.00元、698.00元。 　　市场表现方面，收盘股价超百元股中，今日平均下跌3.74%，跑输沪指3.16个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612223961289654.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1168,6 +1220,23 @@
    "score": 0,
    "summary": "个股方面，皇台酒业涨超8%，泸州老窖涨超4%，迎驾贡酒涨超3%，山西汾酒、酒鬼酒涨超2%，古井贡酒、五粮液、贵州茅台、酒鬼酒、金种子酒等涨超1%。",
    "url": "https://stock.eastmoney.com/a/202612223961224879.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5fa010a77f72a34a",
+   "title": "沪指勉强收于3600点上方，食品饮料板块为何逆市领涨全市场？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "估值角度来看，食品饮料ETF华夏（515170.SH）成分股贵州茅台、伊利股份、山西汾酒、东鹏饮料、青岛啤酒等滚动市盈率均低于30倍；股息率方面，成分股山西汾酒、泸州老窖、东鹏饮料等个股最新股息率均超过4%，承德露露、重庆啤酒等股息率超5%。",
+   "url": "https://stock.eastmoney.com/a/202612223961268269.html",
    "has_report": false,
    "report_id": ""
   },
