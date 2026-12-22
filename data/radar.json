@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 20:14",
+ "generated_at": "2026-12-22 20:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 128,
+ "total": 129,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1373,6 +1373,23 @@
    "score": 0,
    "summary": "2026年4月17日，源杰科技收盘报1445元/股（不复权），超过贵州茅台成为A股股价最高的公司，成为新晋“股王”。截至12月22日收盘，源杰科技报696.60元/股（前复权）。",
    "url": "https://finance.eastmoney.com/a/202612223961433180.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "09325440eba95443",
+   "title": "食品饮料四季度以来领涨申万一级行业",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股方面，四季度以来皇台酒业累计上涨47.46%，居板块首位，山西汾酒、巴比食品涨幅均超30%，青岛食品、青海春天、伊利股份、ST交昂、泸州老窖、天味食品涨幅均超25%，贵州茅台等个股涨幅超20%。",
+   "url": "https://finance.eastmoney.com/a/202612223961450824.html",
    "has_report": false,
    "report_id": ""
   },
