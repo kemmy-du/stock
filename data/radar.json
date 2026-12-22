@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 19:44",
+ "generated_at": "2026-12-22 20:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 127,
+ "total": 128,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1356,6 +1356,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；药明康德和寒武纪分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；宁德时代和北方华创分居二、三位。",
    "url": "https://finance.eastmoney.com/a/202612223961339893.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2512aa5955a398bd",
+   "title": "688498，斩获24.6亿元大单！公司曾是A股“股王”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年4月17日，源杰科技收盘报1445元/股（不复权），超过贵州茅台成为A股股价最高的公司，成为新晋“股王”。截至12月22日收盘，源杰科技报696.60元/股（前复权）。",
+   "url": "https://finance.eastmoney.com/a/202612223961433180.html",
    "has_report": false,
    "report_id": ""
   },
