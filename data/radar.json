@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 17:14",
+ "generated_at": "2026-12-22 17:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 124,
+ "total": 125,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1305,6 +1305,23 @@
    "score": 0,
    "summary": "白酒股尾盘拉升 　　今日临近尾盘，白酒股走强，皇台酒业涨近8%，贵州茅台涨近2%。 　　天风证券研报认为，三季度白酒板块营收利润降幅环比均有收窄，后续收窄趋势有望持续。叠加白酒近期迎来阶段性逼空行情，板块关注度边际提升，建议加强对未来有转正预期的弹性个股的关注。",
    "url": "https://finance.eastmoney.com/a/202612223961312817.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d56d6ae344ce9ec5",
+   "title": "【焦点复盘】科创50四连阴创月内新低，全市场超4400股飘绿，网络安全概念大面积退潮",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "大消费板块盘中逆势活跃，其中食品股大放异彩，来伊份晋级2连板，良品铺子、日辰股份、安记食品封板，泸州老窖、酒鬼酒、迎驾贡酒等多只白酒股午后逆势大涨，贵州茅台也再度向上逼近年内高点。",
+   "url": "https://finance.eastmoney.com/a/202612223961317939.html",
    "has_report": false,
    "report_id": ""
   },
