@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 21:45",
+ "generated_at": "2026-12-22 22:15",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 129,
+ "total": 130,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -812,6 +812,23 @@
    "score": 25,
    "summary": "消息面上，第一大权重贵州茅台涨1.83%领衔，是今日指数走强的直接拉动。贵州茅台12月18日发放2026年中期现金红利320.02亿元、每股派现25.60元，除息日股价上涨意味着市场对高分红资产的承接意愿较强。",
    "url": "https://stock.eastmoney.com/a/202612223961401512.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dea89582d4e24d52",
+   "title": "首批主动ETF上市满月：超半数跑出超额，持仓调整分化",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "减持集中在前期较高位的权重股，贵州茅台被7只产品减持，中国神华、中国石油等普遍被减配。银行股内部出现分化，江苏银行持股数量减少，光大银行、沪农商行、成都银行则获增配。",
+   "url": "https://finance.eastmoney.com/a/202612223961557217.html",
    "has_report": false,
    "report_id": ""
   },
