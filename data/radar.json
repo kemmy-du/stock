@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-22 09:12",
+ "generated_at": "2026-12-22 09:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 102,
+ "total": 106,
  "items": [
   {
    "id": "c2fbde30b943b725",
@@ -56,6 +56,23 @@
    "score": 100,
    "summary": "贵州茅台也立即行动起来。据了解，灾害发生后，贵州茅台决定向甘肃省慈善联合总会捐赠1000万元现金，用于支持甘肃会宁抗震救灾各项工作。",
    "url": "https://finance.eastmoney.com/a/202612153955935447.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f54a5ad22174ca4d",
+   "title": "上证180指数下跌0.31%，上证180ETF平安(530280)成分股方面涨跌互现，三六零领涨10.05%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
+   "url": "https://stock.eastmoney.com/a/202612223961050097.html",
    "has_report": false,
    "report_id": ""
   },
@@ -628,6 +645,23 @@
    "report_id": ""
   },
   {
+   "id": "5ca4d419d7196f52",
+   "title": "主动ETF最新持仓：药明康德升至第四，信达地产获大幅增持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "华创证券研报指出，贵州茅台是白酒行业龙头，股东回报体系持续完善。",
+   "url": "https://finance.eastmoney.com/a/202612223961052325.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "4779e2a5c8c3e802",
    "title": "上周五尾盘宽基ETF放量，沪深300ETF单日净流入108亿！沪深300指数最新ERP超6%",
    "stock_code": "600519",
@@ -896,6 +930,40 @@
    "score": 25,
    "summary": "此后升势不减，4月17日，公司以1445元/股（除权前口径）的收盘价超越贵州茅台，登顶A股第一高价股，成为新晋“股王”；6月23日，公司股价盘中触及1967.01元/股的历史高点。",
    "url": "https://finance.eastmoney.com/a/202612153955941447.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "74bdd35c5f52109d",
+   "title": "沪深300ETF近一周获资金净买入183.53亿元，位居全市场第一！国际投行看好沪深300明年仍有上涨空间",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "沪深300最新前十大成分股包括贵州茅台、中国平安、宁德时代、中际旭创、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪。",
+   "url": "https://stock.eastmoney.com/a/202612223961084436.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f5a7c7b5d71edf6d",
+   "title": "资金布局核心宽基资产，中证A500ETF国泰（159338）上一交易日获超6亿元资金净流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-22",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "在产品特点与成分股配置方面，指数前十大成分股为中际旭创、贵州茅台、宁德时代、中国平安、新易盛、招商银行、紫金矿业、药明康德、美的集团、长江电力。这些标的汇聚了通信电子、高端制造、新能源、大消费、金融服务、有色金属及公用事业等核心领域的领军企业，兼备成长弹性与防御属性。",
+   "url": "https://stock.eastmoney.com/a/202612223961077689.html",
    "has_report": false,
    "report_id": ""
   },
