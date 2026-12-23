@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 23:10",
+ "generated_at": "2026-12-23 23:40",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 132,
+ "total": 133,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1369,6 +1369,23 @@
    "score": 0,
    "summary": "红利股避险属性再度凸显，青岛港、华新建材续创历史新高，贵州茅台、中远海控等创出年内新高。在在市场减量博弈下，高股息资产仍容易继续得到低风偏资金抱团。",
    "url": "https://finance.eastmoney.com/a/202612233962549547.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6fd5d2ade2d31102",
+   "title": "主动ETF上市满月，基金经理如何在“明牌”中寻找超额收益？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从持仓来看，美的集团、贵州茅台、药明康德、招商银行、中国平安是主动ETF的热门持仓股。 　　目前，除部分采用量化策略的产品外，多数主动ETF持股数量在50只上下。",
+   "url": "https://money.eastmoney.com/a/202612233962648418.html",
    "has_report": false,
    "report_id": ""
   },
