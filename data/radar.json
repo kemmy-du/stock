@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 13:48",
+ "generated_at": "2026-12-23 14:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 117,
+ "total": 118,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1113,6 +1113,23 @@
    "score": 0,
    "summary": "上证50ETF华夏（510050.SH）：跟踪的上证50指数，精选沪市市值最大的50只龙头股，经过近几年指数调仓，金融、消费等传统行业权重大幅降低，目前高弹性的信息技术板块和防御的金融、消费板块均有布局，截至2026年11月30日，指数前十大权重股分别为贵州茅台、中国平安、招商银行",
    "url": "https://stock.eastmoney.com/a/202612233962221983.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "bdea74352beff331",
+   "title": "红利质量ETF鹏华(562150)标的指数涨近1%，避险情绪升温，资金聚焦高股息红利资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证全指红利质量指数(932315)前十大权重股分别为贵州茅台、电投能源、格力电器、亿联网络、东阿阿胶、三七互娱、中国铝业、海康威视、招商轮船、巨人网络，前十大权重股合计占比58.3%。",
+   "url": "https://stock.eastmoney.com/a/202612233962234654.html",
    "has_report": false,
    "report_id": ""
   },
