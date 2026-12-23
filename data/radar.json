@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 14:48",
+ "generated_at": "2026-12-23 15:19",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 119,
+ "total": 120,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1147,6 +1147,23 @@
    "score": 0,
    "summary": "12月23日，华创证券研报指出，贵州茅台（600519.SH）26年市场化改革成效兑现，27年精细化运营可更从容。公司今年破釜沉舟推进市场化改革，i茅台拓圈、价格市场化、渠道去中间化落地，飞天量价拐点确立，改革成效立竿见影。",
    "url": "https://finance.eastmoney.com/a/202612233962250372.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a9a7dbee6fc7d4dd",
+   "title": "前5大权重全部飘红！红利质量ETF招商(159209)权重贵州茅台、海康威视领衔",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "前几大权重股方面，贵州茅台涨0.46%，海康威视涨1.25%，前五大权重全部飘红。 　　消息面上，权重股集体走强与调仓后质量指标改善形成共振。",
+   "url": "https://stock.eastmoney.com/a/202612233962271267.html",
    "has_report": false,
    "report_id": ""
   },
