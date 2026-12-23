@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 13:18",
+ "generated_at": "2026-12-23 13:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 116,
+ "total": 117,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1096,6 +1096,23 @@
    "score": 0,
    "summary": "贵州茅台、伊利股份、美的集团等龙头股依然获得众多机构关注。 　　其中，美的集团近期股价创出历史新高。",
    "url": "https://finance.eastmoney.com/a/202612233962187312.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fed87aab621e16d4",
+   "title": "下半年外资机构加快调研，上证50ETF华夏（510050）近3日“吸金”超49亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "上证50ETF华夏（510050.SH）：跟踪的上证50指数，精选沪市市值最大的50只龙头股，经过近几年指数调仓，金融、消费等传统行业权重大幅降低，目前高弹性的信息技术板块和防御的金融、消费板块均有布局，截至2026年11月30日，指数前十大权重股分别为贵州茅台、中国平安、招商银行",
+   "url": "https://stock.eastmoney.com/a/202612233962221983.html",
    "has_report": false,
    "report_id": ""
   },
