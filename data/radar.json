@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 22:39",
+ "generated_at": "2026-12-23 23:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 131,
+ "total": 132,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -363,6 +363,23 @@
    "score": 55,
    "summary": "贵州茅台于12月18日发放现金红利，老百姓（603883）、兰生股份（600826）也已完成派息。新疆冠农（600251）、建霖家居（603408）、百龙创园（605016）已披露权益分派实施公告。",
    "url": "https://finance.eastmoney.com/a/202612233962407050.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1d4784129ecb5ae0",
+   "title": "11月27日以来沪市共79家公司新增披露回购计划，拟回购金额上限合计超125亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息。",
+   "url": "https://finance.eastmoney.com/a/202612233962627596.html",
    "has_report": false,
    "report_id": ""
   },
