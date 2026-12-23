@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 09:47",
+ "generated_at": "2026-12-23 10:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 112,
+ "total": 113,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -311,6 +311,23 @@
    "score": 55,
    "summary": "重点酒企资本开支普遍收缩，贵州茅台、山西汾酒分红保障相对较强。机构表示，在低基数效应下，2027年酒企业绩有望逐步修复。 　　此外，部分细分行业已经出现供需改善信号。",
    "url": "https://finance.eastmoney.com/a/202612233961994468.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "639c9e880de16eb5",
+   "title": "壹评级：贵州茅台推进代售机制改革，看好业绩稳健向上",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "第一财经“壹评级”认为，此次代售激励制度的优化，有助于促进2027年非标茅台放量，从而支撑贵州茅台业绩稳步向上。",
+   "url": "https://finance.eastmoney.com/a/202612233962124887.html",
    "has_report": false,
    "report_id": ""
   },
