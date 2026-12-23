@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 01:40",
+ "generated_at": "2026-12-24 02:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 115,
+ "total": 116,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -636,6 +636,23 @@
    "score": 30,
    "summary": "截至12月16日，18只产品持仓样本小幅增加，前十大重仓集中度小幅下降；贵州茅台、中国神华等部分大盘权重股配置降低，医药、军工及中小市值方向则获得加仓。上市以来，多只主动ETF通过扩围、分散和结构微调优化组合跑出超额收益，量化等特色产品也展现出策略迭代优势。",
    "url": "https://stock.eastmoney.com/a/202612173958050812.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e8bf46f6f43a7b53",
+   "title": "A股红利资产获资金抱团 机构：对跨年行情保持信心与耐心",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台昨日收涨，股价盘中最高涨至1539.75元/股，创年内新高。12月18日，贵州茅台2026年中期现金分红正式落地，公司向全体股东每10股派发现金红利256元（含税），合计派现320.02亿元，创公司中期分红历史新高。",
+   "url": "https://bank.eastmoney.com/a/202612243962678653.html",
    "has_report": false,
    "report_id": ""
   },
