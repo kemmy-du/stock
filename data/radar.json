@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 10:17",
+ "generated_at": "2026-12-23 10:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 113,
+ "total": 115,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -418,6 +418,23 @@
    "url": "https://finance.eastmoney.com/a/202612163957154781.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "63ebc2cd805ac821",
+   "title": "酒ETF昨日领涨，机构看好茅台批价有望上行丨ETF基金日报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "融券卖出额前10详情见下表： 　　三、机构观点 　　华创证券：贵州茅台改革效果逐步体现，批价与盈利预期改善有望推动估值修复 　　华创证券表示：贵州茅台改革效果逐步体现，批价与盈利预期改善有望推动估值修复。",
+   "url": "https://finance.eastmoney.com/a/202612233962145929.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "62908af63dfc2016",
@@ -1045,6 +1062,23 @@
    "score": 0,
    "summary": "南财投研数据显示，12月22日，券商给予上市公司目标价共6次，按最新收盘价计算，目标价涨幅排名居前的公司有中国建筑、紫江企业、贵州茅台，目标价涨幅分别为41.23%、34.33%、32.68%，分别属于房屋建设、包装印刷、白酒行业。",
    "url": "https://finance.eastmoney.com/a/202612233962115349.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0a2abdf719fe8e6f",
+   "title": "贵州茅台集团在天津成立租赁新公司",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "企查查股权穿透显示，该公司由中国贵州茅台酒厂（集团）有限责任公司间接全资持股。",
+   "url": "https://finance.eastmoney.com/a/202612233962157370.html",
    "has_report": false,
    "report_id": ""
   },
