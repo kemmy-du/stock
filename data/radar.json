@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 08:47",
+ "generated_at": "2026-12-23 09:17",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 107,
+ "total": 109,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -37,6 +37,23 @@
    "score": 185,
    "summary": "贵州茅台获得近15亿元主力资金净流入，海能达获得逾12亿元净流入，太极股份获得逾10亿元净流入，兆威机电获得逾8亿元净流入，锋龙股份、荣联科技也均获得超7亿元净流入。 　　汽配股今日表现相对活跃，板块指数放量创反弹以来新高。",
    "url": "https://finance.eastmoney.com/a/202612223961262971.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c3a113cbed41a984",
+   "title": "【今日投资机会】短期支撑跌破，跷跷板又重现",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "12月14日贵州茅台召开2026年贵州茅台酒市场工作会，明确2027年市场化改革主题为“全面推进渠道转型，实现服务跃升”，将市场稳定作为2027年工作的重中之重，以真实动销指导投放、控制供给节奏，同心全面向C。 　　2） 食品。11月社零稳步增长。",
+   "url": "https://stock.eastmoney.com/a/202612233961902654.html",
    "has_report": false,
    "report_id": ""
   },
@@ -277,6 +294,23 @@
    "score": 55,
    "summary": "例如，12月11日，贵州茅台发布公告显示，本次利润分配以方案实施前公司总股本约12.5亿股为基数，每股派发现金红利25.6元（含税），合计派发现金红利约320.02亿元。",
    "url": "https://finance.eastmoney.com/a/202612233961624876.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "526010f5d2ed2fa3",
+   "title": "12月23日每日研选 | 业绩下修斜率收窄 食品饮料板块或迎来价值重估",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "重点酒企资本开支普遍收缩，贵州茅台、山西汾酒分红保障相对较强。机构表示，在低基数效应下，2027年酒企业绩有望逐步修复。 　　此外，部分细分行业已经出现供需改善信号。",
+   "url": "https://finance.eastmoney.com/a/202612233961994468.html",
    "has_report": false,
    "report_id": ""
   },
