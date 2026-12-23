@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 12:17",
+ "generated_at": "2026-12-23 12:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 115,
+ "total": 116,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1079,6 +1079,23 @@
    "score": 0,
    "summary": "企查查股权穿透显示，该公司由中国贵州茅台酒厂（集团）有限责任公司间接全资持股。",
    "url": "https://finance.eastmoney.com/a/202612233962157370.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b418bbf9e8a7a38d",
+   "title": "抗波动慢牛股，34股上榜，12股股息率超4%（附名单）",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台、伊利股份、美的集团等龙头股依然获得众多机构关注。 　　其中，美的集团近期股价创出历史新高。",
+   "url": "https://finance.eastmoney.com/a/202612233962187312.html",
    "has_report": false,
    "report_id": ""
   },
