@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 07:11",
+ "generated_at": "2026-12-24 07:41",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 117,
+ "total": 118,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -670,6 +670,23 @@
    "score": 25,
    "summary": "据12月23日盘前披露的清单，这批产品前三大重仓股分别为贵州茅台、美的集团、招商银行，持股市值约4.20亿元、3.39亿元、2.73亿元；长江电力由第六位升至第五位，中际旭创回落至第六位，第七至第十位依次为宁德时代、中国平安、中信证券、江苏银行。",
    "url": "https://finance.eastmoney.com/a/202612243962709823.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8ee79d9969037d97",
+   "title": "A股好消息！多家公司集中发“红包”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "12月11日，贵州茅台公告每股派发现金红利25.6元（含税），合计约320.02亿元，是其启动中期分红以来规模最高的一次中期派现。口子窖、中国交建等公司则是首次实施三季报分红，中国交建还在11月底上调了每股派现金额，从每股0.08976元上调至0.09016元。",
+   "url": "https://finance.eastmoney.com/a/202612243962714914.html",
    "has_report": false,
    "report_id": ""
   },
