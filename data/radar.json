@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 17:49",
+ "generated_at": "2026-12-23 21:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 121,
+ "total": 131,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -37,6 +37,24 @@
    "score": 185,
    "summary": "贵州茅台获得近15亿元主力资金净流入，海能达获得逾12亿元净流入，太极股份获得逾10亿元净流入，兆威机电获得逾8亿元净流入，锋龙股份、荣联科技也均获得超7亿元净流入。 　　汽配股今日表现相对活跃，板块指数放量创反弹以来新高。",
    "url": "https://finance.eastmoney.com/a/202612223961262971.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "bfa3b38c08caaf31",
+   "title": "一边回购增持，一边签单投产：沪市公司真金白银响应稳市部署",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 85,
+   "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息，让股东更快拿到真金白银。新疆冠农、建霖家居、百龙创园已披露实施公告，显示出对于政策鼓励“推动上市公司加大分红回购力度”的积极回应。",
+   "url": "https://finance.eastmoney.com/a/202612233962398151.html",
    "has_report": false,
    "report_id": ""
   },
@@ -328,6 +346,23 @@
    "score": 55,
    "summary": "第一财经“壹评级”认为，此次代售激励制度的优化，有助于促进2027年非标茅台放量，从而支撑贵州茅台业绩稳步向上。",
    "url": "https://finance.eastmoney.com/a/202612233962124887.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "aaa895cae11f3bd7",
+   "title": "沪市公司积极响应稳市部署：79家新增回购上限超125亿，29家拟新增分红近600亿",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "贵州茅台于12月18日发放现金红利，老百姓（603883）、兰生股份（600826）也已完成派息。新疆冠农（600251）、建霖家居（603408）、百龙创园（605016）已披露权益分派实施公告。",
+   "url": "https://finance.eastmoney.com/a/202612233962407050.html",
    "has_report": false,
    "report_id": ""
   },
@@ -722,6 +757,57 @@
    "score": 25,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.20亿元、3.39亿元、2.73亿元。第5、6位发生互换：长江电力由第6位升至第5位，中际旭创由第5位降至第6位。第7至第10位宁德时代、中国平安、中信证券、江苏银行座次均保持不变。 　　贵州茅台是白酒行业龙头。",
    "url": "https://finance.eastmoney.com/a/202612233962108653.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4bd65c23fc003852",
+   "title": "2027白酒投资前瞻① | 报表上的三盏信号灯：经营底已现，复苏期未到，2027年看一季报验证",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "到三季度单季，这一数字扩大到7家：今世缘、老白干酒、迎驾贡酒、古井贡酒、贵州茅台、口子窖、水井坊，其中贵州茅台、今世缘、迎驾贡酒3家实现营收、净利双增。",
+   "url": "https://finance.eastmoney.com/a/202612233962465911.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "52727ce53e48e398",
+   "title": "沪市公司积极响应稳市部署，以真金白银提振市场信心",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息，让股东更快拿到真金白银。新疆冠农、建霖家居、百龙创园已披露实施公告，显示出对于政策鼓励“推动上市公司加大分红回购力度”的积极回应。",
+   "url": "https://finance.eastmoney.com/a/202612233962396581.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fc1cbf80068a3f91",
+   "title": "市场即将选择方向 银行板块逆市走强 | 权益市场日报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "二、【贵州茅台股价创近两年新高】 　　1、浙商证券：核心红利韧性尽显 　　基于持仓比例低/动销处降幅收窄通道/酒企业绩陆续由负转正，“均衡配置”下，前期预期够低的白酒板块预计估值表现趋势向上。标的方面，重点推荐贵州茅台及潜在弹性标的泸州老窖/山西汾酒等。",
+   "url": "https://bank.eastmoney.com/a/202612233962404911.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1181,6 +1267,91 @@
    "score": 0,
    "summary": "这也是李春风今年10月接任贵州茅台酒厂（集团）保健酒业有限公司（下称保健酒公司）董事长后的重要经营动作之一。 　　其早期曾任贵州茅台酒厂知识产权保护部办公室主任、茅台集团党委办公室副主任。",
    "url": "https://finance.eastmoney.com/a/202612233962368159.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "95b66acd0e24b47c",
+   "title": "18只主动ETF首次“月考”：14只正收益，但资金净流出超150亿",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "在核心持仓方面，贵州茅台（600519.SH）虽仅被6只产品持有，却以34.4%的合计权重稳居榜首；美的集团（000333.SZ）持有产品数则分别增至12只，而宁德时代（300750.SZ）的持有产品数量则降至11只。 　　除核心资产外，高股息央企继续被主动ETF广泛覆盖。",
+   "url": "https://finance.eastmoney.com/a/202612233962510997.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "157b280f0abf7999",
+   "title": "主力资金丨两大龙头尾盘获资金逆市净流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "东山精密尾盘主力资金净流出1.97亿元，居首；新易盛、沪电股份和贵州茅台等尾盘主力资金净流出居前列。",
+   "url": "https://finance.eastmoney.com/a/202612233962411951.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "269973cb248cba12",
+   "title": "A股最火的20只股！2026年成交榜出炉",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "相比之下，白酒、金融、医药等行业均无个股进入前20名，去年日均成交额排进前20的贵州茅台，今年以58亿元的日均成交额位列第34名。 　　除了成交金额，换手率也是衡量个股交易活跃度的重要指标。上述20只个股中，有10只年化换手率超过1000%。",
+   "url": "https://finance.eastmoney.com/a/202612233962406335.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a16d8d52731d7e89",
+   "title": "【数据看盘】沪深300ETF易方达成交额激增超14倍，多路资金联手抢筹东方海洋",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，贵州茅台位居首位；药明康德和紫金矿业分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；宁德时代和新易盛分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，银行、保险等板块涨幅居前，算力硬件、海南等板块跌幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612233962411880.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "bb993ba9fa128248",
+   "title": "【焦点复盘】市场全天陷缩量普跌，两市成交创年内次低，多只红利股逆势创阶段新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "红利股避险属性再度凸显，青岛港、华新建材续创历史新高，贵州茅台、中远海控等创出年内新高。在在市场减量博弈下，高股息资产仍容易继续得到低风偏资金抱团。",
+   "url": "https://finance.eastmoney.com/a/202612233962549547.html",
    "has_report": false,
    "report_id": ""
   },
