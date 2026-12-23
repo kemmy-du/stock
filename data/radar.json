@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-23 14:18",
+ "generated_at": "2026-12-23 14:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 118,
+ "total": 119,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1130,6 +1130,23 @@
    "score": 0,
    "summary": "数据显示，截至2026年11月30日，中证全指红利质量指数(932315)前十大权重股分别为贵州茅台、电投能源、格力电器、亿联网络、东阿阿胶、三七互娱、中国铝业、海康威视、招商轮船、巨人网络，前十大权重股合计占比58.3%。",
    "url": "https://stock.eastmoney.com/a/202612233962234654.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2f8cb71b9c469ead",
+   "title": "华创证券：维持贵州茅台“强推”评级 目标价2030元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-23",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月23日，华创证券研报指出，贵州茅台（600519.SH）26年市场化改革成效兑现，27年精细化运营可更从容。公司今年破釜沉舟推进市场化改革，i茅台拓圈、价格市场化、渠道去中间化落地，飞天量价拐点确立，改革成效立竿见影。",
+   "url": "https://finance.eastmoney.com/a/202612233962250372.html",
    "has_report": false,
    "report_id": ""
   },
