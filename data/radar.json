@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 07:41",
+ "generated_at": "2026-12-24 08:11",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 118,
+ "total": 119,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -243,6 +243,24 @@
    "score": 60,
    "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1512.00元，下跌0.13%，其次是寒武纪、源杰科技等，最新收盘价分别为947.04元、808.99元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨0.05%，跑赢沪指0.22个百分点。",
    "url": "https://finance.eastmoney.com/a/202612173958009255.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a27a970ed47f1a03",
+   "title": "茅台保健酒招募旗舰店运营商；1—11月我国烈酒进口均价同比增长三成丨酒业早参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "｜2026年12月24日星期四｜ 　　NO.1 茅台保健酒招募旗舰店运营商 　　12月22日，贵州茅台酒厂（集团）保健酒业销售有限公司发布2027年度旗舰店运营商招商公告，聚焦京东、天猫、抖音、微信视频号四大平台推进旗舰店布局。",
+   "url": "https://finance.eastmoney.com/a/202612243962899339.html",
    "has_report": false,
    "report_id": ""
   },
