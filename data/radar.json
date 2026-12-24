@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 17:13",
+ "generated_at": "2026-12-24 17:43",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 130,
+ "total": 132,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -73,6 +73,23 @@
    "score": 85,
    "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息，让股东更快拿到真金白银。新疆冠农、建霖家居、百龙创园已披露实施公告，显示出对于政策鼓励“推动上市公司加大分红回购力度”的积极回应。",
    "url": "https://finance.eastmoney.com/a/202612233962398151.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fde60b218a282701",
+   "title": "19只白酒股下跌 贵州茅台1526.75元/股收盘",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "从个股来看，贵州茅台收盘价达1526.75元/股，下跌0.59%；五粮液收盘价达75.75元/股，下跌0.79%；山西汾酒收盘价达150.99元/股，下跌0.69%；泸州老窖收盘价达90.99元/股，下跌0.67%；洋河股份收盘价达39.30元/股，下跌0.25%。",
+   "url": "https://finance.eastmoney.com/a/202612243963416619.html",
    "has_report": false,
    "report_id": ""
   },
@@ -522,6 +539,23 @@
    "url": "https://finance.eastmoney.com/a/202612243963290258.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "c560cb03734f8908",
+   "title": "叫了20多年的“茅台经销商大会”，今年改名了!",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "12月23日，贵州茅台销售公司官微发布信息，2027年贵州茅台酒全国渠道商会将于12月26日召开，大会主题为“以消费者为中心全面推动渠道转型服务跃升”。 　　公开信息显示，在茅台延续多年的会议序列中，“全国经销商联谊会”是外界最熟悉的名字之一，已沿用二十多年。",
+   "url": "https://finance.eastmoney.com/a/202612243963408627.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "63ebc2cd805ac821",
