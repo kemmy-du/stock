@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 06:16",
+ "generated_at": "2026-12-25 06:46",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 114,
+ "total": 115,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1014,6 +1014,23 @@
    "score": 25,
    "summary": "相关个股方面，一鸣食品上涨5.98%，欢乐家上涨2.76%，安井食品上涨1.59%，XD贵州茅上涨1.39%，洽洽食品上涨1.27%，伊利股份上涨1.08%。",
    "url": "https://stock.eastmoney.com/a/202612183958926478.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3a469bc3e644a8a5",
+   "title": "践行社会责任 服务发展大局——二〇二六企业高质量发展与社会责任论坛发言摘编",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "社会责任是企业高质量发展的坚实底座 　　中国贵州茅台酒厂（集团）有限责任公司党委副书记、工会主席单衍忠 　　我们始终将社会责任融入企业发展，从文化传承、产业发展、民生回馈维度，践行国企担当，服务发展大局。 　　深耕文化传承，让传统技艺焕发时代活力。",
+   "url": "https://finance.eastmoney.com/a/202612253963724769.html",
    "has_report": false,
    "report_id": ""
   },
