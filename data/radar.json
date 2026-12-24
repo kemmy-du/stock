@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 09:11",
+ "generated_at": "2026-12-24 09:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 119,
+ "total": 121,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -403,6 +403,23 @@
    "report_id": ""
   },
   {
+   "id": "a09dd4b748d14a2d",
+   "title": "在波动中重塑规则——2026年中国证券市场十大事件",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "不过，4月A股展开反弹，5月14日沪指盘中摸高4258.86点，创下近11年新高；6月25日，A股融资余额首次突破3万亿元，当月寒武纪市值过万亿元，中际旭创市值更是一度超过贵州茅台。",
+   "url": "https://finance.eastmoney.com/a/202612243963089614.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "63ebc2cd805ac821",
    "title": "酒ETF昨日领涨，机构看好茅台批价有望上行丨ETF基金日报",
    "stock_code": "600519",
@@ -705,6 +722,23 @@
    "score": 25,
    "summary": "12月11日，贵州茅台公告每股派发现金红利25.6元（含税），合计约320.02亿元，是其启动中期分红以来规模最高的一次中期派现。口子窖、中国交建等公司则是首次实施三季报分红，中国交建还在11月底上调了每股派现金额，从每股0.08976元上调至0.09016元。",
    "url": "https://finance.eastmoney.com/a/202612243962714914.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "47d1338c0c227b35",
+   "title": "主动ETF最新持仓：中际旭创获大幅增持，苏美达加仓数量居首",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "华创证券研报指出，贵州茅台主营茅台酒及系列酒的生产与销售。",
+   "url": "https://finance.eastmoney.com/a/202612243963159796.html",
    "has_report": false,
    "report_id": ""
   },
