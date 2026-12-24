@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 11:12",
+ "generated_at": "2026-12-24 11:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 122,
+ "total": 123,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -37,6 +37,24 @@
    "score": 185,
    "summary": "贵州茅台获得近15亿元主力资金净流入，海能达获得逾12亿元净流入，太极股份获得逾10亿元净流入，兆威机电获得逾8亿元净流入，锋龙股份、荣联科技也均获得超7亿元净流入。 　　汽配股今日表现相对活跃，板块指数放量创反弹以来新高。",
    "url": "https://finance.eastmoney.com/a/202612223961262971.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b734043ebaac390d",
+   "title": "大订单不断、新增回购超125亿，沪市密集利好来袭",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 85,
+   "summary": "11月27日晚，贵州茅台披露2026年中期分红方案，拟每10股派现256元、合计派现约320亿元；12月5日，招商银行披露半年度利润分配方案，每10股派现10.43元、A股口径派现约215亿元。",
+   "url": "https://finance.eastmoney.com/a/202612243963207952.html",
    "has_report": false,
    "report_id": ""
   },
