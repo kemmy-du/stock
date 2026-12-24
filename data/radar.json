@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 13:12",
+ "generated_at": "2026-12-24 13:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 125,
+ "total": 126,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -296,6 +296,24 @@
    "score": 55,
    "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息，让股东更快拿到真金白银。新疆冠农、建霖家居、百龙创园已披露实施公告，显示出对于政策鼓励“推动上市公司加大分红回购力度”的积极回应。",
    "url": "https://finance.eastmoney.com/a/202612243963227473.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9906b44670aa8d8f",
+   "title": "红利增长ETF易方达发布上市公告书，将于12月29日上市",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "基金前十大重仓股合计持股市值为1677.95万元，占基金净值的比例为7.30%，其中，第一大重仓股为贵州茅台，持股市值为244.80万元，占基金净值的比例为1.07%，第二大、第三大重仓股为紫金矿业、招商银行，占基金净值的比例为1.06%、1.05%。（数据宝）",
+   "url": "https://stock.eastmoney.com/a/202612243963241834.html",
    "has_report": false,
    "report_id": ""
   },
