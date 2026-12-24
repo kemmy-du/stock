@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-24 12:12",
+ "generated_at": "2026-12-24 12:42",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 123,
+ "total": 125,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -279,6 +279,23 @@
    "score": 55,
    "summary": "｜2026年12月24日星期四｜ 　　NO.1 茅台保健酒招募旗舰店运营商 　　12月22日，贵州茅台酒厂（集团）保健酒业销售有限公司发布2027年度旗舰店运营商招商公告，聚焦京东、天猫、抖音、微信视频号四大平台推进旗舰店布局。",
    "url": "https://finance.eastmoney.com/a/202612243962899339.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9c728d138de5fa81",
+   "title": "回购、增持、分红三管齐下 沪市公司投入“真金白银”提振稳市信心",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息，让股东更快拿到真金白银。新疆冠农、建霖家居、百龙创园已披露实施公告，显示出对于政策鼓励“推动上市公司加大分红回购力度”的积极回应。",
+   "url": "https://finance.eastmoney.com/a/202612243963227473.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1080,6 +1097,23 @@
    "score": 0,
    "summary": "在成分股构成上，上证综合指数的前十大成分股为工商银行、农业银行、中国石油、贵州茅台、中国银行、招商银行、工业富联、中国神华、中国平安、紫金矿业，深度囊括了金融、能源、高端制造、消费等代表性行业领军企业，投资者可保持对上证指数ETF国泰（510760）的持续关注。",
    "url": "https://stock.eastmoney.com/a/202612243963175756.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cb02c8fd80f967e6",
+   "title": "2027白酒投资前瞻② | 份额、渠道、价盘，市场端的三盏信号灯，能否确认白酒基本面持续改善？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-24",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台则在12月17日至18日于广州、郑州召开的茅台酱香酒渠道商座谈会上提出，2027年坚持“不唯指标”，按动销情况供货，保持渠道商良性库存，提高资金周转效率。",
+   "url": "https://finance.eastmoney.com/a/202612243963227541.html",
    "has_report": false,
    "report_id": ""
   },
