@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 19:18",
+ "generated_at": "2026-12-25 19:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 126,
+ "total": 128,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -143,6 +143,23 @@
    "score": 60,
    "summary": "截至2026年12月25日14:48，A股三大指数集体下跌，沪深300ETF华夏（510330）盘中成交额接近60亿元，稳居同类第一，也创下11月25日以来最高成交记录，权重股中国平安、招商银行、贵州茅台、宁德时代逆势上涨。",
    "url": "https://stock.eastmoney.com/a/202612253964307216.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "65b188bd1d7e9e91",
+   "title": "本周5个行业获主力资金净流入 美容护理板块净流入10.16亿元居首",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "招商银行、贵州茅台本周分别上涨3.06%、0.99%，主力资金却分别净流出12.84亿元、8.53亿元；百亚股份、摩尔线程-U本周分别小幅下跌0.38%、0.43%，却分别获主力资金净流入12.27亿元、8.34亿元。",
+   "url": "https://finance.eastmoney.com/a/202612253964516356.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1219,6 +1236,23 @@
    "score": 0,
    "summary": "兴银理财“富利兴合均衡增利六个月持有期1号混合类理财产品A”的2026年第三季度报告也显示，该产品前十大持仓以高股息红利股、消费白马股等居多，包括贵州茅台、美的集团、格力电器、中国移动等，这些股票在震荡市表现不俗。",
    "url": "https://bank.eastmoney.com/a/202612253964478245.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d56c29992815bc79",
+   "title": "科技龙头，重获主动ETF增配",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月11日至12月24日，贵州茅台和美的集团的合计估算持股数量小幅波动，两只个股仍稳居首批主动ETF前两大重仓股。 重估成长股的“投资性价比” 　　在行业配置相对稳定的情况下，哪些因素会促使基金经理调整持仓？",
+   "url": "https://finance.eastmoney.com/a/202612253964504611.html",
    "has_report": false,
    "report_id": ""
   },
