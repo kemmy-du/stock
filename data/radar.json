@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 14:17",
+ "generated_at": "2026-12-25 14:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 120,
+ "total": 121,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -470,6 +470,23 @@
    "score": 55,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.19亿元、3.49亿元、2.75亿元。 　　贵州茅台是A股白酒龙头企业。华创证券研报指出，公司中期分红金额创新高兑现承诺，重视股东回报，长期主义一以贯之。",
    "url": "https://finance.eastmoney.com/a/202612213960012478.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4bf970171e3b8fbf",
+   "title": "承压前行，白酒2026谁在赢？ | 财观2026",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "与此同时，贵州茅台收回飞天茅台的定价主导权。 　　贵州茅台通过上调飞天茅台出厂价，建立“随行就市、相对平稳”的动态调价机制，终结了延续十余年的“价格双轨制”，大幅压缩渠道价差，降低市场炒作空间。 　　洋河股份将组织体系改革作为2026年的转型重点。",
+   "url": "https://finance.eastmoney.com/a/202612253964294084.html",
    "has_report": false,
    "report_id": ""
   },
