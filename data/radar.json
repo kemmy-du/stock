@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 09:46",
+ "generated_at": "2026-12-25 10:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 115,
+ "total": 116,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1031,6 +1031,23 @@
    "score": 0,
    "summary": "社会责任是企业高质量发展的坚实底座 　　中国贵州茅台酒厂（集团）有限责任公司党委副书记、工会主席单衍忠 　　我们始终将社会责任融入企业发展，从文化传承、产业发展、民生回馈维度，践行国企担当，服务发展大局。 　　深耕文化传承，让传统技艺焕发时代活力。",
    "url": "https://finance.eastmoney.com/a/202612253963724769.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5403e57093a870f7",
+   "title": "两融余额三连降 杠杆资金大幅减仓25股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "平安银行 40.48 -2.18 688489 三未信安 3.17 1.20 688256 寒武纪 129.82 -2.07 300115 长盈精密 16.29 1.13 603083 剑桥科技 20.64 -2.07 688322 奥比中光-W 12.30 1.08 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612253964195494.html",
    "has_report": false,
    "report_id": ""
   },
