@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 17:18",
+ "generated_at": "2026-12-25 17:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 124,
+ "total": 125,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -54,6 +54,24 @@
    "score": 170,
    "summary": "与之形成鲜明对比的是，以银行、航运港口为代表的红利防御板块逆势走强，招商港口、青岛港、瀚蓝环境、华新建材、中信银行创出历史新高，农业银行、工商银行、中国石油、贵州茅台等权重蓝筹同步收红。",
    "url": "https://stock.eastmoney.com/a/202612253964374941.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "87ced247efd30ac8",
+   "title": "【12.25 ETF综述】红利群里欢声笑语，芯片法案压顶半导体，小盘尾盘被扫货",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "利好"
+   ],
+   "score": 130,
+   "summary": "12月25日大消费逆市走强，泸州老窖涨超2%，山西汾酒、今世缘涨超1%，海欣食品涨停；商务部披露2026年消费品以旧换新带动销售超2.4万亿元、惠及超3亿人次，12月24日发布会明确2027年扩内需重点方向；贵州茅台酱香酒全国渠道商会将于12月27日举行。",
+   "url": "https://stock.eastmoney.com/a/202612253964392696.html",
    "has_report": false,
    "report_id": ""
   },
