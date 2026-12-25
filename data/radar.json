@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 18:48",
+ "generated_at": "2026-12-25 19:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 125,
+ "total": 126,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1202,6 +1202,23 @@
    "score": 0,
    "summary": "食品饮料ETF天弘（159736）紧密跟踪CS食品饮指数，其行业配置主要包括白酒Ⅱ（42.22%）、饮料乳品（20.57%）、调味发酵品Ⅱ（11.93%）等，前五大成分股为伊利股份、贵州茅台、五粮液、山西汾酒、海天味业。",
    "url": "https://stock.eastmoney.com/a/202612253964283650.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0a391acd5b10278a",
+   "title": "混合类理财近半年平均亏1.42%，民生理财、宁银理财偏低",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "兴银理财“富利兴合均衡增利六个月持有期1号混合类理财产品A”的2026年第三季度报告也显示，该产品前十大持仓以高股息红利股、消费白马股等居多，包括贵州茅台、美的集团、格力电器、中国移动等，这些股票在震荡市表现不俗。",
+   "url": "https://bank.eastmoney.com/a/202612253964478245.html",
    "has_report": false,
    "report_id": ""
   },
