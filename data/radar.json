@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 23:49",
+ "generated_at": "2026-12-26 00:19",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 129,
+ "total": 127,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -330,24 +330,6 @@
    "score": 60,
    "summary": "板块内，仅洋河股份和贵州茅台实现上涨；而古井贡酒、皇台酒业、酒鬼酒以及伊力特周跌幅在5%左右，回调幅度相对较大。 　　《每日经济新闻·将进酒》记者注意到，白酒两大龙头贵州茅台和五粮液双双召开大会，定调积极。",
    "url": "https://finance.eastmoney.com/a/202612203959855214.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "63bb1abae7b05202",
-   "title": "五粮液：2026年公司动销实现增长，市场份额提升",
-   "stock_code": "600519",
-   "stock_name": "XD贵州茅",
-   "market": "CN",
-   "date": "2026-12-18",
-   "sentiment": "negative",
-   "tags": [
-    "利好",
-    "利空"
-   ],
-   "score": 60,
-   "summary": "相关个股方面，一鸣食品上涨3.83%，安井食品上涨1.34%，XD贵州茅上涨1.25%，伊利股份上涨1.11%，欢乐家上涨0.90%，五粮液下跌0.11%。 　　消息面上，五粮液举行经销商大会。",
-   "url": "https://stock.eastmoney.com/a/202612183958931815.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1117,23 +1099,6 @@
    "score": 25,
    "summary": "贵州茅台：微信公众号12月19日消息，12月14日，2026年贵州茅台酒市场工作会在会议中心召开。会议要求，要紧紧锚定渠道协同、服务跃升两大方向，聚焦重点攻坚，切实提升精细化运营水平和市场化运营质效。",
    "url": "https://finance.eastmoney.com/a/202612203959801452.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "08b4bcd2db3c23b9",
-   "title": "每股派25.6元！贵州茅台320亿中期分红发放落地",
-   "stock_code": "600519",
-   "stock_name": "XD贵州茅",
-   "market": "CN",
-   "date": "2026-12-18",
-   "sentiment": "neutral",
-   "tags": [
-    "公告"
-   ],
-   "score": 25,
-   "summary": "相关个股方面，一鸣食品上涨5.98%，欢乐家上涨2.76%，安井食品上涨1.59%，XD贵州茅上涨1.39%，洽洽食品上涨1.27%，伊利股份上涨1.08%。",
-   "url": "https://stock.eastmoney.com/a/202612183958926478.html",
    "has_report": false,
    "report_id": ""
   },
