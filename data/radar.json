@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 16:48",
+ "generated_at": "2026-12-25 17:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 123,
+ "total": 124,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -37,6 +37,23 @@
    "score": 185,
    "summary": "贵州茅台获得近15亿元主力资金净流入，海能达获得逾12亿元净流入，太极股份获得逾10亿元净流入，兆威机电获得逾8亿元净流入，锋龙股份、荣联科技也均获得超7亿元净流入。 　　汽配股今日表现相对活跃，板块指数放量创反弹以来新高。",
    "url": "https://finance.eastmoney.com/a/202612223961262971.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3fefb68896214a50",
+   "title": "【每日收评】创业板指震荡走低跌超2%，全市场近百股跌停，多只红利股逆势创下新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 170,
+   "summary": "与之形成鲜明对比的是，以银行、航运港口为代表的红利防御板块逆势走强，招商港口、青岛港、瀚蓝环境、华新建材、中信银行创出历史新高，农业银行、工商银行、中国石油、贵州茅台等权重蓝筹同步收红。",
+   "url": "https://stock.eastmoney.com/a/202612253964374941.html",
    "has_report": false,
    "report_id": ""
   },
