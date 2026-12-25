@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-25 11:17",
+ "generated_at": "2026-12-25 11:47",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 116,
+ "total": 117,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1048,6 +1048,23 @@
    "score": 0,
    "summary": "平安银行 40.48 -2.18 688489 三未信安 3.17 1.20 688256 寒武纪 129.82 -2.07 300115 长盈精密 16.29 1.13 603083 剑桥科技 20.64 -2.07 688322 奥比中光-W 12.30 1.08 600519 贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612253964195494.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "39a8b4eccfbd1086",
+   "title": "走出独立行情！黄酒这一年，到底有多热？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-25",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股表现上，6月29日，贵州茅台盘中股价下探至1131.52元/股，创六年来新低，此后开始震荡上行，截至12月24日收盘，报1526.75元/股，较年初上涨15.44%，接近年内新高。",
+   "url": "https://finance.eastmoney.com/a/202612253964233212.html",
    "has_report": false,
    "report_id": ""
   },
