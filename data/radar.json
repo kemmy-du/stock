@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 22:24",
+ "generated_at": "2026-12-26 22:54",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 140,
+ "total": 142,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -606,6 +606,23 @@
    "score": 30,
    "summary": "（央视新闻） 　　【公司要闻】 　　1. 12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开，会上，备受关注的“代售赛马机制”终于公布。茅台将建立科学测算体系，精准测算年度投放额、区域投放额和合作商销售额，激励投放实行赛马式竞争。 　　2.",
    "url": "https://finance.eastmoney.com/a/202612263965132790.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "947a2ba3e5daa52d",
+   "title": "佣金最高8%！贵州茅台2027年代售规则发布，激励投放实行“赛马式”竞争",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。贵州茅台副总经理、贵州茅台酒销售有限公司董事长张旭表示，将持续优化代售机制，着力增强渠道动能。",
+   "url": "https://finance.eastmoney.com/a/202612263965137058.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1320,6 +1337,23 @@
    "score": 0,
    "summary": "扎实推进产业链供应链自主可控，加快发展新一代智能制造； 　　②国家数据局：研究出台相关政策促进词元生产供给； 　　③2026年我国人形机器人出货量占全球九成以上； 　　④又一座大型金矿被发现，新疆腾龙岭矿区探明27.4吨金矿资源； 　　⑤韩国启动核潜艇建造程序； 　　【公司新闻】 　　①贵州茅台",
    "url": "https://finance.eastmoney.com/a/202612263965135471.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1066ee2579a9e0a9",
+   "title": "渠道转型、服务跃升：茅台2027年全面向“C”路径",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会议以“以消费者为中心，全面推动渠道转型、服务跃升”为主题，全面复盘2026年茅台酒市场工作成效，凝聚厂商发展共识，部署2027年重点工作任务。",
+   "url": "https://finance.eastmoney.com/a/202612263965137892.html",
    "has_report": false,
    "report_id": ""
   },
