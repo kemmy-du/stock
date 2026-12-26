@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 19:23",
+ "generated_at": "2026-12-26 19:53",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 129,
+ "total": 135,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -521,6 +521,74 @@
    "score": 55,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.19亿元、3.49亿元、2.75亿元。 　　贵州茅台是A股白酒龙头企业。华创证券研报指出，公司中期分红金额创新高兑现承诺，重视股东回报，长期主义一以贯之。",
    "url": "https://finance.eastmoney.com/a/202612213960012478.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "51274011002f07d2",
+   "title": "佣金最高8%！茅台酒代售制“赛马”规则发布",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开，会上，备受关注的“代售赛马机制”终于公布。",
+   "url": "https://finance.eastmoney.com/a/202612263965121538.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "76701362b2712e2b",
+   "title": "今年成交订单超1339万，2027年i茅台将建立退换货标准程序",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "12月26日，2027年贵州茅台酒全国渠道商会于贵阳召开。茅台酒股份公司党委委员、副总经理，茅台酒销售公司党委书记、董事长张旭在《贵州茅台酒2026年度市场报告及2027年市场政策解读》中谈到，2026年茅台酒“自营+经销+代售”多维协同的运营模式不断优化。",
+   "url": "https://finance.eastmoney.com/a/202612263965120534.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a81b392099cf6339",
+   "title": "茅台代售佣金规则明确：基底佣金5% 激励包最高8%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "“2027年贵州茅台酒全国渠道商会”今日在贵阳召开，贵州茅台在会上提出，2027年公司将健全厂商合作机制，全面推进渠道转型。合作按销售模式分为“物权转移模式”和“物权不转移模式”，前者面向专卖店合作商与直销合作商，后者针对现行代售模式；陈年酒、43度茅台酒单独签订合作合同。",
+   "url": "https://finance.eastmoney.com/a/202612263965119470.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "290ed71326dda811",
+   "title": "贵州银行1.25亿股股权再现法拍，四年前曾遭流拍",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "据10月28日中国贵州茅台酒厂（集团）有限责任公司（下称“茅台集团”）发布的认购意向函显示，其有意认购贵州银行不超过6.19亿股内资股。茅台集团此前已是贵州银行大股东之一。",
+   "url": "https://bank.eastmoney.com/a/202612263965121377.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1133,6 +1201,40 @@
    "score": 0,
    "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳举行。 　　记者从现场了解到，为推动渠道商向品牌运营商转型，茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。",
    "url": "https://finance.eastmoney.com/a/202612263965117473.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e03d0d8ab892dfa9",
+   "title": "茅台集团王莉：把消费者服务升级为“有温度、可感知”作为主要目标",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2027年，贵州茅台酒将聚焦“我与你”关系的深化，全面提升精细化运营能力和水平，厂商一起做好市场运营、产品运营、品牌运营、用户运营和服务体系，更好适配消费者“更高效率、更优品质、更适配价格、更丰富价值供给”的切实需求。",
+   "url": "https://finance.eastmoney.com/a/202612263965123054.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "43387381b7052d23",
+   "title": "2027年如何全面向“C”？茅台最新定调",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年12月26日，2027年贵州茅台酒全国渠道商会召开。会议主题为“以消费者为中心，全面推动渠道转型、服务跃升”，全面复盘2026年茅台酒市场工作成效，凝聚厂商发展共识，部署2027年重点工作任务。",
+   "url": "https://finance.eastmoney.com/a/202612263965120183.html",
    "has_report": false,
    "report_id": ""
   },
