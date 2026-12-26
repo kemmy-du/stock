@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 20:23",
+ "generated_at": "2026-12-26 20:53",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 135,
+ "total": 136,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1235,6 +1235,23 @@
    "score": 0,
    "summary": "2026年12月26日，2027年贵州茅台酒全国渠道商会召开。会议主题为“以消费者为中心，全面推动渠道转型、服务跃升”，全面复盘2026年茅台酒市场工作成效，凝聚厂商发展共识，部署2027年重点工作任务。",
    "url": "https://finance.eastmoney.com/a/202612263965120183.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "51e72fc77a666d35",
+   "title": "茅台召开茅台酒全国渠道商会，定调2027年全面向C路径",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "渠道转型、服务跃升，是贵州茅台对2027年茅台酒“全面向C”提出的新要求。 　　12月26日，以“以消费者为中心，全面推动渠道转型、服务跃升”为主题的2027年贵州茅台酒全国渠道商会在贵阳召开。",
+   "url": "https://finance.eastmoney.com/a/202612263965128682.html",
    "has_report": false,
    "report_id": ""
   },
