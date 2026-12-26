@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 14:52",
+ "generated_at": "2026-12-26 15:22",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 127,
+ "total": 128,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1099,6 +1099,23 @@
    "score": 25,
    "summary": "贵州茅台：微信公众号12月19日消息，12月14日，2026年贵州茅台酒市场工作会在会议中心召开。会议要求，要紧紧锚定渠道协同、服务跃升两大方向，聚焦重点攻坚，切实提升精细化运营水平和市场化运营质效。",
    "url": "https://finance.eastmoney.com/a/202612203959801452.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8f6132013d940a96",
+   "title": "127家机构！密集调研中际旭创",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "此外，网宿科技获4家券商推荐，贵州茅台、歌尔股份、五粮液、晶合集成等获3家券商推荐。 数据来源：Choice",
+   "url": "https://finance.eastmoney.com/a/202612263965102065.html",
    "has_report": false,
    "report_id": ""
   },
