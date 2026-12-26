@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-26 17:53",
+ "generated_at": "2026-12-26 18:23",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 128,
+ "total": 129,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1116,6 +1116,23 @@
    "score": 0,
    "summary": "此外，网宿科技获4家券商推荐，贵州茅台、歌尔股份、五粮液、晶合集成等获3家券商推荐。 数据来源：Choice",
    "url": "https://finance.eastmoney.com/a/202612263965102065.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9acf114e11308912",
+   "title": "茅台来年加码代售制：采取赛马机制 渠道商佣金最高8%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-26",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳举行。 　　记者从现场了解到，为推动渠道商向品牌运营商转型，茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。",
+   "url": "https://finance.eastmoney.com/a/202612263965117473.html",
    "has_report": false,
    "report_id": ""
   },
