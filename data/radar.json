@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 07:26",
+ "generated_at": "2026-12-27 07:56",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 135,
+ "total": 136,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -538,6 +538,23 @@
    "score": 30,
    "summary": "茅台酒代售制“赛马”规则发布 　　贵州茅台（SH600519，股价1531.49元，市值1.91万亿元）：12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上，备受关注的“代售赛马机制”终于公布。",
    "url": "https://finance.eastmoney.com/a/202612273965153085.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "06e9cf436744d886",
+   "title": "【早报】工信部：做好光伏、锂电池等的产能调控；国家数据局：研究出台相关政策促进词元生产供给",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "公司新闻 　　1、贵州茅台：2027年代售佣金规则明确，基底佣金5%，激励包佣金最高8%。 　　2、大唐发电：潮州三期项目全容量投产，在役总装机容量达到526万千瓦。",
+   "url": "https://finance.eastmoney.com/a/202612273965156313.html",
    "has_report": false,
    "report_id": ""
   },
