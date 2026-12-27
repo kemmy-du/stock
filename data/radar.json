@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 22:29",
+ "generated_at": "2026-12-27 22:59",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 156,
+ "total": 157,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1543,6 +1543,23 @@
    "score": 0,
    "summary": "12月26日，在2027年贵州茅台酒全国渠道商会，茅台集团党委书记、董事长陈华对这一年市场工作给出总结。 　　财报也印证了这一韧性，前三季度贵州茅台实现营业收入1309.71亿元，归母净利润644.67亿元，三季度单季营收、净利增速重新回正。",
    "url": "https://finance.eastmoney.com/a/202612273965287743.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9c13b7c102bb561f",
+   "title": "贵州茅台：酱香酒明年投放量将与今年持平 对经销商实行分档准入制",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "“2027年贵州茅台酱香酒全国渠道商会”今日在贵阳召开，贵州茅台管理层在会上表示，2026年，茅台酱香酒市场规模稳步提升，产品存销比回归合理，渠道库存在行业内率先出清。",
+   "url": "https://finance.eastmoney.com/a/202612273965291950.html",
    "has_report": false,
    "report_id": ""
   },
