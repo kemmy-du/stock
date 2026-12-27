@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 05:31",
+ "generated_at": "2026-12-28 06:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 154,
+ "total": 155,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1356,6 +1356,23 @@
    "score": 0,
    "summary": "12月26日、27日，2027年贵州茅台酒全国渠道商会和2027年贵州茅台酱香酒全国渠道商会相继举行。 　　两场会议，透露了关键时刻之下茅台深度转型的路径选择。",
    "url": "https://finance.eastmoney.com/a/202612283965333150.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "454fb1a99673347d",
+   "title": "12月28日国内四大证券报纸、重要财经媒体头版头条内容精华摘要",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其中不乏建设银行（601939.SH）、贵州茅台（600519.SH）等龙头企业。",
+   "url": "https://finance.eastmoney.com/a/202612283965338323.html",
    "has_report": false,
    "report_id": ""
   },
