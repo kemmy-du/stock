@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 17:58",
+ "generated_at": "2026-12-27 18:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 148,
+ "total": 150,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1002,6 +1002,23 @@
    "report_id": ""
   },
   {
+   "id": "ad1b4f67c694798f",
+   "title": "“信心比黄金更重要”：茅台给渠道商吃下一枚定心丸",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "半年度业绩说明会上，管理层进一步明确渠道统筹方向：所有茅台集团子公司、上市公司子公司、惠群公司原销售的贵州茅台酒，计划于年内有序回到贵州茅台酒销售有限公司。这意味着多头出货通道并行的格局开始收口，货权与投放规则向销售公司统一。",
+   "url": "https://finance.eastmoney.com/a/202612273965246739.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "2f3c354b80eb2810",
    "title": "2027白酒投资前瞻③ | 连跌五年三重底部信号显现，明年白酒投资赚高红利底仓，博预期差和交易修复",
    "stock_code": "600519",
@@ -1406,6 +1423,23 @@
    "score": 0,
    "summary": "12月26日，南都湾财社-酒水新消费指数课题组记者“2027年贵州茅台酒全国渠道商会”上注意到，为推动渠道商向品牌运营商转型，贵州茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。",
    "url": "https://finance.eastmoney.com/a/202612273965237820.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "da5d39ed1d24bf9b",
+   "title": "融资资金出逃股曝光（附名单）",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "白酒板块的贵州茅台；计算机板块的拓维信息、常山北明；PCB板块的胜宏科技、沪电股份，近一周也均遭到融资资金净偿还。",
+   "url": "https://finance.eastmoney.com/a/202612273965246341.html",
    "has_report": false,
    "report_id": ""
   },
