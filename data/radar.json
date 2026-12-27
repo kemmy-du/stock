@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 16:58",
+ "generated_at": "2026-12-27 17:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 147,
+ "total": 148,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1389,6 +1389,23 @@
    "score": 0,
    "summary": "12月26日，“以消费者为中心，全面推动渠道转型、服务跃升”为主题的2027年贵州茅台酒全国渠道商会在贵阳召开。对贵州茅台乃至白酒行业来说，这是一场信息量极大的会议。",
    "url": "https://finance.eastmoney.com/a/202612273965232784.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0b7bb99ffde2b308",
+   "title": "佣金封顶8%、一年一评：茅台代售制2027年开跑“赛马”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日，南都湾财社-酒水新消费指数课题组记者“2027年贵州茅台酒全国渠道商会”上注意到，为推动渠道商向品牌运营商转型，贵州茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。",
+   "url": "https://finance.eastmoney.com/a/202612273965237820.html",
    "has_report": false,
    "report_id": ""
   },
