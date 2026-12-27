@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 11:26",
+ "generated_at": "2026-12-27 11:57",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 142,
+ "total": 143,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1304,6 +1304,23 @@
    "score": 0,
    "summary": "白酒行业承压之际，贵州茅台给出了2027年度的打法。 　　12月26日，2027年贵州茅台酒全国渠道商会召开，茅台集团董事长陈华、总经理王莉及茅台酒销售公司负责人张旭先后发声，将“以消费者为中心、全面推动渠道转型、服务跃升”确定为明年主线。",
    "url": "https://finance.eastmoney.com/a/202612273965173810.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "086439cc803e4ed0",
+   "title": "太罕见！主动ETF连续两天获资金净流入，什么信号？| 主动ETF周报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "具体来看，截至12月24日收盘，主动ETF持仓市值TOP3排名均维持过往格局，榜首贵州茅台持股市值合计4.26亿元，较上周微升0.06亿元，持有产品数仍为6只；12只产品集中持有美的集团，持股市值3.4亿元较上周增加0.07亿元；招商银行持股市值2.77亿元，较上周增加0.1亿元。",
+   "url": "https://finance.eastmoney.com/a/202612273965181485.html",
    "has_report": false,
    "report_id": ""
   },
