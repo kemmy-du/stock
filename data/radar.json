@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 18:58",
+ "generated_at": "2026-12-27 19:28",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 150,
+ "total": 151,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -348,6 +348,24 @@
    "score": 60,
    "summary": "板块内，仅洋河股份和贵州茅台实现上涨；而古井贡酒、皇台酒业、酒鬼酒以及伊力特周跌幅在5%左右，回调幅度相对较大。 　　《每日经济新闻·将进酒》记者注意到，白酒两大龙头贵州茅台和五粮液双双召开大会，定调积极。",
    "url": "https://finance.eastmoney.com/a/202612203959855214.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "40d82372c2d5b5e8",
+   "title": "A股公司年内分红突破2.5万亿；茅台提高2027年代售佣金丨周末要闻速递",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台：持续优化代售机制激励投放实行“赛马式”竞争 　　茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。",
+   "url": "https://finance.eastmoney.com/a/202612273965250854.html",
    "has_report": false,
    "report_id": ""
   },
