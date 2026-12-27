@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 16:28",
+ "generated_at": "2026-12-27 16:58",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 145,
+ "total": 147,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -624,6 +624,23 @@
    "score": 30,
    "summary": "但真正值得琢磨的，是贵州茅台为这个答案配了一整套制度工具：授权合作机制、代售赛马机制、超额累进佣金、数据化考核、五大服务感知体系。",
    "url": "https://finance.eastmoney.com/a/202612273965205471.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5333c24933df537c",
+   "title": "基础计提5%、激励包最高8%，茅台细化2027年渠道激励规则",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "12月14日召开的2026年贵州茅台酒市场工作会明确，2027年市场化改革的主题是全面推进渠道转型、实现服务跃升，茅台要认清与渠道商商业合作伙伴的关系本质，做服务的赋能者、渠道商的引导者。",
+   "url": "https://finance.eastmoney.com/a/202612273965234010.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1355,6 +1372,23 @@
    "score": 0,
    "summary": "贵州茅台年末重磅大会明确代售模式“赛马”机制规则，2027年实行超额累进佣金制度，渠道商“激励包”最高档提至8%。 　　12月26日，2027年贵州茅台酒全国渠道商会在贵阳举行。",
    "url": "https://finance.eastmoney.com/a/202612273965192873.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "30c4092ff8dd3d74",
+   "title": "从“大刀阔斧”到“修炼内功”，茅台酒全面向C进入第二阶段",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日，“以消费者为中心，全面推动渠道转型、服务跃升”为主题的2027年贵州茅台酒全国渠道商会在贵阳召开。对贵州茅台乃至白酒行业来说，这是一场信息量极大的会议。",
+   "url": "https://finance.eastmoney.com/a/202612273965232784.html",
    "has_report": false,
    "report_id": ""
   },
