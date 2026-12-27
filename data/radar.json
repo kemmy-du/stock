@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 08:26",
+ "generated_at": "2026-12-27 08:56",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 137,
+ "total": 138,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -573,6 +573,23 @@
    "score": 30,
    "summary": "公司新闻 　　1、贵州茅台：2027年代售佣金规则明确，基底佣金5%，激励包佣金最高8%。 　　2、大唐发电：潮州三期项目全容量投产，在役总装机容量达到526万千瓦。",
    "url": "https://finance.eastmoney.com/a/202612273965156313.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e160c603fb15bc5e",
+   "title": "海量财经丨茅台实行“佣金制”激励和“赛马式”竞争 经销商：卖好卖差都一样成为过去式",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "事实上，今年3月13日茅台正式落地非标产品代售政策时，涵盖陈年茅台酒（15）、精品茅台酒、生肖酒（经典版、礼盒装）、鼓乐飞天、飞天53度1L贵州茅台酒及53度飞天全系列小容量产品，经销商按销售额获取约5%的佣金，按月结算。",
+   "url": "https://finance.eastmoney.com/a/202612273965161734.html",
    "has_report": false,
    "report_id": ""
   },
