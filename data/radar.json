@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 00:00",
+ "generated_at": "2026-12-28 00:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 150,
+ "total": 151,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1016,6 +1016,23 @@
    "score": 25,
    "summary": "12月27日，主题为“以市场为驱动着力赋能渠道同心全面向C”的2027年贵州茅台酱香酒全国渠道商会在贵阳召开。 　　茅台集团董事长陈华在会上肯定了茅台酱香酒过去一年取得的成绩，他表示，2026年公司产品动销保持了良好势头。",
    "url": "https://finance.eastmoney.com/a/202612273965271457.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "25e15740d8743371",
+   "title": "茅台酱香酒定调2027年市场工作：合同量按季度动态调整",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "12月27日，以“以市场为驱动着力赋能渠道同心全面向C”为主题的贵州茅台酱香酒全国渠道商会在贵阳召开。",
+   "url": "https://finance.eastmoney.com/a/202612273965310172.html",
    "has_report": false,
    "report_id": ""
   },
