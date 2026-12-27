@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 09:26",
+ "generated_at": "2026-12-27 09:56",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 139,
+ "total": 141,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1253,6 +1253,40 @@
    "score": 0,
    "summary": "据悉，贵州茅台（600519.SH）在会上提出，2027年，推动渠道商从“传统经销商”向“品牌运营商”转型。",
    "url": "https://finance.eastmoney.com/a/202612273965162480.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "3f39521fa350eac0",
+   "title": "茅台2027年渠道商会定调：渠道转向品牌运营商 代售实行“赛马”机制",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "面对白酒行业承压之际，贵州茅台给出了2027年的打法。 　　12月26日，2027年贵州茅台酒全国渠道商会召开，茅台集团董事长陈华、总经理王莉及茅台酒销售公司负责人张旭先后发声，将“以消费者为中心、全面推动渠道转型、服务跃升”确定为明年主线。",
+   "url": "https://finance.eastmoney.com/a/202612273965167290.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d7166342388a53c9",
+   "title": "“渠道转型有路径 服务跃升有标尺”，茅台改革向精细深耕进阶",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据悉，2027年代售产品确定为贵州茅台酒陈年（15、30、50）、精品茅台酒、羊年生肖酒（经典款）。",
+   "url": "https://finance.eastmoney.com/a/202612273965167319.html",
    "has_report": false,
    "report_id": ""
   },
