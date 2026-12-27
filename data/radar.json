@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 19:58",
+ "generated_at": "2026-12-27 20:29",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 151,
+ "total": 152,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1458,6 +1458,23 @@
    "score": 0,
    "summary": "白酒板块的贵州茅台；计算机板块的拓维信息、常山北明；PCB板块的胜宏科技、沪电股份，近一周也均遭到融资资金净偿还。",
    "url": "https://finance.eastmoney.com/a/202612273965246341.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4b011857a2383fa9",
+   "title": "茅台集团王莉：让决策权回归市场和需求 做好茅台酱香酒市场工作",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "茅台酱香酒不是“附属”，而是茅台集团、贵州茅台的战略级业务板块。独立运行12年以来，茅台酱香酒的规模、利润都已经处于行业前列。茅台酱香酒从原来大树底下的一棵“小树苗”，已经成长为一棵独立的“树”。",
+   "url": "https://finance.eastmoney.com/a/202612273965259391.html",
    "has_report": false,
    "report_id": ""
   },
