@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 07:56",
+ "generated_at": "2026-12-27 08:26",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 136,
+ "total": 137,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -54,6 +54,24 @@
    "score": 170,
    "summary": "与之形成鲜明对比的是，以银行、航运港口为代表的红利防御板块逆势走强，招商港口、青岛港、瀚蓝环境、华新建材、中信银行创出历史新高，农业银行、工商银行、中国石油、贵州茅台等权重蓝筹同步收红。",
    "url": "https://stock.eastmoney.com/a/202612253964374941.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "134c8211cff8ea5a",
+   "title": "突发，约20架美军机向佛罗里达州集结；霍尔木兹海峡，油轮爆炸起火；个人所得税App，更名了；河南多地麦当劳停业，最新回应丨每经早参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "利好"
+   ],
+   "score": 130,
+   "summary": "茅台酒代售制“赛马”规则发布 　　贵州茅台（SH600519，股价1531.49元，市值1.91万亿元）：12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。会上，备受关注的“代售赛马机制”终于公布。",
+   "url": "https://finance.eastmoney.com/a/202612273965154672.html",
    "has_report": false,
    "report_id": ""
   },
