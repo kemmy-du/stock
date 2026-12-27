@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 08:56",
+ "generated_at": "2026-12-27 09:26",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 138,
+ "total": 139,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1236,6 +1236,23 @@
    "score": 25,
    "summary": "贵州茅台：微信公众号12月19日消息，12月14日，2026年贵州茅台酒市场工作会在会议中心召开。会议要求，要紧紧锚定渠道协同、服务跃升两大方向，聚焦重点攻坚，切实提升精细化运营水平和市场化运营质效。",
    "url": "https://finance.eastmoney.com/a/202612203959801452.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d933d525a5ae9da1",
+   "title": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据悉，贵州茅台（600519.SH）在会上提出，2027年，推动渠道商从“传统经销商”向“品牌运营商”转型。",
+   "url": "https://finance.eastmoney.com/a/202612273965162480.html",
    "has_report": false,
    "report_id": ""
   },
