@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 20:29",
+ "generated_at": "2026-12-27 20:59",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 152,
+ "total": 153,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1033,6 +1033,23 @@
    "score": 25,
    "summary": "半年度业绩说明会上，管理层进一步明确渠道统筹方向：所有茅台集团子公司、上市公司子公司、惠群公司原销售的贵州茅台酒，计划于年内有序回到贵州茅台酒销售有限公司。这意味着多头出货通道并行的格局开始收口，货权与投放规则向销售公司统一。",
    "url": "https://finance.eastmoney.com/a/202612273965246739.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f76296b8e79e2ec4",
+   "title": "茅台酱香酒按季度动态调整合同签约量，根据动销可增可减",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "12月27日，主题为“以市场为驱动着力赋能渠道同心全面向C”的2027年贵州茅台酱香酒全国渠道商会在贵阳召开。 　　茅台集团董事长陈华在会上肯定了茅台酱香酒过去一年取得的成绩，他表示，2026年公司产品动销保持了良好势头。",
+   "url": "https://finance.eastmoney.com/a/202612273965271457.html",
    "has_report": false,
    "report_id": ""
   },
