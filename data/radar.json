@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 13:57",
+ "generated_at": "2026-12-27 14:27",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 143,
+ "total": 144,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1321,6 +1321,23 @@
    "score": 0,
    "summary": "具体来看，截至12月24日收盘，主动ETF持仓市值TOP3排名均维持过往格局，榜首贵州茅台持股市值合计4.26亿元，较上周微升0.06亿元，持有产品数仍为6只；12只产品集中持有美的集团，持股市值3.4亿元较上周增加0.07亿元；招商银行持股市值2.77亿元，较上周增加0.1亿元。",
    "url": "https://finance.eastmoney.com/a/202612273965181485.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "77ba0298c4138a96",
+   "title": "重磅信号！茅台集团，2027年大转型",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台年末重磅大会明确代售模式“赛马”机制规则，2027年实行超额累进佣金制度，渠道商“激励包”最高档提至8%。 　　12月26日，2027年贵州茅台酒全国渠道商会在贵阳举行。",
+   "url": "https://finance.eastmoney.com/a/202612273965192873.html",
    "has_report": false,
    "report_id": ""
   },
