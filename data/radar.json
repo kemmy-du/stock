@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 02:00",
+ "generated_at": "2026-12-28 02:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 153,
+ "total": 154,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1339,6 +1339,23 @@
    "score": 25,
    "summary": "消息面上，四季度以来，沪深300指数权重股贵州茅台、宁德时代、工商银行等中期分红相继落地，显示头部公司重视股东回报。其中，贵州茅台派现约320.02亿元，为其启动中期分红以来金额最高的一次。",
    "url": "https://stock.eastmoney.com/a/202612213960001362.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dc952d9879c82005",
+   "title": "加速改革深化转型 茅台全面向“C”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日、27日，2027年贵州茅台酒全国渠道商会和2027年贵州茅台酱香酒全国渠道商会相继举行。 　　两场会议，透露了关键时刻之下茅台深度转型的路径选择。",
+   "url": "https://finance.eastmoney.com/a/202612283965333150.html",
    "has_report": false,
    "report_id": ""
   },
