@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 01:00",
+ "generated_at": "2026-12-28 01:30",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 151,
+ "total": 153,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -335,6 +335,23 @@
    "report_id": ""
   },
   {
+   "id": "587d420cd1276f49",
+   "title": "年末分红回购增持齐发力 A股上市公司真金白银回馈投资者",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "12月18日，贵州茅台完成2026年中期权益分派。按照此前公布的方案，本次利润分配以方案实施前的公司总股本为基数，每股派发现金红利25.60元（含税），共计派发现金红利320.02亿元（含税）。 　　近期还有多家上市公司陆续披露分红实施安排。",
+   "url": "https://finance.eastmoney.com/a/202612283965325140.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "40d82372c2d5b5e8",
    "title": "A股公司年内分红突破2.5万亿；茅台提高2027年代售佣金丨周末要闻速递",
    "stock_code": "600519",
@@ -540,6 +557,23 @@
    "score": 55,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.19亿元、3.49亿元、2.75亿元。 　　贵州茅台是A股白酒龙头企业。华创证券研报指出，公司中期分红金额创新高兑现承诺，重视股东回报，长期主义一以贯之。",
    "url": "https://finance.eastmoney.com/a/202612213960012478.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "db1f4cbc4c8200df",
+   "title": "贵州茅台健全厂商合作机制",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "本报记者冯雨瑶 　　12月26日，2027年贵州茅台酒全国渠道商会于贵阳召开。会上，贵州茅台酒股份有限公司（以下简称“贵州茅台”）董事长陈华表示，2027年，贵州茅台将持续推动全面向“C”各项举措落地落实，通过渠道转型与精细化运营，推动营销市场化改革走向纵深。",
+   "url": "https://finance.eastmoney.com/a/202612283965322668.html",
    "has_report": false,
    "report_id": ""
   },
