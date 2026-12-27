@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 12:27",
+ "generated_at": "2026-12-27 12:57",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
@@ -590,6 +590,23 @@
    "score": 30,
    "summary": "事实上，今年3月13日茅台正式落地非标产品代售政策时，涵盖陈年茅台酒（15）、精品茅台酒、生肖酒（经典版、礼盒装）、鼓乐飞天、飞天53度1L贵州茅台酒及53度飞天全系列小容量产品，经销商按销售额获取约5%的佣金，按月结算。",
    "url": "https://finance.eastmoney.com/a/202612273965161734.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fb39d583e8cee0f3",
+   "title": "茅台明确2027年代售制“赛马”规则 渠道商佣金最高8%！段永平评论",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "▲贵州茅台酒全国渠道商会现场据贵州茅台公众号 　　茅台集团党委书记、董事长陈华在会上提及，2027年，茅台将推行代售“赛马”激励机制，通过梯度化的佣金政策、省级层面的产品统筹调剂。",
+   "url": "https://finance.eastmoney.com/a/202612273965185312.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1236,23 +1253,6 @@
    "score": 25,
    "summary": "贵州茅台：微信公众号12月19日消息，12月14日，2026年贵州茅台酒市场工作会在会议中心召开。会议要求，要紧紧锚定渠道协同、服务跃升两大方向，聚焦重点攻坚，切实提升精细化运营水平和市场化运营质效。",
    "url": "https://finance.eastmoney.com/a/202612203959801452.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "d933d525a5ae9da1",
-   "title": "茅台明确代售制“赛马”规则，渠道商佣金最高档提至8%",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-27",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "据悉，贵州茅台（600519.SH）在会上提出，2027年，推动渠道商从“传统经销商”向“品牌运营商”转型。",
-   "url": "https://finance.eastmoney.com/a/202612273965162480.html",
    "has_report": false,
    "report_id": ""
   },
