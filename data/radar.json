@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-27 15:27",
+ "generated_at": "2026-12-27 15:57",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 144,
+ "total": 145,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -607,6 +607,23 @@
    "score": 30,
    "summary": "▲贵州茅台酒全国渠道商会现场据贵州茅台公众号 　　茅台集团党委书记、董事长陈华在会上提及，2027年，茅台将推行代售“赛马”激励机制，通过梯度化的佣金政策、省级层面的产品统筹调剂。",
    "url": "https://finance.eastmoney.com/a/202612273965185312.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "56126b72122b3451",
+   "title": "从“卖酒”到“卖生活方式”！2027贵州茅台酒全国渠道商会 释放哪些关键信号？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-27",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "但真正值得琢磨的，是贵州茅台为这个答案配了一整套制度工具：授权合作机制、代售赛马机制、超额累进佣金、数据化考核、五大服务感知体系。",
+   "url": "https://finance.eastmoney.com/a/202612273965205471.html",
    "has_report": false,
    "report_id": ""
   },
