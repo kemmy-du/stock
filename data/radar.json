@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 10:02",
+ "generated_at": "2026-12-28 10:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 162,
+ "total": 164,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -385,6 +385,23 @@
    "score": 55,
    "summary": "12月26日至27日，2027年贵州茅台酒全国渠道商会和2027年贵州茅台酱香酒全国渠道商会相继召开。2027年，茅台将对渠道商实施“赛马”机制，配套实行“超额累进激励”佣金制度。 　　12月27日，智元发布预告称，智元超拟人高阶智能机器人NORA将于12月29日发布。",
    "url": "https://finance.eastmoney.com/a/202612283965353441.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4ccfb798a1be2e22",
+   "title": "年末分红回购集中落地，投资者回报制度化预期强化｜红利早参",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "数据显示，12月1日至24日，121家公司实施分红，金额1811.39亿元，含建设银行、贵州茅台等；581家公司实施回购16.86亿股，金额201.86亿元。业内人士称，年末分红回购集中落地反映现金流与股东回报意识改善，投资者回报正逐步制度化。",
+   "url": "https://stock.eastmoney.com/a/202612283965430424.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1495,6 +1512,23 @@
    "score": 0,
    "summary": "据《证券时报》报道，12月26日，2027年贵州茅台酒全国渠道商会召开，茅台集团董事长陈华、总经理王莉及茅台酒销售公司负责人张旭先后发声，将“以消费者为中心、全面推动渠道转型、服务跃升”确定为明年主线。",
    "url": "https://finance.eastmoney.com/a/202612283965419279.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7a4a596ae013124f",
+   "title": "“股王”，再创反弹新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "今天早盘，白酒板块上涨，迎驾贡酒、古井贡酒等个股涨幅居前，此外，“股王”贵州茅台上涨，盘中股价再创反弹新高。 　　国泰海通证券表示，白酒行业春节验证窗口即将到来，重点关注开瓶与动销、大单品批价表现与渠道回款节奏。",
+   "url": "https://finance.eastmoney.com/a/202612283965437428.html",
    "has_report": false,
    "report_id": ""
   },
