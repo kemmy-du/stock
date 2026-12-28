@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 11:02",
+ "generated_at": "2026-12-28 11:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 164,
+ "total": 166,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -127,6 +127,24 @@
    "score": 95,
    "summary": "10月28日，贵州银行公告称，已收到中国贵州茅台酒厂（集团）有限责任公司当日出具的意向函。根据意向函，在满足相关前提条件后，茅台集团有意认购不超过6.19亿股内资股。截至10月28日，茅台集团持有贵州银行已发行总股本的12%。",
    "url": "https://bank.eastmoney.com/a/202612243963435749.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "83b52e6ca74a1642",
+   "title": "近15亿元“红包雨”来了，生益科技涨超3%！A股年内分红已超2.5万亿元，红利质量ETF汇添富(561650)指数冲高回落",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "上涨方面，陕西煤业涨超1%，中国海油、新和成小幅上涨；下跌方面，美的集团、海康威视、东阿阿胶、亿联网络、天山铝业、贵州茅台、招商银行小幅下跌。",
+   "url": "https://stock.eastmoney.com/a/202612283965458448.html",
    "has_report": false,
    "report_id": ""
   },
@@ -645,6 +663,23 @@
    "score": 30,
    "summary": "震荡市场行情中，贵州茅台表现坚挺，12月以来累计上涨6.36%，A股股价前10的个股中，贵州茅台成为12月以来唯一上涨标的。 仅7个月，千元股从5只到1只 　　今年5月12日，中际旭创收盘价首次站上千元，A股千元股数量首次达到5只。然而，仅过去约7个月，这一阵营就只剩1只。",
    "url": "https://finance.eastmoney.com/a/202612283965362895.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "31bb6ceb26268572",
+   "title": "不竭泽而渔、不唯指标：茅台酱香酒“三端发力”同心向C",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "作为贵州茅台完善品牌矩阵、培育大众消费、巩固市场底盘、拓展增长空间的重要战略板块，茅台酱香酒新一年如何继续推进市场化转型，备受关注。",
+   "url": "https://finance.eastmoney.com/a/202612283965460937.html",
    "has_report": false,
    "report_id": ""
   },
