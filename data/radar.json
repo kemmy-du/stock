@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 09:31",
+ "generated_at": "2026-12-28 10:02",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 161,
+ "total": 162,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1478,6 +1478,23 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
    "url": "https://finance.eastmoney.com/a/202612283965392723.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "cbee7eb633dc3935",
+   "title": "茅台陈华：白酒进入减量竞争，“少喝酒、喝好酒”将成为长期主流",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据《证券时报》报道，12月26日，2027年贵州茅台酒全国渠道商会召开，茅台集团董事长陈华、总经理王莉及茅台酒销售公司负责人张旭先后发声，将“以消费者为中心、全面推动渠道转型、服务跃升”确定为明年主线。",
+   "url": "https://finance.eastmoney.com/a/202612283965419279.html",
    "has_report": false,
    "report_id": ""
   },
