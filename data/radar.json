@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 22:34",
+ "generated_at": "2026-12-28 23:04",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 186,
+ "total": 187,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1242,6 +1242,23 @@
    "score": 25,
    "summary": "贵州茅台三季报显示，今年前三季度茅台酱香酒实现收入179.69亿元。陈华在会上表示，茅台酱香酒营收已可排到白酒行业第四位。而在2024年，这一位置还在行业前六左右。 　　不过，陈华同时提醒，不能把动销恢复简单等同于调整全面结束。",
    "url": "https://finance.eastmoney.com/a/202612283965661370.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "155acd1051e32966",
+   "title": "一年清盘11只！老牌公募国联安基金怎么了？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "以其中的偏股混基国联安行业领先混合为例，一方面呼荣权在投资中的问题是频繁换股，比如最近四个季度的第一重仓股都不同，去年四季报时是中国东航，今年一季报时是贵州茅台，二季报时是国城矿业，三季报又变成了港股贝壳。",
+   "url": "https://finance.eastmoney.com/a/202612283965974833.html",
    "has_report": false,
    "report_id": ""
   },
