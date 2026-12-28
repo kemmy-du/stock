@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 14:02",
+ "generated_at": "2026-12-28 14:32",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 168,
+ "total": 171,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1599,6 +1599,57 @@
    "score": 0,
    "summary": "今天早盘，白酒板块上涨，迎驾贡酒、古井贡酒等个股涨幅居前，此外，“股王”贵州茅台上涨，盘中股价再创反弹新高。 　　国泰海通证券表示，白酒行业春节验证窗口即将到来，重点关注开瓶与动销、大单品批价表现与渠道回款节奏。",
    "url": "https://finance.eastmoney.com/a/202612283965437428.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "01f3ea05b882dab7",
+   "title": "年终盘点|白酒销售“革命” 直营动了谁的奶酪",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "在12月26日举行的2027年贵州茅台酒全国渠道商会上，茅台管理层继续明确推动渠道商从“传统经销商”向“品牌运营商”转型，但在激励方式上却进行了调整。",
+   "url": "https://finance.eastmoney.com/a/202612283965549774.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e0947865797c6f3a",
+   "title": "“三心”齐力：茅台酱香酒赋能渠道、厂商同心向C",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "茅台酱香酒不是“附属”，而是茅台集团、贵州茅台的战略级业务板块。独立运行12年以来，茅台酱香酒的规模、利润都已经处于行业前列。茅台酱酒从原来大树底下的一棵“小树苗”，已经成长为一棵独立的“树”。",
+   "url": "https://finance.eastmoney.com/a/202612283965544462.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "67fb63ab06e37975",
+   "title": "茅台酱香酒渠道库率先实现出清 2027年打造60亿级王子酒、培育10亿级华茅酒",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "会上，茅台酱香酒公司党委书记、董事长谢钦卿作《贵州茅台酱香酒2026年度市场报告及2027年市场政策解读》。",
+   "url": "https://finance.eastmoney.com/a/202612283965548959.html",
    "has_report": false,
    "report_id": ""
   },
