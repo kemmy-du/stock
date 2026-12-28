@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 14:32",
+ "generated_at": "2026-12-28 15:02",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 171,
+ "total": 173,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1650,6 +1650,40 @@
    "score": 0,
    "summary": "会上，茅台酱香酒公司党委书记、董事长谢钦卿作《贵州茅台酱香酒2026年度市场报告及2027年市场政策解读》。",
    "url": "https://finance.eastmoney.com/a/202612283965548959.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6438b2068a79053b",
+   "title": "【焦点】放量超5成！红利质量ETF招商(159209)盘中吸金近2000万，红利底仓跨年的来了？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "指数第一大权重为贵州茅台，其进攻性靠集中与弹性换来、代价是回撤；调仓后股息率与纯高股息策略的定位差异进一步拉大，可结合自身风险承受能力审慎关注。",
+   "url": "https://stock.eastmoney.com/a/202612283965558876.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "567d2cb1e25a2126",
+   "title": "茅台的精细化运营 落在哪一环",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。",
+   "url": "https://finance.eastmoney.com/a/202612283965552164.html",
    "has_report": false,
    "report_id": ""
   },
