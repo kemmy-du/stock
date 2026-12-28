@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 17:03",
+ "generated_at": "2026-12-28 17:33",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 178,
+ "total": 179,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1208,6 +1208,23 @@
    "score": 25,
    "summary": "其中不乏建设银行、贵州茅台等龙头企业。分红密集落地的同时，上市公司回购增持也保持较高活跃度。数据显示，12月1日至12月24日，共有581家上市公司实施股份回购，回购16.86亿股，回购金额合计201.86亿元。",
    "url": "https://finance.eastmoney.com/a/202612283965383261.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d062d62300aa6380",
+   "title": "茅台酱香酒部署2027年渠道工作：不再层层压货，把投放依据交还给真实动销",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "贵州茅台三季报显示，今年前三季度茅台酱香酒实现收入179.69亿元。陈华在会上表示，茅台酱香酒营收已可排到白酒行业第四位。而在2024年，这一位置还在行业前六左右。 　　不过，陈华同时提醒，不能把动销恢复简单等同于调整全面结束。",
+   "url": "https://finance.eastmoney.com/a/202612283965661370.html",
    "has_report": false,
    "report_id": ""
   },
