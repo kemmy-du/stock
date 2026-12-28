@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 15:02",
+ "generated_at": "2026-12-28 15:33",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 173,
+ "total": 175,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1684,6 +1684,40 @@
    "score": 0,
    "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开。",
    "url": "https://finance.eastmoney.com/a/202612283965552164.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "603de2f5da677b55",
+   "title": "A股收报：三大指数涨跌不一，转基因、光纤概念领涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "成交额居前的10只个股分别为：中际旭创成交113.20亿元，新易盛成交89.04亿元，宁德时代成交71.42亿元，电科网安成交52.35亿元，寒武纪成交49.10亿元，东山精密成交47.41亿元，长鑫科技成交47.16亿元，天孚通信成交45.94亿元，常山北明成交43.42亿元，贵州茅台成交",
+   "url": "https://finance.eastmoney.com/a/202612283965577471.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fe86cf26a0e24ef9",
+   "title": "放量近100%！红利质量ETF招商（159209）大幅“吸金”超4400万元，中信证券：质量与类红利为底仓",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "需注意，国信证券同时提示，红利质量险资超配分位达92%、存在局部拥挤；指数第一大权重为贵州茅台，其进攻性靠集中与弹性换来、代价是回撤；调仓后股息率与纯高股息策略的定位差异进一步拉大，可结合自身风险承受能力审慎关注，不宜将单日放量流入简单外推为红利质量趋势性行情的确认。",
+   "url": "https://stock.eastmoney.com/a/202612283965575684.html",
    "has_report": false,
    "report_id": ""
   },
