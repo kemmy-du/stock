@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 07:31",
+ "generated_at": "2026-12-28 08:01",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 157,
+ "total": 158,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -611,6 +611,23 @@
    "score": 30,
    "summary": "本报记者冯雨瑶 　　12月26日，2027年贵州茅台酒全国渠道商会于贵阳召开。会上，贵州茅台酒股份有限公司（以下简称“贵州茅台”）董事长陈华表示，2027年，贵州茅台将持续推动全面向“C”各项举措落地落实，通过渠道转型与精细化运营，推动营销市场化改革走向纵深。",
    "url": "https://finance.eastmoney.com/a/202612283965322668.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e0fd93c785e398e0",
+   "title": "高股息+高成长+高盈利，这12股超跌！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "震荡市场行情中，贵州茅台表现坚挺，12月以来累计上涨6.36%，A股股价前10的个股中，贵州茅台成为12月以来唯一上涨标的。 仅7个月，千元股从5只到1只 　　今年5月12日，中际旭创收盘价首次站上千元，A股千元股数量首次达到5只。然而，仅过去约7个月，这一阵营就只剩1只。",
+   "url": "https://finance.eastmoney.com/a/202612283965362895.html",
    "has_report": false,
    "report_id": ""
   },
