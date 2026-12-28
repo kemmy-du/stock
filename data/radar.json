@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 18:03",
+ "generated_at": "2026-12-28 18:33",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 180,
+ "total": 181,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1803,6 +1803,23 @@
    "score": 0,
    "summary": "但随着市场对于CPO 等新技术路线冲击传统可插拔光模块、海外云厂商资本开支增速放缓等利空的忧虑加剧，CPO概念经历上半年的加速赶顶后遭遇深幅回调，易中天”光模块三巨头总市值从6月下旬一度达到1.7个贵州茅台缩水至仅有0.7个贵州茅台的水平，其中中际旭创股价从历史高点回撤超70%，新易盛",
    "url": "https://finance.eastmoney.com/a/202612283965703091.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e00d38f4bf440227",
+   "title": "爱美客控股子公司仲裁败诉，需赔偿3.31亿元丨ESG热搜榜",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "明晟上调贵州茅台ESG评级至AA 　　日前，指数公司明晟（MSCI）在最新的环境、社会及治理（ESG）评级结果中，将贵州茅台的2026年ESG评级上调至AA。这是继2024年由B级升至BBB级、2025年提升至A级之后，茅台在明晟ESG评级中连续三年提升。",
+   "url": "https://finance.eastmoney.com/a/202612283965730679.html",
    "has_report": false,
    "report_id": ""
   },
