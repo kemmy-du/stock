@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-28 09:01",
+ "generated_at": "2026-12-28 09:31",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 160,
+ "total": 161,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1461,6 +1461,23 @@
    "score": 0,
    "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开，主题为“以消费者为中心，全面推动渠道转型、服务跃升”。对于备受关注的渠道商代售模式“赛马”机制，此次会议进一步明确相关规则。",
    "url": "https://forex.eastmoney.com/a/202612283965378474.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "180b119338a7d073",
+   "title": "主动ETF十大重仓股：长江电力升至第5，中际旭创降至第6",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-28",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612283965392723.html",
    "has_report": false,
    "report_id": ""
   },
