@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 07:06",
+ "generated_at": "2026-12-29 07:36",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 173,
+ "total": 174,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1106,6 +1106,23 @@
    "score": 25,
    "summary": "此前，贵州茅台酒股份有限公司2026年中期分红已于12月18日实施。该公司以总股本12.5亿股为基数，每股派发现金红利25.6元（含税），共计拟派发现金红利320.02亿元（含税），创公司中期分红历史新高。",
    "url": "https://finance.eastmoney.com/a/202612293966079777.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "30c9cd2e62d9ed22",
+   "title": "股民们，这里有1811.39亿元请查收！（PS：今年A股最后一批机会来了）",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "Wind以股权登记日统计的数据显示，12月1日至24日，共计121家公司实施分红，现金分红总额达1811.39亿元，建设银行、贵州茅台等行业龙头均在列。",
+   "url": "https://finance.eastmoney.com/a/202612293966137078.html",
    "has_report": false,
    "report_id": ""
   },
