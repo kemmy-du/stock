@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 12:07",
+ "generated_at": "2026-12-29 12:37",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 187,
+ "total": 190,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -732,6 +732,23 @@
    "score": 30,
    "summary": "未进入TOP100的贵州茅台和泡泡玛特说明了另一个问题：较高的品牌知名度、盈利能力或营收增速，并不必然意味着企业具有较强的品牌成长力。贵州茅台2025年毛利率为91.2%，增长力和责任力均进入前20名，研发费用率约为0.1%，海外收入占营业总收入的2.8%。",
    "url": "https://finance.eastmoney.com/a/202612293966623382.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d6e2c3b66a2fae8b",
+   "title": "茅台酱香酒的“成年礼”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "——从2027年全国渠道商会看“第二增长曲线”的成色 　　12月27日，2027年贵州茅台酱香酒全国渠道商会在贵阳召开，主题为“以市场为驱动着力赋能渠道同心全面向C”。这是茅台酱香酒独立运行的第12年。",
+   "url": "https://finance.eastmoney.com/a/202612293966652050.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1701,6 +1718,40 @@
    "score": 0,
    "summary": "个股方面，电科网安获融资净买入1.45亿元，位列全市场首位；融资净买入额居前的还有中芯国际、永鼎股份、宇信科技、藏格矿业、启明星辰、长飞光纤、新华保险、新锐股份、贵州茅台。",
    "url": "https://finance.eastmoney.com/a/202612293966606429.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e39a9d3708d26538",
+   "title": "陈华判断白酒进入减量竞争，茅台启动赛马机制",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "改革一年，最直观的变化体现在贵州茅台的收入结构上。 　　财报显示，贵州茅台今年前三季度营收1309亿元，同比微增1.94%；归母净利润644.67亿元，同比微降0.25%。",
+   "url": "https://finance.eastmoney.com/a/202612293966658386.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5b42273e2b8d7c20",
+   "title": "茅台酱香酒的2027“减法”：更名、向C与滋养渠道",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "本文来源：时代周报作者：幸雯雯 　　岁末的贵阳，一场关于贵州茅台酱香酒2027年走向的全国渠道商会，释放出了不少新信号。",
+   "url": "https://finance.eastmoney.com/a/202612293966652957.html",
    "has_report": false,
    "report_id": ""
   },
