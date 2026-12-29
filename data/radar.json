@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 22:10",
+ "generated_at": "2026-12-29 22:40",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 201,
+ "total": 202,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1941,6 +1941,23 @@
    "score": 0,
    "summary": "12月26日、27日，2027年贵州茅台酒全国渠道商会和2027年贵州茅台酱香酒全国渠道商会相继在贵阳举行。这两场被视为来年市场风向标的会议，回应的其实是同一个问题：当渠道溢价退潮，茅台的价值究竟锚定在哪里？",
    "url": "https://finance.eastmoney.com/a/202612293967105182.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1924f8f5e8713b23",
+   "title": "浙商证券维持贵州茅台“买入”评级 2027年改革红利加速释放",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "观点网讯：12月29日，浙商证券日前发表研报，维持贵州茅台“买入”评级，并指出贵州茅台2027年改革红利加速释放，消费群体有望持续拓张。",
+   "url": "https://finance.eastmoney.com/a/202612293967163019.html",
    "has_report": false,
    "report_id": ""
   },
