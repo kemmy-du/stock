@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 15:08",
+ "generated_at": "2026-12-29 15:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 193,
+ "total": 194,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1210,6 +1210,23 @@
    "url": "https://finance.eastmoney.com/a/202612223961294672.html",
    "has_report": false,
    "report_id": ""
+  },
+  {
+   "id": "1702e0c39f69995c",
+   "title": "沃格光电:江西沃格光电集团股份有限公司关于完成注册资本工商变更登记的公告",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "公司注册资本变更",
+   "url": "https://data.eastmoney.com/notices/detail/603773/AN202612291833305055.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
   },
   {
    "id": "a6b96e7d6b33f74c",
