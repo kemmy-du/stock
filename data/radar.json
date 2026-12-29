@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 16:08",
+ "generated_at": "2026-12-29 17:08",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 194,
+ "total": 195,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1820,6 +1820,23 @@
    "score": 0,
    "summary": "截至14时23分，中证红利质量涨0.15%，红利质量ETF招商(159209)盘中三连升，贵州茅台、美的集团、招商银行力挺。",
    "url": "https://stock.eastmoney.com/a/202612293966724345.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "16de32f39e9a7136",
+   "title": "深沪北百元股数量达145只，科创板股票占49.66%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1532.00元，上涨0.26%，其次是寒武纪、源杰科技等，最新收盘价分别为841.47元、716.80元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨0.97%，跑赢沪指0.72个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612293966834572.html",
    "has_report": false,
    "report_id": ""
   },
