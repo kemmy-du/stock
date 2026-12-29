@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 09:36",
+ "generated_at": "2026-12-29 10:07",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 180,
+ "total": 182,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -267,6 +267,23 @@
    "score": 60,
    "summary": "12月28日，贵州茅台、泸州老窖的市盈率均为23倍；2022年净利润10.49亿元的酒鬼酒，2025年亏损3395万元，2026年前三季度净利润0.05亿元，总市值约100亿元。",
    "url": "https://finance.eastmoney.com/a/202612293966537370.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "629238524774d8f0",
+   "title": "沪深300指数下跌0.07%，沪深300ETF平安(510390)近5个交易日净流入3.86亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "数据显示，截至2026年11月30日，沪深300指数(000300)前十大权重股分别为贵州茅台、中国平安、中际旭创、宁德时代、招商银行、美的集团、紫金矿业、长江电力、药明康德、寒武纪，前十大权重股合计占比22.13%。",
+   "url": "https://stock.eastmoney.com/a/202612293966581864.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1174,6 +1191,23 @@
    "score": 25,
    "summary": "浙商证券研报指出，贵州茅台是白酒行业龙头，主营茅台酒及酱香系列酒的生产销售。",
    "url": "https://finance.eastmoney.com/a/202612293966575367.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "058b6ac95ccd6028",
+   "title": "净流入9连阳，7亿砸向中证红利ETF招商(515080)！红利仍是岁末年初底仓？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "分红层面，12月1日至12月24日共有121家上市公司实施分红、现金分红金额合计1811.39亿元，建设银行、贵州茅台等龙头集中落地，高股息资产的现金回报确定性持续强化。 　　12月28日中证红利涨0.32%、成交额3.36亿元，资金从成长赛道向红利避险的迁移仍在延续。",
+   "url": "https://stock.eastmoney.com/a/202612293966590748.html",
    "has_report": false,
    "report_id": ""
   },
