@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 09:06",
+ "generated_at": "2026-12-29 09:36",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 177,
+ "total": 180,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -250,6 +250,23 @@
    "score": 60,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
    "url": "https://finance.eastmoney.com/a/202612293966428872.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ad04ab38558314d7",
+   "title": "西凤换帅：百亿收入之后杨宏亮如何破局",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "12月28日，贵州茅台、泸州老窖的市盈率均为23倍；2022年净利润10.49亿元的酒鬼酒，2025年亏损3395万元，2026年前三季度净利润0.05亿元，总市值约100亿元。",
+   "url": "https://finance.eastmoney.com/a/202612293966537370.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1144,6 +1161,23 @@
    "report_id": ""
   },
   {
+   "id": "d32177173e175da1",
+   "title": "主动ETF最新持仓：药明康德获大幅增持，京沪高铁居增持首位",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "浙商证券研报指出，贵州茅台是白酒行业龙头，主营茅台酒及酱香系列酒的生产销售。",
+   "url": "https://finance.eastmoney.com/a/202612293966575367.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "e93839fd2596d5e1",
    "title": "【五大信披媒体精华摘要】12月28日",
    "stock_code": "600519",
@@ -1531,6 +1565,23 @@
    "score": 0,
    "summary": "七月变盘：Meta的“无心之举”，引爆了AI恐慌 　　7月2日，Meta计划出售闲置AI算力的消息发酵，“算力过剩”的恐慌引发全球科技股“黑色星期四”，创业板指单日大跌5.71%创年内纪录，新易盛、中际旭创单日市值各蒸发约900亿元——要知道，中际旭创6月的市值还一度超越贵州茅台。",
    "url": "https://stock.eastmoney.com/a/202612293966295067.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c8f65eb9a4ddecfb",
+   "title": "资金布局A股核心资产，中证A500ETF国泰（159338）上一交易日获1.57亿元资金净流入",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "该指数前十大成分股为中际旭创、贵州茅台、宁德时代、中国平安、新易盛、招商银行、紫金矿业、药明康德、美的集团、长江电力。汇聚众多行业核心标的的中证A500指数，有望为投资者把握优质资产中长期发展红利提供高效便捷的配置工具。",
+   "url": "https://stock.eastmoney.com/a/202612293966558462.html",
    "has_report": false,
    "report_id": ""
   },
