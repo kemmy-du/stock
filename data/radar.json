@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 19:09",
+ "generated_at": "2026-12-29 19:39",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 196,
+ "total": 198,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -437,6 +437,24 @@
    "score": 60,
    "summary": "6458.52 688652 京仪装备 -6.15 5.45 -5713.04 688396 华润微 -2.70 0.83 -5510.75 688126 沪硅产业 -0.61 1.61 -5426.41 300054 鼎龙股份 -3.24 1.72 -5255.30 603773 沃格光电",
    "url": "https://finance.eastmoney.com/a/202612223961308545.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "bf536af5d11b9a35",
+   "title": "沃格光电：完成注册资本工商变更 变更为224678633元",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "证券日报网讯12月29日，沃格光电发布公告称，公司召开董事会及股东会并审议通过了《关于变更注册资本及修订〈公司章程〉的议案》。",
+   "url": "https://finance.eastmoney.com/a/202612293966954234.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
   },
@@ -1854,6 +1872,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，药明康德位居首位；贵州茅台和寒武纪分居二、三位。 　　从深股通前十大成交个股来看，中际旭创位居首位；宁德时代和深信服分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，网络安全、旅游酒店等板块涨幅居前，电池、煤炭等板块跌幅居前。",
    "url": "https://finance.eastmoney.com/a/202612293966876564.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "9bbe58844cdafda3",
+   "title": "行业观察｜渠道之问：面向2027，贵州茅台如何“蹄疾步稳”？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2026年12月26日，以“以消费者为中心，全面推动渠道转型、服务跃升”为主题的2027年贵州茅台酒全国渠道商会在贵阳举行。 　　这是白酒行业步入调整“深水区”阶段，贵州茅台（600519.SH）举行的一场承上启下的重要活动。",
+   "url": "https://finance.eastmoney.com/a/202612293966958073.html",
    "has_report": false,
    "report_id": ""
   },
