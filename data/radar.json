@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 10:07",
+ "generated_at": "2026-12-29 10:37",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 182,
+ "total": 185,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1212,6 +1212,23 @@
    "report_id": ""
   },
   {
+   "id": "6227f318d934e08e",
+   "title": "9天7亿！中证红利ETF招商（515080）净流入领跑同类，跨年红利如何配置？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "据业内人士统计，分红层面，12月1日至12月24日共有121家上市公司实施分红、现金分红金额合计1811.39亿元，建设银行、贵州茅台等龙头集中落地，高股息资产的现金回报确定性持续强化。",
+   "url": "https://stock.eastmoney.com/a/202612293966604892.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "e93839fd2596d5e1",
    "title": "【五大信披媒体精华摘要】12月28日",
    "stock_code": "600519",
@@ -1616,6 +1633,40 @@
    "score": 0,
    "summary": "该指数前十大成分股为中际旭创、贵州茅台、宁德时代、中国平安、新易盛、招商银行、紫金矿业、药明康德、美的集团、长江电力。汇聚众多行业核心标的的中证A500指数，有望为投资者把握优质资产中长期发展红利提供高效便捷的配置工具。",
    "url": "https://stock.eastmoney.com/a/202612293966558462.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0fbfcd5ebb1f4a6f",
+   "title": "17股获杠杆资金净买入超5000万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "601869 长飞光纤 7.59 7794.23 189754.90 2.08 通信 601336 新华保险 -0.92 7546.10 461553.96 4.27 非银金融 688257 新锐股份 15.58 6838.47 95564.56 8.45 机械设备 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612293966617145.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dae51a39516d0588",
+   "title": "资金风向标 | 12月28日两融余额减少44.32亿元 电科网安获融资净买入1.45亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股方面，电科网安获融资净买入1.45亿元，位列全市场首位；融资净买入额居前的还有中芯国际、永鼎股份、宇信科技、藏格矿业、启明星辰、长飞光纤、新华保险、新锐股份、贵州茅台。",
+   "url": "https://finance.eastmoney.com/a/202612293966606429.html",
    "has_report": false,
    "report_id": ""
   },
