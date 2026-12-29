@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 10:37",
+ "generated_at": "2026-12-29 11:07",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 185,
+ "total": 187,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -698,6 +698,40 @@
    "score": 55,
    "summary": "临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。多位受访人士告诉记者，四季度分红密集兑现，既直接体现了前三季度的经营成果，也有助于稳定市场对上市公司派息连续性的预期。",
    "url": "https://finance.eastmoney.com/a/202612223960755048.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0e388a85cb833f0a",
+   "title": "快消品品牌成长力观察：品类拓展和海外布局带动增长",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "在《报告》发布的“2026中国快速消费品企业品牌成长力TOP10”榜单中，蒙牛乳业、伊利股份、稳健医疗位列前三，贵州茅台、海天味业、安琪酵母、万洲国际、珀莱雅、农夫山泉和泸州老窖分列第四至第十位。 　　《报告》认为，快速消费品行业知名品牌数量多，但样本企业营收增长相对较慢。",
+   "url": "https://finance.eastmoney.com/a/202612293966627074.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e282ba3992ba366b",
+   "title": "中国企业品牌成长力报告发布：小米、腾讯、海尔智家位居前三",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "未进入TOP100的贵州茅台和泡泡玛特说明了另一个问题：较高的品牌知名度、盈利能力或营收增速，并不必然意味着企业具有较强的品牌成长力。贵州茅台2025年毛利率为91.2%，增长力和责任力均进入前20名，研发费用率约为0.1%，海外收入占营业总收入的2.8%。",
+   "url": "https://finance.eastmoney.com/a/202612293966623382.html",
    "has_report": false,
    "report_id": ""
   },
