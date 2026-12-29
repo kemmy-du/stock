@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 22:40",
+ "generated_at": "2026-12-29 23:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 202,
+ "total": 203,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -475,6 +475,23 @@
    "url": "https://finance.eastmoney.com/a/202612293966954234.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "ed2786ce0d36842d",
+   "title": "白酒发力“开门红”动销，消费ETF汇添富(159928)指数收红！泡泡玛特涨近2%昨日再度回购，港股通消费ETF汇添富(159268)指数涨近1%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "热门成分股多数收红：山西汾酒涨超1%，贵州茅台、牧原股份、伊利股份、五粮液、泸州老窖微涨；东鹏饮料、海天味业小幅收绿（成分股仅做展示，不作为个股推介）。",
+   "url": "https://stock.eastmoney.com/a/202612293967194636.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "587d420cd1276f49",
