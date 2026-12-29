@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 14:38",
+ "generated_at": "2026-12-29 15:08",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 191,
+ "total": 193,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -1769,6 +1769,40 @@
    "score": 0,
    "summary": "本文来源：时代周报作者：幸雯雯 　　岁末的贵阳，一场关于贵州茅台酱香酒2027年走向的全国渠道商会，释放出了不少新信号。",
    "url": "https://finance.eastmoney.com/a/202612293966652957.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ac440641612ddc37",
+   "title": "茅台、美的、招行力挺，红利质量ETF招商（159209） 盘中3连升，调仓后性价比凸显",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "需注意，指数第一大权重为贵州茅台，持股占比10.02%；调仓后股息率与纯高股息策略的定位差异进一步拉大，可结合自身风险承受能力审慎关注，不宜将单日三连升简单外推为红利质量趋势性行情的确认。",
+   "url": "https://stock.eastmoney.com/a/202612293966728060.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "502a34e3f0a57fae",
+   "title": "【风向】率先翻红！红利质量ETF招商(159209)怒刷3连涨，贵州茅台、美的集团、招商银行力挺",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至14时23分，中证红利质量涨0.15%，红利质量ETF招商(159209)盘中三连升，贵州茅台、美的集团、招商银行力挺。",
+   "url": "https://stock.eastmoney.com/a/202612293966724345.html",
    "has_report": false,
    "report_id": ""
   },
