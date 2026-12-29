@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 14:08",
+ "generated_at": "2026-12-29 14:38",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 190,
+ "total": 191,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -749,6 +749,23 @@
    "score": 30,
    "summary": "——从2027年全国渠道商会看“第二增长曲线”的成色 　　12月27日，2027年贵州茅台酱香酒全国渠道商会在贵阳召开，主题为“以市场为驱动着力赋能渠道同心全面向C”。这是茅台酱香酒独立运行的第12年。",
    "url": "https://finance.eastmoney.com/a/202612293966652050.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "a1a287c858c4ccd4",
+   "title": "机构称内需有望成2027年稳增长重要着力点，消费ETF华夏（510630）午盘翻红",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612293966713441.html",
    "has_report": false,
    "report_id": ""
   },
