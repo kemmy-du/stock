@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-29 21:09",
+ "generated_at": "2026-12-29 22:10",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 199,
+ "total": 201,
  "items": [
   {
    "id": "b44ad5d71c860ffd",
@@ -802,6 +802,23 @@
    "score": 30,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612293966713441.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "56fa90bb38e07fcf",
+   "title": "羊年生肖酒登场，白酒“生肖叙事”如何延续",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "贵州茅台则尚未公布羊年生肖酒的正式上市信息，但2027年贵州茅台酒全国渠道商会已将“羊年生肖酒（经典款）”列入代售产品名单，官方层面的动作仍在推进。 　　从已发布的产品看，这一轮羊年生肖酒不再是“换个包装”的单一打法，而是从饮用场景、需求等多方面进行细分。",
+   "url": "https://finance.eastmoney.com/a/202612293967083256.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1907,6 +1924,23 @@
    "score": 0,
    "summary": "2026年12月26日，以“以消费者为中心，全面推动渠道转型、服务跃升”为主题的2027年贵州茅台酒全国渠道商会在贵阳举行。 　　这是白酒行业步入调整“深水区”阶段，贵州茅台（600519.SH）举行的一场承上启下的重要活动。",
    "url": "https://finance.eastmoney.com/a/202612293966958073.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "96c6ef66435f4867",
+   "title": "茅台，“重估稀缺”",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-29",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月26日、27日，2027年贵州茅台酒全国渠道商会和2027年贵州茅台酱香酒全国渠道商会相继在贵阳举行。这两场被视为来年市场风向标的会议，回应的其实是同一个问题：当渠道溢价退潮，茅台的价值究竟锚定在哪里？",
+   "url": "https://finance.eastmoney.com/a/202612293967105182.html",
    "has_report": false,
    "report_id": ""
   },
