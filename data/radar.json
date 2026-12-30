@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 19:15",
+ "generated_at": "2026-12-30 20:15",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 228,
+ "total": 230,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -2506,6 +2506,40 @@
    "score": 0,
    "summary": "股价最高的是贵州茅台，据东方财富Choice数据，截至12月30日，茅台收盘价高达1568.00元，是当前唯一站上千元的A股。",
    "url": "https://finance.eastmoney.com/a/202612303968102144.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "46025efdaddc663c",
+   "title": "首批18只主动ETF年终盘点：茅台、美的稳居重仓股前二，交通运输和医药生物获加仓居前",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台虽然仅进入6只基金的前十大持仓，但权重较高。",
+   "url": "https://finance.eastmoney.com/a/202612303968186548.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "559cdb84d84c38fb",
+   "title": "春季行情会提前启动吗？ 白酒板块再度走强 | 权益市场日报",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "标的方面，重点推荐贵州茅台及潜在弹性标的泸州老窖/山西汾酒等。 　　3、国泰海通证券：关注格局出清红利 　　内需和消费是会议重点强调的方面，白酒产业作为其中的重要组成部分，若后续有进一步政策落地，有望对行业的预期和估值形成催化。",
+   "url": "https://bank.eastmoney.com/a/202612303968213425.html",
    "has_report": false,
    "report_id": ""
   },
