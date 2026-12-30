@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 10:43",
+ "generated_at": "2026-12-30 11:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 177,
+ "total": 182,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1213,6 +1213,23 @@
    "report_id": ""
   },
   {
+   "id": "421f93a583456918",
+   "title": "主动ETF最新持仓：贵州茅台稳居首位，银行股获大幅增持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.37亿元、3.49亿元、2.79亿元。药明康德、长江电力、宁德时代、中际旭创、中国平安、中信证券、江苏银行依次位列第四至第十，前十席位连续两个交易日保持稳定。 　　贵州茅台主营茅台酒及系列酒，是白酒行业龙头。",
+   "url": "https://finance.eastmoney.com/a/202612303967812179.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "a6b96e7d6b33f74c",
    "title": "酒企分红年末密集落地",
    "stock_code": "600519",
@@ -1600,6 +1617,74 @@
    "score": 0,
    "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
    "url": "https://stock.eastmoney.com/a/202612303967790156.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e91ba43c2eefbef6",
+   "title": "贵州茅台涨超1%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台涨超1%，现报1558.25元，刷新阶段新高，较9月低点反弹超27%。",
+   "url": "https://finance.eastmoney.com/a/202612303967812536.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "14d9bff5be6077c9",
+   "title": "贵州茅台创反弹新高，食品饮料ETF华夏（515170）成交额居同标的第一",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料板块强势表现，食品饮料ETF华夏（515170）盘中表现强势，成交超3700万元，稳居同标的第一，权重股贵州茅台盘中涨超1%，创反弹新高。其余权重股伊利股份、五粮液、山西汾酒、泸州老窖等同步上涨。 　　消息面上，上周贵州茅台酒全国渠道商会在贵阳召开。",
+   "url": "https://stock.eastmoney.com/a/202612303967808595.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "76c240d377cbc23f",
+   "title": "贵州茅台涨超1%创26个月新高 下半年累计上涨超33%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "“股王”贵州茅台日内涨超1%，股价创2024年10月以来新高，下半年累计涨幅超33%，现总市值超1.94万亿元。",
+   "url": "https://finance.eastmoney.com/a/202612303967807055.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "adb052ae2637e84f",
+   "title": "酿酒板块走强 皇台酒业涨超5%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "酿酒板块走强，皇台酒业涨超5%，贵州茅台、兰州黄河、古井贡酒、五粮液等股跟涨。",
+   "url": "https://finance.eastmoney.com/a/202612303967804239.html",
    "has_report": false,
    "report_id": ""
   },
