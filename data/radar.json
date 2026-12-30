@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 11:43",
+ "generated_at": "2026-12-30 12:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 184,
+ "total": 188,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1719,6 +1719,74 @@
    "score": 0,
    "summary": "聚焦ETF产品本身，食品饮料ETF招商（159843）前三大重仓股中伊利股份、贵州茅台、五粮液合计占比超过46%，前五大权重合计约57%，白酒与乳制品双主线暴露较高，弹性来源高度集中于权重龙头的批价走势与乳业原奶周期。",
    "url": "https://stock.eastmoney.com/a/202612303967822132.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "70bb8f2da9f85c41",
+   "title": "贵州茅台，股价创反弹新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月30日，“股王”贵州茅台（600519）盘中涨近2%，股价创反弹新高，下半年累计涨幅超30%，截至午间收盘，该股报1561.12元/股，涨幅1.90%，总市值1.95万亿元。",
+   "url": "https://finance.eastmoney.com/a/202612303967827827.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "057997535b2a140b",
+   "title": "茅台上破1550元 刷出阶段新高！白酒股逆势走强 板块已处调整后期？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台股价刷出阶段新高，午间收盘时涨1.9%，报收1561.12元。",
+   "url": "https://finance.eastmoney.com/a/202612303967824328.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c0276bb08bb5a240",
+   "title": "贵州茅台盘中股价1561.12元/股 创2024年10月以来新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "人民财讯12月30日电，12月30日早盘交易中，贵州茅台(600519)盘中上涨1.90%，股价达到1561.12元/股，创下2024年10月以来的新高。2026年初至今，贵州茅台股价上涨17.95%，区间内最大振幅为38.72%，6月29日曾一度跌至1125.41元/股。",
+   "url": "https://finance.eastmoney.com/a/202612303967826364.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "b5511d692b343c7e",
+   "title": "“股王”，新高！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月30日，贵州茅台股价持续拉升。截至发稿，涨幅达1.82%，报1559.88元/股，创年内新高，总市值达1.95万亿元。 　　消息面上，2026年12月26日，2027年贵州茅台酒全国渠道商会召开。",
+   "url": "https://finance.eastmoney.com/a/202612303967826710.html",
    "has_report": false,
    "report_id": ""
   },
