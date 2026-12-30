@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 22:46",
+ "generated_at": "2026-12-30 23:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 235,
+ "total": 236,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -2628,6 +2628,23 @@
    "score": 0,
    "summary": "基本面端，飞天茅台批价延续稳态，贵州茅台股价创2024年10月以来新高，古井贡酒涨超3%，今世缘、山西汾酒涨超2%，食品饮料估值与机构持仓均处低位，高位成长资金向低估值确定性方向再平衡，消费红利的修复仍在展开。 　　两新补贴落地叠加固态产业化提速，电池与新能车走强。",
    "url": "https://stock.eastmoney.com/a/202612303968397125.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "37c74a7255bdcc29",
+   "title": "8只千元股年末只剩1只，2026年A股市场正在给“贵”重新定价",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "此时的A股市场，千元股仅剩贵州茅台一只，12月30日报收1568.00元/股，在年末达到年内高点。 　　从巅峰时期的“五虎同框”到年底的“茅台独守”，高价股的回撤成了下半年A股市场的焦点，A股市场正在给“贵”重新定价。",
+   "url": "https://finance.eastmoney.com/a/202612303968412684.html",
    "has_report": false,
    "report_id": ""
   },
