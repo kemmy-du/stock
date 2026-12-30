@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 13:13",
+ "generated_at": "2026-12-30 13:43",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 196,
+ "total": 199,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1940,6 +1940,57 @@
    "score": 0,
    "summary": "聚焦ETF产品本身，食品饮料ETF招商（159843）前三大重仓股中伊利股份、贵州茅台、五粮液合计占比超过46%，前五大权重合计约57%，白酒与乳制品双主线暴露较高，弹性来源高度集中于权重龙头的批价走势与乳业原奶周期。",
    "url": "https://stock.eastmoney.com/a/202612303967852264.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d331414515d9d5e8",
+   "title": "A股唯一千元股，创反弹以来新高！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "本报记者冯雨瑶 　　12月30日，A股唯一千元股，贵州茅台早盘收盘涨1.9%，股价创2024年10月份以来新高。截至上午收盘时间，贵州茅台最新股价1561.12元/股，总市值1.95万亿元。同花顺区间统计数据显示，今年6月1日至今，贵州茅台股价累计涨幅22.69%。",
+   "url": "https://finance.eastmoney.com/a/202612303967855636.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "16cf5278a8fea67d",
+   "title": "白酒板块再度拉升，贵州茅台涨超2%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月30日午后，白酒板块再度拉升，贵州茅台涨超2%，皇台酒业、今世缘、古井贡酒、泸州老窖、山西汾酒跟涨。",
+   "url": "https://finance.eastmoney.com/a/202612303967855086.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "58d331eaa21de2de",
+   "title": "贵州茅台股价创26个月新高，总市值逼近2万亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据21财经雷达，12月30日，“股王”贵州茅台日内涨超1%，股价创2024年10月以来新高，下半年累计涨幅超33%，现总市值超1.94万亿元。白酒股普涨，皇台酒业涨超4%，今世缘涨超3%，古井贡酒、山西汾酒、泸州老窖、老白干酒涨超2%。",
+   "url": "https://finance.eastmoney.com/a/202612303967859226.html",
    "has_report": false,
    "report_id": ""
   },
