@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 15:44",
+ "generated_at": "2026-12-30 16:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 214,
+ "total": 217,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -71,6 +71,24 @@
    "score": 160,
    "summary": "个股成交额方面，中际旭创、新易盛、贵州茅台与天融信成交额靠前，分别为108.17亿元、81.34亿元、64.90亿元与61.08亿元。",
    "url": "https://finance.eastmoney.com/a/202612303967964748.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "1fc12db08c59bb95",
+   "title": "跳水、直线拉升、又跳水！发生了什么？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "negative",
+   "tags": [
+    "突发",
+    "利空"
+   ],
+   "score": 160,
+   "summary": "红利股表现活跃，贵州茅台涨超2%，股价创26个月新高；中国外运、交通银行、青岛港均创历史新高。 　　下跌方面，机器人概念股调整，多股跌停。 　　此外，今天市场又有宽基ETF突然放量成交。 　　富时中国A50期货更是直线拉升，涨超2%。",
+   "url": "https://finance.eastmoney.com/a/202612303967971769.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2247,6 +2265,40 @@
    "score": 0,
    "summary": "其后是中际旭创、新易盛、贵州茅台、天融信，成交额分别为108.17亿元、81.34亿元、64.9亿元、61.08亿元。",
    "url": "https://finance.eastmoney.com/a/202612303967949414.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e3a449798e6f2bf2",
+   "title": "贵州茅台涨超2%创阶段新高，机构称白酒悲观预期迎来修正窗口",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "A股“股王”贵州茅台股价创阶段新高。 　　12月30日，白酒股持续走强，截至收盘，贵州茅台（600519.SH）涨2.35%，报1568元/股，创2024年10月以来新高（前复权口径下），盘中最高报1575元/股。",
+   "url": "https://finance.eastmoney.com/a/202612303967998891.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d8d742559c7ab7de",
+   "title": "300750，超22亿元主力资金净流入！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "宁德时代（300750）获得逾22亿元净流入，启明星辰、天融信、贵州茅台、比亚迪均获得超12亿元净流入，中国平安、榕基软件、紫光股份、兴业银行等也都获得超5亿元净流入。 　　高股息相关板块全线上扬，煤炭行业领涨，板块指数高开高走，放量大涨近3%。",
+   "url": "https://finance.eastmoney.com/a/202612303967992487.html",
    "has_report": false,
    "report_id": ""
   },
