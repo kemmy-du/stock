@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 16:14",
+ "generated_at": "2026-12-30 17:15",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 217,
+ "total": 222,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -77,6 +77,24 @@
   {
    "id": "1fc12db08c59bb95",
    "title": "跳水、直线拉升、又跳水！发生了什么？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "negative",
+   "tags": [
+    "突发",
+    "利空"
+   ],
+   "score": 160,
+   "summary": "红利股表现活跃，贵州茅台涨超2%，股价创26个月新高；中国外运、交通银行、青岛港均创历史新高。 　　下跌方面，机器人概念股调整，多股跌停。 　　此外，今天市场又有宽基ETF突然放量成交。 　　富时中国A50期货更是直线拉升，涨超2%。",
+   "url": "https://finance.eastmoney.com/a/202612303967971769.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "090acc021bec4cba",
+   "title": "沪指全天震荡上涨！“中字头”个股走强 红利股表现活跃",
    "stock_code": "600519",
    "stock_name": "贵州茅台",
    "market": "CN",
@@ -319,6 +337,23 @@
    "score": 60,
    "summary": "白酒板块上涨，“股王”贵州茅台上涨1.9%，股价再创反弹新高，下半年以来该股累计上涨约34%。保险、银行、港口航运等板块上涨，人形机器人、算力等板块下跌。 　　电池板块上涨 　　今天上午，电池板块上涨，海科新源、科恒股份等个股大涨，龙头股宁德时代上涨3.84%。",
    "url": "https://finance.eastmoney.com/a/202612303967829492.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "47eb39f73efe052a",
+   "title": "深沪北百元股数量达140只，科创板股票占50.71%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1568.00元，上涨2.35%，其次是寒武纪、源杰科技等，最新收盘价分别为839.73元、691.70元。 　　市场表现方面，收盘股价超百元股中，今日平均下跌1.49%，跑输沪指2.08个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612303968035760.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2303,6 +2338,74 @@
    "report_id": ""
   },
   {
+   "id": "968e603a5a4e4268",
+   "title": "2026年股王21次易主！谁在挑战贵州茅台？",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "A股“股王”贵州茅台股价创阶段新高。 　　12月30日，白酒股持续走强，截至收盘，贵州茅台涨2.35%，报1568元/股，创2024年10月以来新高（前复权口径下），盘中最高报1575元/股。",
+   "url": "https://fund.eastmoney.com/a/202612303968030840.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "acdc002bca0baa53",
+   "title": "【每日收评】三大指数震荡分化涨跌不一，全市场超4100股飘绿，红利板块逆势走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "在此背景下，资金避险取向显著，红利股逆势走强，中国外运、陕西煤业、交通银行、青岛港、瀚蓝环境、长沙银行、成都银行等多只标的创出历史新高；贵州茅台同步上涨超2%，刷新26个月新高，市值达到1.96万亿。",
+   "url": "https://finance.eastmoney.com/a/202612303968032451.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "55189ee56db30f8e",
+   "title": "食品饮料行业今日净流出资金1846.93万元，伊利股份等6股净流出资金超3000万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "以资金流向数据进行统计，该行业资金净流入的个股有55只，其中，净流入资金超千万元的有9只，净流入资金居首的是贵州茅台，今日净流入资金1.64亿元，紧随其后的是五粮液、泸州老窖，净流入资金分别为1.19亿元、7590.72万元。",
+   "url": "https://finance.eastmoney.com/a/202612303968033672.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "187b348fb10b0d74",
+   "title": "主力动向：12月30日特大单净流出66.63亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "688256 寒武纪 839.73 -0.21 -2.06 电子 000888 峨眉山A 21.53 -7.91 -2.04 社会服务 300476 胜宏科技 105.77 -2.17 -1.98 电子 300059 东方财富 17.79 -0.61 -1.88 非银金融 600519 贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202612303968039615.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "6a782a7220532a31",
    "title": "茅台酱香酒渠道库率先实现出清；安徽启动酒类供应链协同推广计划丨酒业早参",
    "stock_code": "600519",
@@ -2452,23 +2555,6 @@
    "score": 0,
    "summary": "截至14时23分，中证红利质量涨0.15%，红利质量ETF招商(159209)盘中三连升，贵州茅台、美的集团、招商银行力挺。",
    "url": "https://stock.eastmoney.com/a/202612293966724345.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "16de32f39e9a7136",
-   "title": "深沪北百元股数量达145只，科创板股票占49.66%",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-29",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1532.00元，上涨0.26%，其次是寒武纪、源杰科技等，最新收盘价分别为841.47元、716.80元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨0.97%，跑赢沪指0.72个百分点。",
-   "url": "https://finance.eastmoney.com/a/202612293966834572.html",
    "has_report": false,
    "report_id": ""
   },
