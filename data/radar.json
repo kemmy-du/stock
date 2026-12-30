@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 15:14",
+ "generated_at": "2026-12-30 15:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 211,
+ "total": 214,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -54,6 +54,23 @@
    "score": 160,
    "summary": "盘面上，固态电池概念盘中异动，鼎胜新材、丰元股份、龙蟠科技涨停，海科新源20CM涨停，科恒股份涨超10%；中字头概念震荡走高，中铝国际、中国海诚、中成股份涨停；白酒板块涨幅居前，贵州茅台涨近2%，盘中创2024年10月以来新高，下半年累计涨幅超33%。",
    "url": "https://finance.eastmoney.com/a/202612303967903510.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d86446127abba90b",
+   "title": "A股收评：上证指数上涨0.59%，航海装备板块涨幅居前，49股涨停",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 160,
+   "summary": "个股成交额方面，中际旭创、新易盛、贵州茅台与天融信成交额靠前，分别为108.17亿元、81.34亿元、64.90亿元与61.08亿元。",
+   "url": "https://finance.eastmoney.com/a/202612303967964748.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2196,6 +2213,40 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.37亿元、3.49亿元、2.79亿元。 　　药明康德、长江电力、宁德时代、中际旭创、中国平安、中信证券、江苏银行依次位列第四至第十，前十席位连续两个交易日保持稳定。",
    "url": "https://finance.eastmoney.com/a/202612303967902358.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "dce004105fb87e05",
+   "title": "A股三大股指涨跌互现，银行板块午后继续引领红利资产",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "食品饮料涨幅居前，机械设备领跌 　　在板块方面，食品饮料涨幅居前，龙头贵州茅台（600519）涨超2%创下十个月新高并重回“924”行情高位区间，兰州黄河（000929）涨超4%，今世缘（603369）、珠江啤酒（002461）、老白干酒（600559）等涨超2%。",
+   "url": "https://bank.eastmoney.com/a/202612303967966046.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4e458bb1208eebb4",
+   "title": "沪深两市今日成交额合计1.25万亿元，宁德时代成交额居首",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "其后是中际旭创、新易盛、贵州茅台、天融信，成交额分别为108.17亿元、81.34亿元、64.9亿元、61.08亿元。",
+   "url": "https://finance.eastmoney.com/a/202612303967949414.html",
    "has_report": false,
    "report_id": ""
   },
