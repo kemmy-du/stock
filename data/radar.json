@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 12:43",
+ "generated_at": "2026-12-30 13:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 190,
+ "total": 196,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -125,6 +125,23 @@
    "score": 100,
    "summary": "今日（12月30日）盘中，白酒股持续走高，A股“股王”——贵州茅台临近午间收盘再度拉升。截至中午收盘，贵州茅台上涨1.9%，报1561.12元/股，创2024年10月以来新高，总市值升至1.95万亿元。今年下半年以来，贵州茅台累计涨幅已超过30%。",
    "url": "https://finance.eastmoney.com/a/202612303967829334.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "df153c55f70aeabf",
+   "title": "A股午评：创业板指低开低走半日跌1.01%，电机、元件、消费电子板块跌幅居前",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "白酒板块表现强势，贵州茅台盘中创阶段新高，皇台酒业、古井贡酒、今世缘、山西汾酒、泸州老窖跟涨。 　　电机板块低开低走，华新精科触及跌停，华阳智能跌超10%，方正电机、安乃达、科力尔、兆威机电、江苏雷利跟跌。",
+   "url": "https://finance.eastmoney.com/a/202612303967836295.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1838,6 +1855,91 @@
    "score": 0,
    "summary": "12月30日，贵州茅台股价持续拉升。截至发稿，涨幅达1.82%，报1559.88元/股，创年内新高，总市值达1.95万亿元。 　　消息面上，2026年12月26日，2027年贵州茅台酒全国渠道商会召开。",
    "url": "https://finance.eastmoney.com/a/202612303967826710.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2813a58bd130ef61",
+   "title": "A股这一概念，集体大涨！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门股方面，贵州茅台盘中上涨1.90%，股价最高达1561.12元/股。2026年初至今，该股累计上涨超13%。 　　A股中字头概念大涨 　　A股市场今天上午整体表现相对疲弱，多个指数走低。",
+   "url": "https://finance.eastmoney.com/a/202612303967840735.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f93f8496405def63",
+   "title": "A股“股王”，再创年内新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月30日，贵州茅台股价震荡走高，截至发稿，涨幅达1.9%，报1561.12元/股，股价创2024年11月以来新高，今年下半年累计涨幅超34%。最新总市值约为1.95万亿元。 　　值得一提的是，贵州茅台股价目前稳居A股首位，也是唯一一只“千元股”。",
+   "url": "https://finance.eastmoney.com/a/202612303967840241.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "16cc87afeda6a0a1",
+   "title": "贵州茅台股价刷新阶段新高，食品饮料ETF天弘（159736）标的指数盘中走强，白酒板块当前或已具备较强红利价值",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "消息面上，据财联社报道，“2027年贵州茅台酱香酒全国渠道商会”在贵阳召开，贵州茅台管理层在会上表示，2026年，茅台酱香酒市场规模稳步提升，产品存销比回归合理，渠道库存在行业内率先出清。",
+   "url": "https://stock.eastmoney.com/a/202612303967850355.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f6545b589ec1c57c",
+   "title": "红利质量ETF招商（159209）权重茅台、海康、招行齐飙！中信证券：将“质量”置于“类红利”之前",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台、海康威视、招商银行覆盖消费、安防、银行三个方向，与调仓后指数行业覆盖扩至21个一级行业的分散化特征形成呼应。 　　贵州茅台、海康威视、招商银行均为中证红利质量指数的重要权重股，其中招商银行是12月14日调样后新纳入的银行股之一。",
+   "url": "https://stock.eastmoney.com/a/202612303967852365.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "68b1ba3739471da0",
+   "title": "食品饮料ETF招商（159843）早盘活跃，龙头领涨，机构关注去库中后段修复",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "聚焦ETF产品本身，食品饮料ETF招商（159843）前三大重仓股中伊利股份、贵州茅台、五粮液合计占比超过46%，前五大权重合计约57%，白酒与乳制品双主线暴露较高，弹性来源高度集中于权重龙头的批价走势与乳业原奶周期。",
+   "url": "https://stock.eastmoney.com/a/202612303967852264.html",
    "has_report": false,
    "report_id": ""
   },
