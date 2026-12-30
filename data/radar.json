@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 12:13",
+ "generated_at": "2026-12-30 12:43",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 188,
+ "total": 190,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -91,6 +91,40 @@
    "score": 130,
    "summary": "12月25日大消费逆市走强，泸州老窖涨超2%，山西汾酒、今世缘涨超1%，海欣食品涨停；商务部披露2026年消费品以旧换新带动销售超2.4万亿元、惠及超3亿人次，12月24日发布会明确2027年扩内需重点方向；贵州茅台酱香酒全国渠道商会将于12月27日举行。",
    "url": "https://stock.eastmoney.com/a/202612253964392696.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b303671b4da7b38",
+   "title": "“中字头”，集体异动",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "白酒板块早盘表现 　　贵州茅台走势 　　12月27日，“2027年贵州茅台酱香酒全国渠道商会”在贵阳举行。",
+   "url": "https://finance.eastmoney.com/a/202612303967831094.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "65d3562d2e8536d1",
+   "title": "突然，午盘异动！A股“股王”，半年大涨超30%！",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "突发"
+   ],
+   "score": 100,
+   "summary": "今日（12月30日）盘中，白酒股持续走高，A股“股王”——贵州茅台临近午间收盘再度拉升。截至中午收盘，贵州茅台上涨1.9%，报1561.12元/股，创2024年10月以来新高，总市值升至1.95万亿元。今年下半年以来，贵州茅台累计涨幅已超过30%。",
+   "url": "https://finance.eastmoney.com/a/202612303967829334.html",
    "has_report": false,
    "report_id": ""
   },
@@ -198,6 +232,23 @@
    "score": 85,
    "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息，让股东更快拿到真金白银。新疆冠农、建霖家居、百龙创园已披露实施公告，显示出对于政策鼓励“推动上市公司加大分红回购力度”的积极回应。",
    "url": "https://finance.eastmoney.com/a/202612233962398151.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0f6ddf5734934151",
+   "title": "“股王”，又创反弹新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "白酒板块上涨，“股王”贵州茅台上涨1.9%，股价再创反弹新高，下半年以来该股累计上涨约34%。保险、银行、港口航运等板块上涨，人形机器人、算力等板块下跌。 　　电池板块上涨 　　今天上午，电池板块上涨，海科新源、科恒股份等个股大涨，龙头股宁德时代上涨3.84%。",
+   "url": "https://finance.eastmoney.com/a/202612303967829492.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2110,23 +2161,6 @@
    "score": 0,
    "summary": "据《证券时报》报道，12月26日，2027年贵州茅台酒全国渠道商会召开，茅台集团董事长陈华、总经理王莉及茅台酒销售公司负责人张旭先后发声，将“以消费者为中心、全面推动渠道转型、服务跃升”确定为明年主线。",
    "url": "https://finance.eastmoney.com/a/202612283965419279.html",
-   "has_report": false,
-   "report_id": ""
-  },
-  {
-   "id": "7a4a596ae013124f",
-   "title": "“股王”，再创反弹新高",
-   "stock_code": "600519",
-   "stock_name": "贵州茅台",
-   "market": "CN",
-   "date": "2026-12-28",
-   "sentiment": "neutral",
-   "tags": [
-    "动态"
-   ],
-   "score": 0,
-   "summary": "今天早盘，白酒板块上涨，迎驾贡酒、古井贡酒等个股涨幅居前，此外，“股王”贵州茅台上涨，盘中股价再创反弹新高。 　　国泰海通证券表示，白酒行业春节验证窗口即将到来，重点关注开瓶与动销、大单品批价表现与渠道回款节奏。",
-   "url": "https://finance.eastmoney.com/a/202612283965437428.html",
    "has_report": false,
    "report_id": ""
   },
