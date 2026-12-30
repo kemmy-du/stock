@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 18:15",
+ "generated_at": "2026-12-30 18:45",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 226,
+ "total": 228,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -248,6 +248,25 @@
    "score": 95,
    "summary": "10月28日，贵州银行公告称，已收到中国贵州茅台酒厂（集团）有限责任公司当日出具的意向函。根据意向函，在满足相关前提条件后，茅台集团有意认购不超过6.19亿股内资股。截至10月28日，茅台集团持有贵州银行已发行总股本的12%。",
    "url": "https://bank.eastmoney.com/a/202612243963435749.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "f4fe1d7ef5753716",
+   "title": "2026年A股千元股盘点：5只科技股掉队，仅剩下贵州茅台一根独苗",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利好",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "相比之下，重新位居A股股价榜首的贵州茅台，今年的业绩增速明显逊色。 　　今年前三季度，贵州茅台实现营业收入1309.71亿元，同比增长1.96%，归母净利润644.67亿元，同比下滑0.25%。 　　不过，从盈利规模及股东回报来看，贵州茅台仍具优势。",
+   "url": "https://finance.eastmoney.com/a/202612303968115835.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2470,6 +2489,23 @@
    "score": 0,
    "summary": "注：贵州茅台近期融资余额变动情况 　　不过，从全市场个股层面看，贵州茅台的融资余额仍位列前五，排在中国平安、东方财富、中信证券、中际旭创之后。",
    "url": "https://finance.eastmoney.com/a/202612303968092349.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "8064f9d50657eaa7",
+   "title": "工行包揽双冠！2026A股“十大王者”一览",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "股价最高的是贵州茅台，据东方财富Choice数据，截至12月30日，茅台收盘价高达1568.00元，是当前唯一站上千元的A股。",
+   "url": "https://finance.eastmoney.com/a/202612303968102144.html",
    "has_report": false,
    "report_id": ""
   },
