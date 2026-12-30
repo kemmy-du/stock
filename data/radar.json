@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 11:13",
+ "generated_at": "2026-12-30 11:43",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 182,
+ "total": 184,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1230,6 +1230,23 @@
    "report_id": ""
   },
   {
+   "id": "b3458a8ff0dfcf8c",
+   "title": "食品饮料领涨全市场！食品饮料ETF华夏（515170）权重股茅台、伊利、五粮液逆市大涨",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "相较纯酒ETF，食品饮料ETF华夏（515170.SH）均衡覆盖白酒、啤酒、软饮料、乳品和大众食品龙头，权重股贵州茅台、伊利股份等近年来持续高分红。",
+   "url": "https://stock.eastmoney.com/a/202612303967816094.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "a6b96e7d6b33f74c",
    "title": "酒企分红年末密集落地",
    "stock_code": "600519",
@@ -1685,6 +1702,23 @@
    "score": 0,
    "summary": "酿酒板块走强，皇台酒业涨超5%，贵州茅台、兰州黄河、古井贡酒、五粮液等股跟涨。",
    "url": "https://finance.eastmoney.com/a/202612303967804239.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "2c165cd0d9bd4aed",
+   "title": "白酒乳制品一起红！食品饮料ETF招商(159843)标的指数涨超1%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "聚焦ETF产品本身，食品饮料ETF招商（159843）前三大重仓股中伊利股份、贵州茅台、五粮液合计占比超过46%，前五大权重合计约57%，白酒与乳制品双主线暴露较高，弹性来源高度集中于权重龙头的批价走势与乳业原奶周期。",
+   "url": "https://stock.eastmoney.com/a/202612303967822132.html",
    "has_report": false,
    "report_id": ""
   },
