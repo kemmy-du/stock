@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 09:43",
+ "generated_at": "2026-12-30 10:13",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 173,
+ "total": 174,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1177,6 +1177,23 @@
    "url": "https://data.eastmoney.com/notices/detail/603773/AN202612291833305055.html",
    "has_report": true,
    "report_id": "CN-603773-2026-11-07"
+  },
+  {
+   "id": "ff543d27182f83af",
+   "title": "食品饮料12月涨幅位居31个行业第一！两大核心因素决定了板块超额收益",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "食品饮料ETF华夏（515170.SH）则均衡覆盖白酒、啤酒、饮料和食品龙头，“类红利”属性强，贵州茅台、伊利股份、五粮液、东鹏饮料、海天味业等书面承诺未来高分红，分红稳定性较强。联接基金：华夏中证细分食品饮料产业主题ETF联接C（013126.OF）。",
+   "url": "https://stock.eastmoney.com/a/202612303967773088.html",
+   "has_report": false,
+   "report_id": ""
   },
   {
    "id": "a6b96e7d6b33f74c",
