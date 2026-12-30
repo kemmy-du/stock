@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 21:46",
+ "generated_at": "2026-12-30 22:16",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 232,
+ "total": 233,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -126,6 +126,24 @@
    "score": 155,
    "summary": "2、贵州茅台近日表示，代售业务从专卖店合作商中择优选择，并实行“佣金制”激励、“赛马式”竞争，佣金按“超额累进”方式提成，基底销售额佣金按5%计提，“激励包”佣金按6.5%、8%两档计提。 　　3、大唐发电公告，潮州三期项目全容量投产，在役总装机容量达到526万千瓦。",
    "url": "https://forex.eastmoney.com/a/202612283965356723.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e35cb97f0bb573fb",
+   "title": "茅台回应飞天茅台涨价传闻",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "positive",
+   "tags": [
+    "突发",
+    "利好"
+   ],
+   "score": 130,
+   "summary": "12月30日，贵州茅台股价一路拉升，收盘报1568元/股，涨幅为2.35%，创下近两年新高，总市值攀升至1.96万亿元。 　　值得注意的是，今年10月以来，贵州茅台股价持续上行，至今累计涨幅已接近30%。",
+   "url": "https://finance.eastmoney.com/a/202612303968356954.html",
    "has_report": false,
    "report_id": ""
   },
