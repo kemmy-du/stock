@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 10:13",
+ "generated_at": "2026-12-30 10:43",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 174,
+ "total": 177,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1196,6 +1196,23 @@
    "report_id": ""
   },
   {
+   "id": "c28c786c871006f9",
+   "title": "主动ETF十大重仓股：药明康德、长江电力获增持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612303967794866.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "a6b96e7d6b33f74c",
    "title": "酒企分红年末密集落地",
    "stock_code": "600519",
@@ -1549,6 +1566,40 @@
    "score": 25,
    "summary": "二、【贵州茅台股价创近两年新高】 　　1、浙商证券：核心红利韧性尽显 　　基于持仓比例低/动销处降幅收窄通道/酒企业绩陆续由负转正，“均衡配置”下，前期预期够低的白酒板块预计估值表现趋势向上。标的方面，重点推荐贵州茅台及潜在弹性标的泸州老窖/山西汾酒等。",
    "url": "https://bank.eastmoney.com/a/202612233962404911.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "e1638231faf8cde5",
+   "title": "贵州茅台涨超1% 刷新阶段新高",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台涨超1%，现报1548.58元，刷新阶段新高，较9月低点反弹超27%。",
+   "url": "https://finance.eastmoney.com/a/202612303967798410.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "53e72c2912ff3be7",
+   "title": "消费品以旧换新出新政，消费ETF华夏（510630）早盘震荡攀升",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612303967790156.html",
    "has_report": false,
    "report_id": ""
   },
