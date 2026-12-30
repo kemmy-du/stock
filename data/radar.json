@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 13:43",
+ "generated_at": "2026-12-30 14:14",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 199,
+ "total": 204,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1991,6 +1991,91 @@
    "score": 0,
    "summary": "据21财经雷达，12月30日，“股王”贵州茅台日内涨超1%，股价创2024年10月以来新高，下半年累计涨幅超33%，现总市值超1.94万亿元。白酒股普涨，皇台酒业涨超4%，今世缘涨超3%，古井贡酒、山西汾酒、泸州老窖、老白干酒涨超2%。",
    "url": "https://finance.eastmoney.com/a/202612303967859226.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5c839de971e5e1e8",
+   "title": "现金流ETF800鹏华(516460)、自由现金流ETF鹏华(512130)标的指数均涨超1.7%，煤炭、钢铁、交运等现金流资产逆市走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "https://stock.eastmoney.com/a/202612303967885398.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "56ddc7d0f0a5c4e7",
+   "title": "从“高股息”到“高质量”的跨年切换！贵州茅台领衔上攻，红利质量ETF招商标的指数午后涨超1.6%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "据中证指数有限公司数据，截至12月29日，美的集团以9.84%位居该指数第一大权重，贵州茅台以9.74%位列第二，海康威视（8.35%）、招商银行（8.15%）紧随其后。一个值得留意的细节是：论股息率，贵州茅台（TTM约3.44%）并不算高，为何能拿到逼近10%单样本上限的权重？",
+   "url": "https://stock.eastmoney.com/a/202612303967885711.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "d420da4f974ebac9",
+   "title": "扩内需政策与产业周期上行共振！食品饮料ETF华夏（515170）修复逻辑强化",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "12月30日午后，食品饮料板块涨幅扩大，食品饮料ETF华夏（515170.SH）权重股贵州茅台、伊利股份、泸州老窖均涨超2%。其中，贵州茅台股价（前复权）创2024年10月9日以来新高。",
+   "url": "https://stock.eastmoney.com/a/202612303967887145.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "927e38ce2f0d003e",
+   "title": "以旧换新重磅政策落地，贵州茅台涨近2%刷新阶段新高，港股通消费ETF汇添富(159268)指数涨近2%，消费ETF汇添富(159928)获净流入超9400万元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "热门成分股多数上攻：北大荒涨超4%，山西汾酒、泸州老窖涨超2%，贵州茅台、五粮液、伊利股份涨近2%，牧原股份微涨（成分股仅做展示，不作为个股推介）。",
+   "url": "https://stock.eastmoney.com/a/202612303967873479.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "df1de3ddc33d428f",
+   "title": "锂电产业链概念股集体走强 宁德时代总市值重回万亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股方面，A股市场股价最高的贵州茅台半日上涨1.90%，截至午间收盘报1561.12元，前复权股价创本轮反弹新高，总市值1.95万亿元。",
+   "url": "https://finance.eastmoney.com/a/202612303967873323.html",
    "has_report": false,
    "report_id": ""
   },
