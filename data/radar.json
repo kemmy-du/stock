@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-30 14:14",
+ "generated_at": "2026-12-30 14:44",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 204,
+ "total": 211,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -36,6 +36,24 @@
    "score": 170,
    "summary": "与之形成鲜明对比的是，以银行、航运港口为代表的红利防御板块逆势走强，招商港口、青岛港、瀚蓝环境、华新建材、中信银行创出历史新高，农业银行、工商银行、中国石油、贵州茅台等权重蓝筹同步收红。",
    "url": "https://stock.eastmoney.com/a/202612253964374941.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6b4cca73f5bad9b6",
+   "title": "创业板指午盘跌1.01% 全市场超4600股下跌",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "negative",
+   "tags": [
+    "突发",
+    "利空"
+   ],
+   "score": 160,
+   "summary": "盘面上，固态电池概念盘中异动，鼎胜新材、丰元股份、龙蟠科技涨停，海科新源20CM涨停，科恒股份涨超10%；中字头概念震荡走高，中铝国际、中国海诚、中成股份涨停；白酒板块涨幅居前，贵州茅台涨近2%，盘中创2024年10月以来新高，下半年累计涨幅超33%。",
+   "url": "https://finance.eastmoney.com/a/202612303967903510.html",
    "has_report": false,
    "report_id": ""
   },
@@ -716,6 +734,40 @@
    "score": 55,
    "summary": "截至目前，在11月27日后公告中期分红方案的公司中，贵州茅台、老百姓、兰生股份已完成派息。",
    "url": "https://finance.eastmoney.com/a/202612233962627596.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4050ae2d337f42c2",
+   "title": "2027年“国补”政策发布，消费ETF华夏（510630）午盘持续走强",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "消费ETF华夏（510630）：为跟踪上证消费指数唯一标的，偏大盘蓝筹风格，成分股包括贵州茅台、伊利股份、山西汾酒、海天味业、东鹏饮料等。",
+   "url": "https://stock.eastmoney.com/a/202612303967906675.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fcf4634701b04c8c",
+   "title": "券商定调“质量底仓”：红利质量ETF招商（159209）午后涨幅扩大，跨年配置从股息率向盈利质量扩圈",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "据中证指数有限公司数据，截至12月29日，美的集团以9.84%位居该指数第一大权重，贵州茅台以9.74%位列第二，海康威视（8.35%）、招商银行（8.15%）紧随其后。一个值得留意的细节是：论股息率，贵州茅台（TTM约3.44%）并不算高，为何能拿到逼近10%单样本上限的权重？",
+   "url": "https://stock.eastmoney.com/a/202612303967893996.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2076,6 +2128,74 @@
    "score": 0,
    "summary": "个股方面，A股市场股价最高的贵州茅台半日上涨1.90%，截至午间收盘报1561.12元，前复权股价创本轮反弹新高，总市值1.95万亿元。",
    "url": "https://finance.eastmoney.com/a/202612303967873323.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6017d4314fbea6ac",
+   "title": "A股午后，“大象”起舞",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "A股唯一一只千元股的“股王”贵州茅台现涨2.67%，股价创2024年10月以来新高。今年下半年，贵州茅台累计涨幅超36%，最新市值为1.97万亿元。白酒板块内，今世缘、皇台酒业、泸州老窖跟涨。",
+   "url": "https://stock.eastmoney.com/a/202612303967914485.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "0b90dd7b20417c59",
+   "title": "800现金流ETF富国(563990)跟踪指数已处近1年估值低位",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "https://stock.eastmoney.com/a/202612303967912561.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4b2e139e16976d38",
+   "title": "红利质量ETF鹏华(562150)标的指数涨超1.6%，震荡市红利资产防御属性再度凸显",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证全指红利质量指数(932315)前十大权重股分别为贵州茅台、电投能源、格力电器、亿联网络、东阿阿胶、三七互娱、中国铝业、海康威视、招商轮船、巨人网络，前十大权重股合计占比58.3%。",
+   "url": "https://stock.eastmoney.com/a/202612303967892454.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "83f22094bdaad24a",
+   "title": "主动ETF十大重仓股名单未变 贵州茅台以4.37亿元持股市值居首",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-30",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行，市值分别为4.37亿元、3.49亿元、2.79亿元。 　　药明康德、长江电力、宁德时代、中际旭创、中国平安、中信证券、江苏银行依次位列第四至第十，前十席位连续两个交易日保持稳定。",
+   "url": "https://finance.eastmoney.com/a/202612303967902358.html",
    "has_report": false,
    "report_id": ""
   },
