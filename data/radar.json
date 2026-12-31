@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 14:19",
+ "generated_at": "2026-12-31 14:49",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 221,
+ "total": 222,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1883,6 +1883,23 @@
    "score": 0,
    "summary": "从最早标注的“其他酒”，到“系列酒”，再到“酱香酒”，12年独立运行，茅台酱香酒在贵州茅台的战略分量逐步抬升。",
    "url": "https://finance.eastmoney.com/a/202612313969075211.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "bedb1b9fc02df62d",
+   "title": "现金流ETF800鹏华(516460)、自由现金流ETF鹏华(512130)标的指数均涨超1.2%，年末资金避险倾向明显",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，中证800自由现金流指数(932368)前十大权重股分别为贵州茅台、中国电信、中国海油、上汽集团、格力电器、中国铝业、中国联通、正泰电器、长城汽车、陕西煤业，前十大权重股合计占比64.23%。",
+   "url": "https://stock.eastmoney.com/a/202612313969124867.html",
    "has_report": false,
    "report_id": ""
   },
