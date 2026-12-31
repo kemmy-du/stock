@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 19:50",
+ "generated_at": "2026-12-31 20:21",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 238,
+ "total": 241,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -725,6 +725,24 @@
    "score": 55,
    "summary": "10家公司回购金额超20亿元 　　从单家公司来看，2026年实际回购金额超过10亿元的公司有25家，回购金额超过20亿元的公司有10家，美的集团、宁德时代、京东方A、中际旭创等公司回购金额超过50亿元，此外，顺丰控股、紫金矿业、三环集团、贵州茅台、海尔智家、格力电器等公司回购金额位居前列",
    "url": "https://finance.eastmoney.com/a/202612313969317882.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "4d4df1ac7fcadd5b",
+   "title": "“羊茅”明日开启预售！“马茅”将售至2027年2月5日，为生肖茅台近年首次“延期”销售",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "12月31日，“i茅台”官方公众号发布预告，53%vol 500ml贵州茅台酒（丁未羊年）生肖酒将于2027年1月5日正式亮相，并提前于2027年1月1日～5日在“i茅台”APP开启首发预售预约。",
+   "url": "https://finance.eastmoney.com/a/202612313969371930.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2176,6 +2194,40 @@
    "score": 0,
    "summary": "启明星辰、贵州茅台尾盘主力资金净流出均超1亿元，华虹宏力、三一重工、中国平安等尾盘主力资金净流出居前列。",
    "url": "https://finance.eastmoney.com/a/202612313969337715.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fbff3485e76d2f29",
+   "title": "重磅！2026年A股市场各大榜单出炉",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据来源：Choice数据 　　5、十大高低价股 　　截至2026年末，贵州茅台股价1568元，仍是A股市场股价最高个股，且为唯一一只千元股，寒武纪排名次席，股价837.7元。",
+   "url": "https://finance.eastmoney.com/a/202612313969372370.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "87524a1f6650a57a",
+   "title": "【数据看盘】多路资金联手抢筹华为算力人气股，超4亿元资金买入紫光股份",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "从沪股通前十大成交个股来看，紫金矿业位居首位；洛阳钼业和贵州茅台分居二、三位。 　　从深股通前十大成交个股来看，深信服位居首位；宁德时代和立讯精密分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，网络安全、算力租赁等板块涨幅居前，银行、房地产等板块跌幅居前。",
+   "url": "https://finance.eastmoney.com/a/202612313969383486.html",
    "has_report": false,
    "report_id": ""
   },
