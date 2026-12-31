@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 21:21",
+ "generated_at": "2026-12-31 21:51",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 242,
+ "total": 244,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -2245,6 +2245,40 @@
    "score": 0,
    "summary": "贵州茅台则在10月重新夺回A股第一高价股的位置，12月31日收盘价达到1568元，成为唯一的千元股。 截至12月31日收盘，工商银行总市值约3.27万亿元，位居A股上市公司首位。",
    "url": "https://finance.eastmoney.com/a/202612313969389653.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "80ddd66f0a8a73b1",
+   "title": "2026市值管理共识：把回报按时兑现",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台董事长陈华谈得更冷静。6月10日晚与股东交流时，他说了一句“没有哪只股票是一直上涨的”；第二天的股东会上，他进一步表示：“从长远看，只要公司经营是健康的，就能穿越周期。大家保持耐心，一定会赢得比较好的投资回报。” 　　共识在“兑现”二字 　　上述各位的观点，落点在同一处。",
+   "url": "https://finance.eastmoney.com/a/202612313969427162.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "74ebdc64f5b94e8d",
+   "title": "百元股数量达146只，一日增加6只",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1568.00元，平盘报收，其次是寒武纪、源杰科技等，最新收盘价分别为837.70元、700.06元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨3.05%，跑赢沪指2.28个百分点。",
+   "url": "https://finance.eastmoney.com/a/202612313969443276.html",
    "has_report": false,
    "report_id": ""
   },
