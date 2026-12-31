@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 07:48",
+ "generated_at": "2026-12-31 08:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 212,
+ "total": 213,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -448,6 +448,23 @@
    "score": 85,
    "summary": "11月27日晚，贵州茅台披露2026年中期分红方案，拟每10股派现256元、合计派现约320亿元；12月5日，招商银行披露半年度利润分配方案，每10股派现10.43元、A股口径派现约215亿元。",
    "url": "https://finance.eastmoney.com/a/202612243963207952.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "5bbcfbbb7958ce5e",
+   "title": "今年没人喊白酒“跌破价”：渠道清库存见效，酒价挺住了",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "negative",
+   "tags": [
+    "利空"
+   ],
+   "score": 60,
+   "summary": "其中，作为风向标和标杆的飞天茅台，今年1月1日起飞天茅台价格实行“随行就市”，同时贵州茅台加码运营直营渠道等，在一系列措施之下，茅台从经销商手中收回了飞天茅台的市场定价权，批价也就没有出现剧烈波动。",
+   "url": "https://finance.eastmoney.com/a/202612313968733596.html",
    "has_report": false,
    "report_id": ""
   },
