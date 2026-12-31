@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 08:48",
+ "generated_at": "2026-12-31 09:18",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 213,
+ "total": 214,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1747,6 +1747,23 @@
    "score": 25,
    "summary": "消息面上，据中国证券报报道，临近年末，一大批A股上市公司三季度分红方案进入集中实施窗口期，以真金白银积极回馈投资者，其中包括贵州茅台等行业头部公司。多位受访人士告诉记者，四季度分红密集兑现，既直接体现了前三季度的经营成果，也有助于稳定市场对上市公司派息连续性的预期。",
    "url": "https://stock.eastmoney.com/a/202612243963300960.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6a7b37acda9d47c6",
+   "title": "主动ETF十大重仓股：新增伊利股份，江苏银行退出",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
+   "url": "https://finance.eastmoney.com/a/202612313968846220.html",
    "has_report": false,
    "report_id": ""
   },
