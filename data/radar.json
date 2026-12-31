@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 20:21",
+ "generated_at": "2026-12-31 20:51",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 241,
+ "total": 242,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -2228,6 +2228,23 @@
    "score": 0,
    "summary": "从沪股通前十大成交个股来看，紫金矿业位居首位；洛阳钼业和贵州茅台分居二、三位。 　　从深股通前十大成交个股来看，深信服位居首位；宁德时代和立讯精密分居二、三位。 　　二、板块个股主力大单资金 　　从板块表现来看，网络安全、算力租赁等板块涨幅居前，银行、房地产等板块跌幅居前。",
    "url": "https://finance.eastmoney.com/a/202612313969383486.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fd9f1763c3fcc801",
+   "title": "2026年A股收官：AI哑火，煤炭、银行与石油石化笑到最后",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "贵州茅台则在10月重新夺回A股第一高价股的位置，12月31日收盘价达到1568元，成为唯一的千元股。 截至12月31日收盘，工商银行总市值约3.27万亿元，位居A股上市公司首位。",
+   "url": "https://finance.eastmoney.com/a/202612313969389653.html",
    "has_report": false,
    "report_id": ""
   },
