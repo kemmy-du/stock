@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 15:50",
+ "generated_at": "2026-12-31 16:20",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 224,
+ "total": 228,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -637,6 +637,24 @@
    "score": 60,
    "summary": "从个股来看，贵州茅台收盘价达1526.75元/股，下跌0.59%；五粮液收盘价达75.75元/股，下跌0.79%；山西汾酒收盘价达150.99元/股，下跌0.69%；泸州老窖收盘价达90.99元/股，下跌0.67%；洋河股份收盘价达39.30元/股，下跌0.25%。",
    "url": "https://finance.eastmoney.com/a/202612243963416619.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "972101f93879af45",
+   "title": "贵州茅台：2027年度与控股股东等关联方预计开展不超39.39亿元日常关联交易",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "贵州茅台(600519.SH)公告称，公司第五届董事会2026年度第十一次会议审议通过多项议案，包括《公司“十五五”发展规划》、2027年度财务预算方案、2027年度日常关联交易预计金额不超过39.39亿元(含税)及调减2026年度日常关联交易预计金额39.56亿元、向贵州茅台公益基金会捐赠",
+   "url": "https://finance.eastmoney.com/a/202612313969193693.html",
    "has_report": false,
    "report_id": ""
   },
@@ -1412,6 +1430,40 @@
    "report_id": ""
   },
   {
+   "id": "43fbd34ba22b6469",
+   "title": "贵州茅台:贵州茅台第五届董事会2026年度第十一次会议决议公告",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "董事会决议公告",
+   "url": "https://data.eastmoney.com/notices/detail/600519/AN202612311833510935.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "005ed3cc42e80468",
+   "title": "贵州茅台:贵州茅台2027年度日常关联交易公告",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "关联交易",
+   "url": "https://data.eastmoney.com/notices/detail/600519/AN202612311833510934.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "eae971ba49577fc4",
    "title": "主动ETF最新持仓：伊利股份新进前十，红利股获大幅增持",
    "stock_code": "600519",
@@ -1935,6 +1987,23 @@
    "score": 0,
    "summary": "贵州茅台对指数的拉动有多大？ 　　贵州茅台占比11.91%，前十大权重合计约59%，每上涨1%对指数贡献约0.12个百分点。 　　指数第一大权重贵州茅台占比11.91%，前十大权重合计约59%。茅台的权重集中度远高于其他标的，其涨跌对指数短期走势具有决定性的边际影响。",
    "url": "https://stock.eastmoney.com/a/202612313969141620.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "7fea121867a2c0db",
+   "title": "2027年首批消费品以旧换新资金正式下达，消费板块活跃，贵州茅台翻红，消费ETF汇添富(159928)指数冲击三连阳，ETF前一日吸金超1亿元",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "截至2026年12月31日 14:25，消费ETF汇添富(159928)跟踪的中证主要消费指数(000932)上涨0.37%，成分股燕京啤酒上涨8.16%，贝泰妮上涨1.54%，华熙生物上涨1.50%，养元饮品上涨1.31%，北大荒上涨1.22%。 　　截至12月30日，消费ETF",
+   "url": "https://stock.eastmoney.com/a/202612313969178674.html",
    "has_report": false,
    "report_id": ""
   },
