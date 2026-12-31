@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 18:50",
+ "generated_at": "2026-12-31 19:20",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 236,
+ "total": 238,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -2142,6 +2142,40 @@
    "score": 0,
    "summary": "10月9日的“股王”是联讯仪器，10月12日的“股王”是贵州茅台，10月13日的“股王”是联讯仪器，10月14日的“股王”是贵州茅台，此后，贵州茅台将“股王”头衔保持至年末。 　　截至2026年12月31日收盘，A股千元股俱乐部成员仅剩下贵州茅台。",
    "url": "https://finance.eastmoney.com/a/202612313969323829.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c38da885bb0747de",
+   "title": "2026年A股市场画像：超560万亿元天量成交 红利抬头、AI霸榜、“股王”几度易主",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "值得一提的是，贵州茅台年内股价多次被AI赛道相关的个股反超，包括寒武纪、源杰科技、联讯仪器等，但这些股自下半年以来大幅回撤，与贵州茅台的差距逐渐拉开。 　　年末，A股低价股数量迅速扩容。",
+   "url": "https://finance.eastmoney.com/a/202612313969337161.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "ca7bbf49f7a4ded7",
+   "title": "主力资金 | 尾盘主力抢筹股出炉",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "启明星辰、贵州茅台尾盘主力资金净流出均超1亿元，华虹宏力、三一重工、中国平安等尾盘主力资金净流出居前列。",
+   "url": "https://finance.eastmoney.com/a/202612313969337715.html",
    "has_report": false,
    "report_id": ""
   },
