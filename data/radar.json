@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 09:18",
+ "generated_at": "2026-12-31 09:48",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 214,
+ "total": 217,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1377,6 +1377,23 @@
    "report_id": ""
   },
   {
+   "id": "eae971ba49577fc4",
+   "title": "主动ETF最新持仓：伊利股份新进前十，红利股获大幅增持",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 25,
+   "summary": "中信建投研报指出，贵州茅台近日召开茅台酒和酱香酒全国渠道商会，总结2026年经营情况并定调2027年工作。",
+   "url": "https://finance.eastmoney.com/a/202612313968975857.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
    "id": "1702e0c39f69995c",
    "title": "沃格光电:江西沃格光电集团股份有限公司关于完成注册资本工商变更登记的公告",
    "stock_code": "603773",
@@ -1764,6 +1781,40 @@
    "score": 0,
    "summary": "持股市值前三位是贵州茅台、美的集团、招商银行。",
    "url": "https://finance.eastmoney.com/a/202612313968846220.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "c5d2c77a6b198176",
+   "title": "上证180ETF平安(530280)标的指数涨超1.2%，成分股中远海能上涨7.65%",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据显示，截至2026年11月30日，上证180指数(000010)前十大权重股分别为贵州茅台、药明康德、紫金矿业、寒武纪、中国平安、长江电力、恒瑞医药、招商银行、中芯国际、中国船舶，前十大权重股合计占比26.49%。",
+   "url": "https://stock.eastmoney.com/a/202612313968975096.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "6690f20626785ec3",
+   "title": "存量博弈下市场分化加剧，网络安全仍是短线情绪核心",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "陕西煤业、交通银行、青岛港、瀚蓝环境、长沙银行、成都银行等多只标的创出历史新高，贵州茅台同步上涨超2%，刷新26个月新高。红利赛道与科技成长赛道长期存在资金跷跷板效应，在成长赛道整体承压、短线情绪降温的环境下，资金持续向高股息、低波动权重集中，寻求确定性收益。",
+   "url": "https://finance.eastmoney.com/a/202612313968939797.html",
    "has_report": false,
    "report_id": ""
   },
