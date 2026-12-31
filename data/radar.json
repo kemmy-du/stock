@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-31 22:21",
+ "generated_at": "2026-12-31 22:51",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 244,
+ "total": 247,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -414,6 +414,24 @@
    "report_id": ""
   },
   {
+   "id": "8670780042d23906",
+   "title": "2026年A股实控人立案盘点：最高拟罚2300万，多人被市场禁入",
+   "stock_code": "603773",
+   "stock_name": "沃格光电",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "negative",
+   "tags": [
+    "公告",
+    "利空"
+   ],
+   "score": 85,
+   "summary": "沃格光电易伟华因股份协议转让披露文件虚假记载，8月22日公告被罚150万元；仙鹤股份王明龙因利用他人账户短线交易，6月10日公告被罚60万元；泰格医药叶小平、曹晓春因持股变动达5%未及时披露，10月16日公告两人各罚50万元。",
+   "url": "https://finance.eastmoney.com/a/202612313969514845.html",
+   "has_report": true,
+   "report_id": "CN-603773-2026-11-07"
+  },
+  {
    "id": "f4fe1d7ef5753716",
    "title": "2026年A股千元股盘点：5只科技股掉队，仅剩下贵州茅台一根独苗",
    "stock_code": "600519",
@@ -743,6 +761,24 @@
    "score": 55,
    "summary": "12月31日，“i茅台”官方公众号发布预告，53%vol 500ml贵州茅台酒（丁未羊年）生肖酒将于2027年1月5日正式亮相，并提前于2027年1月1日～5日在“i茅台”APP开启首发预售预约。",
    "url": "https://finance.eastmoney.com/a/202612313969371930.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fbdb3dca3166b6ea",
+   "title": "“i茅台”宣布“羊茅”（丁未羊年生肖酒）明日开启首发预售预约，1月5日正式亮相；经典版预约上限降至4瓶，礼盒装则提高到最多2盒",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "positive",
+   "tags": [
+    "公告",
+    "利好"
+   ],
+   "score": 55,
+   "summary": "12月31日，“i茅台”官方公众号发布预告，53%vol 500ml贵州茅台酒（丁未羊年）生肖酒将于2027年1月5日正式亮相，并提前于2027年1月1日～5日在“i茅台”APP开启首发预售预约。",
+   "url": "https://finance.eastmoney.com/a/202612313969497739.html",
    "has_report": false,
    "report_id": ""
   },
@@ -2279,6 +2315,23 @@
    "score": 0,
    "summary": "股价超百元个股中，收盘价最高的是贵州茅台，今日报收1568.00元，平盘报收，其次是寒武纪、源杰科技等，最新收盘价分别为837.70元、700.06元。 　　市场表现方面，收盘股价超百元股中，今日平均上涨3.05%，跑赢沪指2.28个百分点。",
    "url": "https://finance.eastmoney.com/a/202612313969443276.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "08ebe90f291901a5",
+   "title": "12年来首次！抛售韩股 超半数全球新兴市场主动基金超配A股及港股",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2026-12-31",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "个股方面，根据Copley对今年5月至11月资金流向的估算，建设银行、中国银行和工商银行合计获近20亿美元资金流入，联想集团、信达生物、百济神州等公司的持有基金数量增加，而中国平安、腾讯控股、贵州茅台和阿里巴巴的估算净卖出规模居前。",
+   "url": "https://finance.eastmoney.com/a/202612313969511077.html",
    "has_report": false,
    "report_id": ""
   },
