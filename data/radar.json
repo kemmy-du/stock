@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01 05:53",
+ "generated_at": "2027-01-01 06:23",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 226,
+ "total": 227,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1716,6 +1716,23 @@
    "score": 25,
    "summary": "中信建投分析指出，2025年三季度头部酒企开始主动出清，2026年贵州茅台、迎驾贡酒、今世缘率先出现业绩拐点，当前或触及本轮调整期的业绩预期低点；预计2027年上半年另有部分龙头见到业绩向上拐点，行业拐点或在2027年下半年。",
    "url": "https://finance.eastmoney.com/a/202612253964257955.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "90ca96201a9508bb",
+   "title": "贵州茅台 推动高质量发展 酿造高品质生活",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-01",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "数据来源：贵州茅台",
+   "url": "https://finance.eastmoney.com/a/202701013969620486.html",
    "has_report": false,
    "report_id": ""
   },
