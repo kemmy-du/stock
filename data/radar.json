@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01 08:53",
+ "generated_at": "2027-01-01 09:23",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 227,
+ "total": 228,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -655,6 +655,23 @@
    "score": 60,
    "summary": "招商银行、贵州茅台本周分别上涨3.06%、0.99%，主力资金却分别净流出12.84亿元、8.53亿元；百亚股份、摩尔线程-U本周分别小幅下跌0.38%、0.43%，却分别获主力资金净流入12.27亿元、8.34亿元。",
    "url": "https://finance.eastmoney.com/a/202612253964516356.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "aa944bc0600d11c8",
+   "title": "榜单出炉！96.93% 杨宗昌一人包揽冠亚军 五年期业绩冠军也是他",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-01",
+   "sentiment": "neutral",
+   "tags": [
+    "公告"
+   ],
+   "score": 55,
+   "summary": "十强中唯一非科技主题的产品是财通资管消费精选，重仓贵州茅台、迎驾贡酒、新澳股份、今世缘、海天味业、东鹏饮料等消费股，并配置泰格医药、爱尔眼科、荣昌生物等医药标的，前十大重仓股合计占比41%，是十强中集中度最低的产品。",
+   "url": "https://finance.eastmoney.com/a/202701013969810971.html",
    "has_report": false,
    "report_id": ""
   },
