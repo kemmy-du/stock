@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01 20:56",
+ "generated_at": "2027-01-01 21:26",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 230,
+ "total": 231,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -900,6 +900,23 @@
    "score": 30,
    "summary": "从发布的个股数量看，美的集团获得4家券商青睐（申万宏源、太平洋证券、西部证券、爱建证券），贵州茅台、桐昆股份、深信服、海螺水泥、吉利汽车、海康威视、中航沈飞、北方华创、山西汾酒、恒立液压、锦江饭店、石头科技分别获两家券商推荐。",
    "url": "https://finance.eastmoney.com/a/202701013969859144.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "fad726a8bce2adf6",
+   "title": "逆势入局，一个酱酒新品牌欲靠品质突围",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "据介绍，贵州尚真酒业成立于2024年3月15日，并与贵州茅台镇老贵酒厂达成深度战略合作，共同打造“尚真”品牌，目前拥有6年、10年、15年的“尚真”系列产品。",
+   "url": "https://finance.eastmoney.com/a/202701013969883316.html",
    "has_report": false,
    "report_id": ""
   },
