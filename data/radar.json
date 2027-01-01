@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-01 16:55",
+ "generated_at": "2027-01-01 17:25",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 229,
+ "total": 230,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -883,6 +883,23 @@
    "score": 55,
    "summary": "贵州茅台：持续优化代售机制激励投放实行“赛马式”竞争 　　茅台提高了2027年代售制茅台酒的渠道商佣金，最高达到8%。",
    "url": "https://finance.eastmoney.com/a/202612273965250854.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "84501cd515272112",
+   "title": "12家券商发布1月金股：两家热门网安企业上榜，家电龙头最受青睐",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-01",
+   "sentiment": "positive",
+   "tags": [
+    "利好"
+   ],
+   "score": 30,
+   "summary": "从发布的个股数量看，美的集团获得4家券商青睐（申万宏源、太平洋证券、西部证券、爱建证券），贵州茅台、桐昆股份、深信服、海螺水泥、吉利汽车、海康威视、中航沈飞、北方华创、山西汾酒、恒立液压、锦江饭店、石头科技分别获两家券商推荐。",
+   "url": "https://finance.eastmoney.com/a/202701013969859144.html",
    "has_report": false,
    "report_id": ""
   },
