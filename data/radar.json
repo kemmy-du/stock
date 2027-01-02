@@ -1,9 +1,9 @@
 {
- "generated_at": "2027-01-02 11:59",
+ "generated_at": "2027-01-02 12:29",
  "window_days": 7,
  "monitored": 2,
  "fetched": 2,
- "total": 216,
+ "total": 217,
  "items": [
   {
    "id": "7fd19b755cee0238",
@@ -1647,6 +1647,23 @@
    "score": 25,
    "summary": "12月27日，以“以市场为驱动着力赋能渠道同心全面向C”为主题的贵州茅台酱香酒全国渠道商会在贵阳召开。",
    "url": "https://finance.eastmoney.com/a/202612273965310172.html",
+   "has_report": false,
+   "report_id": ""
+  },
+  {
+   "id": "46104c4b89e4dea2",
+   "title": "2026年券商金股年度排名出炉，仅3家正收益，1月金股名单同步亮相",
+   "stock_code": "600519",
+   "stock_name": "贵州茅台",
+   "market": "CN",
+   "date": "2027-01-02",
+   "sentiment": "neutral",
+   "tags": [
+    "动态"
+   ],
+   "score": 0,
+   "summary": "2027年1月金股被推荐3次的是恒立液压、北方华创、中航沈飞；被推荐2次的个股有13只，分别为招商银行、石头科技、格力电器、海大集团、山西汾酒、贵州茅台、海康威视、锦江酒店、桐昆股份、药明康德、TCL电子、海底捞、麦加芯彩。",
+   "url": "https://finance.eastmoney.com/a/202701023969955791.html",
    "has_report": false,
    "report_id": ""
   },
